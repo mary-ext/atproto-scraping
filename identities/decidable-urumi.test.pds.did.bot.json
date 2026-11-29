@@ -1,0 +1,9 @@
+{
+	"did": "did:web:decidable-urumi.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1795930558454,
+	"errorAt": null,
+	"hash": "QE0ntE4INTTSW7GGCmzDrqUDbBJlUOSHMgGUrHCkwWk",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

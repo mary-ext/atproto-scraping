@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.bekanntefreunde.de/",
-	"status": "offline",
+	"status": "online",
 	"version": "knot 1.20.0",
 	"firstSeenAt": 1794718032652,
-	"errorAt": 1795847391298
+	"errorAt": null
 }

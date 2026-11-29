@@ -1,0 +1,9 @@
+{
+	"did": "did:web:idempotent-katzbalger.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1795930558454,
+	"errorAt": null,
+	"hash": "bhwNNa0xzA_Qtd-m98FleVqX1PrqY97Cy9N_F80z5iA",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

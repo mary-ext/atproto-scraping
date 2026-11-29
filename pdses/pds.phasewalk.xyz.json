@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.phasewalk.xyz/",
-	"status": "offline",
-	"version": "0.4.5065",
+	"status": "online",
+	"version": "0.4.5069",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1777509625268,
-	"errorAt": 1795847391298
+	"errorAt": null
 }

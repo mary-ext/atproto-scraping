@@ -1,8 +1,8 @@
 {
 	"url": "https://earth.snowpulse.net/",
-	"status": "offline",
-	"version": "0.4.5065",
+	"status": "online",
+	"version": "0.4.5069",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1781916554623,
-	"errorAt": 1795676608261
+	"errorAt": null
 }

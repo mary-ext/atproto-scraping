@@ -1,0 +1,9 @@
+{
+	"did": "did:web:laplacian-montante.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1795930558454,
+	"errorAt": null,
+	"hash": "OwNKMIxviOQ4HgZPUGHFtyFmMxqgmsqW8EXZrwIdDmM",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

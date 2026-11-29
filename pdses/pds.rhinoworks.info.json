@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.rhinoworks.info/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792897845829,
-	"errorAt": 1795847391298
+	"errorAt": null
 }
