@@ -1,9 +1,9 @@
 {
 	"did": "did:web:covariant-misericorde.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"hash": "zTcnvWpNpggJ24QOmi2xqTj4_DaPfnmezKHI1xVZn0Q",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

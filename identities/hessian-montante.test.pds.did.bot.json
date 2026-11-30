@@ -1,0 +1,9 @@
+{
+	"did": "did:web:hessian-montante.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796018886917,
+	"errorAt": null,
+	"hash": "mzl8gV4zsmSRSEpij0zE3ejvecSActlxejLsdtn0FyU",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

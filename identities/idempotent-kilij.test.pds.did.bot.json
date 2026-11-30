@@ -1,0 +1,9 @@
+{
+	"did": "did:web:idempotent-kilij.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796018886917,
+	"errorAt": null,
+	"hash": "5JvNsnI2_SLLzc1MgCc0Xbvj6dnT5Jzx7YyYO5gch84",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

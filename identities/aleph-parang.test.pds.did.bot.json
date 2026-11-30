@@ -1,9 +1,9 @@
 {
 	"did": "did:web:aleph-parang.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"hash": "_XEP-I2gk2SHkw77Gz6CzkvvD2FzA8QDgXW7P1f7EW4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

@@ -1,0 +1,9 @@
+{
+	"did": "did:web:idempotent-firangi.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796018886917,
+	"errorAt": null,
+	"hash": "J160PyDxhnzVflaNeogHY5MDXvNZQWWTiBxzbfvnQdo",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

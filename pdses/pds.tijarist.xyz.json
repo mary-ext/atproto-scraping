@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.tijarist.xyz/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780879933258,
-	"errorAt": 1795931380145
+	"errorAt": null
 }

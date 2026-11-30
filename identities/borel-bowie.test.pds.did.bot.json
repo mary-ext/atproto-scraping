@@ -1,9 +1,9 @@
 {
 	"did": "did:web:borel-bowie.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"hash": "ZO3_ig9HZL2N6EaftwVUyrvFzKrfigTGuPTg9wGr154",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

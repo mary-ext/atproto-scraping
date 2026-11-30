@@ -1,9 +1,9 @@
 {
 	"did": "did:web:decidable-jian.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"hash": "dzpRnK1IWpwVwuwtYr2jj2V-e6sAMVrFB519H597_tk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

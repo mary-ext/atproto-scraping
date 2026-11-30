@@ -1,8 +1,8 @@
 {
 	"url": "https://mongoose.world/",
-	"status": "online",
+	"status": "offline",
 	"version": "mongoose",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795412664974,
-	"errorAt": null
+	"errorAt": 1796019825852
 }

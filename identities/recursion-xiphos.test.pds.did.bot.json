@@ -1,9 +1,9 @@
 {
 	"did": "did:web:recursion-xiphos.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"hash": "EH_x56WUFdf55S6pfcMaoG1UfcslQLZ3tGH_-gNZb4c",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:morphism-balisong.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"hash": "zSy7ukhqpIaXPk01y05LDCutL2VIdvpQEui3ZdYUaWM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

@@ -1,7 +1,7 @@
 {
 	"url": "https://account.cavu.social/",
 	"status": "online",
-	"version": "1.3.0+570ff7f",
+	"version": "1.5.1+cb16f82",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1793072474529,
 	"errorAt": null

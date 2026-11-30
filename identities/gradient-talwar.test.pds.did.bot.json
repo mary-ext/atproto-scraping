@@ -1,9 +1,9 @@
 {
 	"did": "did:web:gradient-talwar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"hash": "bFQszxNmqUtN6xWmqV-uxLuZqmEyqr0Bqf8q-gFZbxs",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

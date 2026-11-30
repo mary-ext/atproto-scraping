@@ -1,9 +1,9 @@
 {
 	"did": "did:web:ideal-kaiken.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"hash": "wmI50i0Pc6zY4fbORb_xx4M2JY8YK6HHR1CV-h2auWo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

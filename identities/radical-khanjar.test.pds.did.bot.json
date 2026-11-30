@@ -1,9 +1,9 @@
 {
 	"did": "did:web:radical-khanjar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"hash": "vzlFHleecXv87AhyXGo1YFVb3YWR8M3UL5Wosf7BwYw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

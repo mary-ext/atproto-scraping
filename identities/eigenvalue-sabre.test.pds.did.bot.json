@@ -1,0 +1,9 @@
+{
+	"did": "did:web:eigenvalue-sabre.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796018886917,
+	"errorAt": null,
+	"hash": "Fh3iCGGwDDBceynJoLZrggnN3oLyCPCUq4MeJLOvHUw",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

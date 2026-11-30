@@ -1,9 +1,9 @@
 {
 	"did": "did:web:homotopy-balisong.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"hash": "mNFcK5FmUJFNQBZLveHFi8IiRnkPwQ7Gv3q5V3HD1e0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

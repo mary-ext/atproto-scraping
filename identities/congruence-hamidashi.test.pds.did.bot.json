@@ -1,9 +1,9 @@
 {
 	"did": "did:web:congruence-hamidashi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"hash": "5IJEuQdwTngUw2QMxCmP5RMHrhH0L8LnqIZ_rIfXyrY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

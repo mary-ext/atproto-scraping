@@ -1,9 +1,9 @@
 {
 	"did": "did:web:quaternion-bowie.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"hash": "qVUmSIkYixUC-DVE_cNRotc-7PtwqAnJfoIwRQgXJjw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

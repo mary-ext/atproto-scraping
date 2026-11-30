@@ -1,9 +1,9 @@
 {
 	"did": "did:web:alternating-zweihander.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"hash": "c5YTwkmrx_IuZk8LiuIHNvmXL1t8_usUsPpADD444BA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }
