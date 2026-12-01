@@ -1,9 +1,9 @@
 {
 	"did": "did:web:lebesgue-karabela.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "cDRmH9Gflp28GCCLQZ-vXjh-Lwspx6HyERY7eMSF8GU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

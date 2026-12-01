@@ -1,9 +1,9 @@
 {
 	"did": "did:web:polynomial-makhaira.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "168MSPVqtlCXta44fSLM_zWEEPsX6xF_z0lc9dmRQsI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

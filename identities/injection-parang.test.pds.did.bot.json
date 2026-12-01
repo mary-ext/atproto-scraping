@@ -1,9 +1,9 @@
 {
 	"did": "did:web:injection-parang.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "WCTHIbc_t_uk0VIHnB7Y-2fbQkxJVtxGIcoeD5Vs174",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

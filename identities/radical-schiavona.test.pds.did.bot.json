@@ -1,9 +1,9 @@
 {
 	"did": "did:web:radical-schiavona.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "1PiE6zgFmUjtxTwG-OalImQOd1ZNq73Ip7M3bhfOocY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:eigenvector-jambiya.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "u_h6f0DZJl-eKwqoTHd0T_TBIfyKZT8EmgAfUUo83Qg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

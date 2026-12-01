@@ -1,9 +1,9 @@
 {
 	"did": "did:web:hold.finxol.eu",
-	"status": "online",
+	"status": "offline",
 	"hash": "VkNuF-5M0Wg2QZL4PQSopzbqa-KPTLOPDnfodkVvYAQ",
 	"pds": "https://hold.finxol.eu/",
 	"labeler": null,
 	"firstSeenAt": 1792984264159,
-	"errorAt": null
+	"errorAt": 1796134463114
 }

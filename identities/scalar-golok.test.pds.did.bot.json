@@ -1,9 +1,9 @@
 {
 	"did": "did:web:scalar-golok.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "yn3HoAdtEHje30Juib4u3ppFNqCZ-JvGqEmQGxQfz4o",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

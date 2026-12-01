@@ -1,9 +1,9 @@
 {
 	"did": "did:web:asymptote-greatsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "mDXDLvLVYCLAOgA4nr5HAPIocK1iJe7_hCGPyM4oft8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:congruence-bunka.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "NYE9m-u6_7U94U7RmiyTZpq0ng0Kyi7hVYy3I41j9i0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

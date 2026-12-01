@@ -1,0 +1,9 @@
+{
+	"did": "did:web:decidable-bowie.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796134463114,
+	"errorAt": null,
+	"hash": "MD2xXpQ-9pBB-tW5DLwYNsce9Zh0q-FZYXXVDfAve6E",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

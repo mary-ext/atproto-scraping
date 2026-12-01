@@ -1,9 +1,9 @@
 {
 	"did": "did:web:axiom-seax.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "1_lZUPAbFOuGzPYvN5p-oqf_5BMtEci1nzZiywdwEXE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

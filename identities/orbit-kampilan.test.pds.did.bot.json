@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orbit-kampilan.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "-1i4Ac2EKHuG25FDGJuW1yX4Je8-55BZ3elg1Tt5SaI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

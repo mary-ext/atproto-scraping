@@ -1,9 +1,9 @@
 {
 	"did": "did:web:centralizer-longsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "aBgati3ZXvNxRGOMaQvRhCWISACTL7FTR0iIo1WwZ-s",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

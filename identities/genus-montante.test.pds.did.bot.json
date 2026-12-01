@@ -1,9 +1,9 @@
 {
 	"did": "did:web:genus-montante.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "EldCJVY_91GBOAcyHFWS9JPIUn5Hc5UKz5w7rwDmaxo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

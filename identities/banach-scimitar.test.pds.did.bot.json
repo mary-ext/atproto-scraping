@@ -1,9 +1,9 @@
 {
 	"did": "did:web:banach-scimitar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "gKtEDvijt0BkUTwe8o5gBGqBaOrL-UGNn5DrGnFQUJM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

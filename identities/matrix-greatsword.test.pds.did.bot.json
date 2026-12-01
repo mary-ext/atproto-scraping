@@ -1,9 +1,9 @@
 {
 	"did": "did:web:matrix-greatsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "E327pJ0PUbX-ku9JR5ElGNoURK7mlIYL1Q84Wg9GJWY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

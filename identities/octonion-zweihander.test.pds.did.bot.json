@@ -1,9 +1,9 @@
 {
 	"did": "did:web:octonion-zweihander.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "vRcXkUP2uT-YXN2On62mUWTy0p8kxTt8LHSsIP9cWus",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

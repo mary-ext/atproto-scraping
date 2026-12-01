@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orbifold-messer.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "9RjdQ0ADBtE28I1y_pm3EwFh4bX5r-QxWpVwUwI5uk4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

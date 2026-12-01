@@ -1,9 +1,9 @@
 {
 	"did": "did:web:lemma-bebut.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "_bQPzlJRdH8UjmuEcl0LjewDk-abTx8WRubQlN9QDeE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

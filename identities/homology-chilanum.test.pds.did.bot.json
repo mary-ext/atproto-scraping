@@ -1,9 +1,9 @@
 {
 	"did": "did:web:homology-chilanum.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "PG7KQ0JK32pCmHUWXZmnHcw42_YLbi0FPn_RKiUjHIE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:parabola-kaiken.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "h3fTZhVwR4skAF-ssg4ee1dbJ1uQxavSlLX8KJ-GIzg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

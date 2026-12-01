@@ -1,9 +1,9 @@
 {
 	"did": "did:web:endomorphism-falchion.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "_Z7JDE7D6IY85O6uDJe5X7aWz3cbUgJf-FIFRGSlwas",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

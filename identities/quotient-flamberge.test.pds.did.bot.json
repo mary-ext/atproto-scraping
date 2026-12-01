@@ -1,9 +1,9 @@
 {
 	"did": "did:web:quotient-flamberge.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "7LmmKXUu67SXQJJcZmPRl4ynbS6mGVN63AKziBxbLZc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.tessera.at/",
 	"status": "online",
-	"version": "0.1.50",
-	"inviteCodeRequired": false,
+	"version": "0.1.54",
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1782953236069,
 	"errorAt": null
 }

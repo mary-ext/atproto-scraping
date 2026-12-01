@@ -1,8 +1,8 @@
 {
 	"url": "https://spaces-alpha.colibri.social/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.5.62",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787533613154,
-	"errorAt": null
+	"errorAt": 1796135952229
 }

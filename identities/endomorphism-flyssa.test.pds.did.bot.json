@@ -1,9 +1,9 @@
 {
 	"did": "did:web:endomorphism-flyssa.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "6yUgyyz9X-XVYtsD53QpslFYdWH1lzhgWL6IUptlEM8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

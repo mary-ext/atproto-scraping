@@ -1,9 +1,9 @@
 {
 	"did": "did:web:monomial-kaskara.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "xHDGPjkh4UVpCJp2CBOFk8e1zuy82DK7QAjdlj-d5jw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

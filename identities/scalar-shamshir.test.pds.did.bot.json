@@ -1,9 +1,9 @@
 {
 	"did": "did:web:scalar-shamshir.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "4hBuTASXJqsjIRdwDTrFiM2WhMztG5hK5PaRg9y8Lm0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:postulate-nodachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "U7NB7Byv58Mwz1MdAANfdzWB-GbzcLutLXwhZzhJ4As",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

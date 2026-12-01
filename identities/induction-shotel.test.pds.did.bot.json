@@ -1,9 +1,9 @@
 {
 	"did": "did:web:induction-shotel.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "IiDgHqGC-z3oKWHcYnhwfJrB3wSd2j-MXWb9iwZ4PbU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

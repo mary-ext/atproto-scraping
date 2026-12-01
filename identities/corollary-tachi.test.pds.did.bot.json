@@ -1,9 +1,9 @@
 {
 	"did": "did:web:corollary-tachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "rWZvxAaSRvH8AHSP094UjqQLjyrJ4cKUN2NFEQ5kpsc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

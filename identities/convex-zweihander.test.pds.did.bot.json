@@ -1,9 +1,9 @@
 {
 	"did": "did:web:convex-zweihander.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "Z9DVulVVxunBCkOXAiRjnKQgHTGhb3EWQKTGEOZIr0o",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:modulus-baselard.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "t50h0ANc-2a5018Apfg9Uj4xSsS-3ymnJjMqxgb0sMU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

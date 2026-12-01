@@ -1,8 +1,8 @@
 {
 	"url": "https://account.brightblur.app/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.0.0-spaces-alpha-20261117141222",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795930558454,
-	"errorAt": null
+	"errorAt": 1796135952229
 }

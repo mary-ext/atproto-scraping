@@ -1,9 +1,9 @@
 {
 	"did": "did:web:octonion-bolo.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "YSchq7KXWhGJ90hjIl1a8vMdPam6C9aijshy_fPWOxo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

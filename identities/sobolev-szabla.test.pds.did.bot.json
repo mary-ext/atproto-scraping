@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sobolev-szabla.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "ao0U2-OKLdr5oQHhCdeSkeTQZ-L0yiHb5w4YOjt4K70",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

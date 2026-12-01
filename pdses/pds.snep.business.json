@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.snep.business/",
 	"status": "online",
-	"version": "mow",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
 	"errorAt": null

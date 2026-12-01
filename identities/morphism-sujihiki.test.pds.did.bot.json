@@ -1,9 +1,9 @@
 {
 	"did": "did:web:morphism-sujihiki.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "r_XKcVolYCSos2f6YSXO7_kqwNocmUtIn1DHhc8UEIs",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

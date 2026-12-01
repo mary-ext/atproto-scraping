@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.staging.wrok.in/",
 	"status": "online",
-	"inviteCodeRequired": false,
+	"inviteCodeRequired": true,
 	"firstSeenAt": 1796018886917,
 	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:countable-kris.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "5iU2dJ7tIZYeMUrfYjKIfy2v9cxnblb4E2v9CxbrlI0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

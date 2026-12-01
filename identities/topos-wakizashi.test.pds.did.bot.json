@@ -1,9 +1,9 @@
 {
 	"did": "did:web:topos-wakizashi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "8Ia4XWnSzdHBWEIQD-zPv2F5vQgB0YouYDhGj0hFNgc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

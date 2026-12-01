@@ -1,9 +1,9 @@
 {
 	"did": "did:web:dense-jambiya.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"hash": "o5_161eYUWXO9A87CBi6dK-Lwsw1FU5sGY8Ntt63Afg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }
