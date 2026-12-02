@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.nimeses.com/",
 	"status": "online",
-	"version": "tranquil 0.8.0",
+	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1793506936953,
 	"errorAt": null

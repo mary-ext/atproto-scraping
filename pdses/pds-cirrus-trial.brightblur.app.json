@@ -1,7 +1,7 @@
 {
 	"url": "https://pds-cirrus-trial.brightblur.app/",
-	"status": "online",
+	"status": "offline",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796018886917,
-	"errorAt": null
+	"errorAt": 1796243144164
 }

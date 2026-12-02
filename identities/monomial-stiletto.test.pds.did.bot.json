@@ -1,9 +1,9 @@
 {
 	"did": "did:web:monomial-stiletto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "SFqQXnHoA4aqO2EEXZgdFg6DHpXoU2Drm3W8_fysO4Q",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:ergodic-espadon.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "gU3MF_Ec6MSnBcWnXIKtBKiRqc4A8gw3QYF59FIlq0I",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

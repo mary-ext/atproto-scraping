@@ -1,8 +1,8 @@
 {
 	"url": "https://craps-ascii-hampshire-championships.trycloudflare.com/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.5.1",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1795761714754,
-	"errorAt": null
+	"errorAt": 1796243144164
 }

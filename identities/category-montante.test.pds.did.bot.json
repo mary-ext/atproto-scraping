@@ -1,9 +1,9 @@
 {
 	"did": "did:web:category-montante.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "lagnvYjgCWxPI9hWontrVtQI_mGmBMkGx6TsYwuQjaU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

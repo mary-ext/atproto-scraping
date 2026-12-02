@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.mattriley.work/",
-	"status": "offline",
+	"status": "online",
 	"version": "tranquil 0.6.5",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1781052695768,
-	"errorAt": 1796135952229
+	"errorAt": null
 }

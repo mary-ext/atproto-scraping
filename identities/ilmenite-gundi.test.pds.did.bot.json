@@ -1,9 +1,9 @@
 {
 	"did": "did:web:ilmenite-gundi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "NuA3bii92T8ujWXNzewCTGO5CzicKQ7Rm7NiiAIBzEk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

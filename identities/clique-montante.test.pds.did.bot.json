@@ -1,9 +1,9 @@
 {
 	"did": "did:web:clique-montante.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "cKgEl6OvPioPH57o9RBUL2RSm8i3S7BK3XDOTeiO2YI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orthogonal-harpe.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "McxrdwTyKAhqrLqSara9KcM-DoNiPfaI-W0YjybZ9-g",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

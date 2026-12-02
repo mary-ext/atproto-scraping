@@ -1,9 +1,9 @@
 {
 	"did": "did:web:radical-tanto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "lQgsCbeAuLMlagGPgUc0yDEllV4u2zIYQcvyPmKVwK4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

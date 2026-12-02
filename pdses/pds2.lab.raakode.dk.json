@@ -1,7 +1,7 @@
 {
 	"url": "https://pds2.lab.raakode.dk/",
 	"status": "online",
-	"version": "0.5.29",
+	"version": "0.6.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789095540985,
 	"errorAt": null

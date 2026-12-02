@@ -1,8 +1,8 @@
 {
 	"url": "https://blusher.us-east.host.bsky.network/",
-	"status": "offline",
-	"version": "git-14df76d",
+	"status": "online",
+	"version": "git-fe4a2fe",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796135952229
+	"errorAt": null
 }

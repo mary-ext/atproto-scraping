@@ -1,9 +1,9 @@
 {
 	"did": "did:web:gradient-usuba.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "ihrznY5XmiJA46NmS58tkKcixODWAhK1ZS-jqT7AmZ0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

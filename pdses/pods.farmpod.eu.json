@@ -1,7 +1,7 @@
 {
 	"url": "https://pods.farmpod.eu/",
 	"status": "online",
-	"version": "custorium v0.8.14",
+	"version": "custorium v0.9.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
 	"errorAt": null

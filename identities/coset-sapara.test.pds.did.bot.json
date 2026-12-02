@@ -1,9 +1,9 @@
 {
 	"did": "did:web:coset-sapara.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "f5HbHGqyJWM7K9AIZlgOhtcAk3tqT4Sa1kBbKFUkXto",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

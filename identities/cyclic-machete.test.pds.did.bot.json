@@ -1,0 +1,9 @@
+{
+	"did": "did:web:cyclic-machete.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796241748173,
+	"errorAt": null,
+	"hash": "S01l15Amhl663AAsYhmp2vNUw5k4u_ffIYHEoqz3Mh0",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

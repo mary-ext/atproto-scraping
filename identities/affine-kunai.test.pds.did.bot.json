@@ -1,0 +1,9 @@
+{
+	"did": "did:web:affine-kunai.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796241748173,
+	"errorAt": null,
+	"hash": "66T7WiC5qhNvfRXPaQvXL4mV03sNhkwAvtx70SsNJyk",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

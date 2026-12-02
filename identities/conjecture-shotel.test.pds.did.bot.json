@@ -1,9 +1,9 @@
 {
 	"did": "did:web:conjecture-shotel.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "BkHNNzHyvemnwOUFUGteEtp8FJnHWfn4WONcOXVE5Rs",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

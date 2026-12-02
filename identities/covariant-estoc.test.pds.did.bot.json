@@ -1,9 +1,9 @@
 {
 	"did": "did:web:covariant-estoc.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "H7oA0qGsvW3K1pZT_p8wDxMcX7lV3EWbyuZQu5mmKG4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

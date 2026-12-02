@@ -1,9 +1,9 @@
 {
 	"did": "did:web:surjection-kaiken.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "awnL1DeGRL7e2XssLyuXssaDK2eqPDsHBZovq0dlG6g",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

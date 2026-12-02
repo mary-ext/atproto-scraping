@@ -1,6 +1,7 @@
 {
 	"url": "https://knot.wmpkamp.com/",
-	"status": "unreachable",
+	"status": "online",
+	"version": "knot 1.20.1",
 	"firstSeenAt": 1796134463114,
-	"errorAt": 1796135952229
+	"errorAt": null
 }

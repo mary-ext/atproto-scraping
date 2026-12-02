@@ -1,9 +1,9 @@
 {
 	"did": "did:web:fry69.dev",
 	"status": "offline",
-	"hash": "11Z2CaXNwg9aNZ_f01OJbqm4dAOEfL5CJufwMHBBmCk",
+	"hash": "zHGC_3dypUTXstcZC7MgWkXmzeLkMONsC0vzeb8I0AY",
 	"pds": "https://altq.net/",
 	"labeler": null,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796134463114
+	"errorAt": null
 }

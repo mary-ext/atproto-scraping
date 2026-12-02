@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sho23.social.clipsymphony.com",
-	"status": "online",
+	"status": "offline",
 	"hash": "MU67ZBVu17PBlzUwwNDzMTIi1GzBiWFZyM8BgTWarvQ",
 	"pds": "https://pds.social.clipsymphony.com/",
 	"labeler": null,
 	"firstSeenAt": 1795675784436,
-	"errorAt": null
+	"errorAt": 1796241748173
 }

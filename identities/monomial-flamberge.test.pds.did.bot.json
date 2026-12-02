@@ -1,9 +1,9 @@
 {
 	"did": "did:web:monomial-flamberge.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "JzJ44hOfMwmvwxP27iwHruZ6LfkUkCbMfFj4gxEfVlY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

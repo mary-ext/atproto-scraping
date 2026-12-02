@@ -1,0 +1,9 @@
+{
+	"did": "did:web:zeta-kris.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796241748173,
+	"errorAt": null,
+	"hash": "3CSAWdtSFGnhB989mTMYNG5028sZvEcW9kr8y7nDssQ",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

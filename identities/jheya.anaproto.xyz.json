@@ -1,9 +1,9 @@
 {
 	"did": "did:web:jheya.anaproto.xyz",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "ZT1Sx0lKyuzmqxoFas9fXDhYhpZ8luYA3SgKqIKwDGs",
 	"pds": "https://chrysalis.onely.space/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

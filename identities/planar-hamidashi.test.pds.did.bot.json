@@ -1,9 +1,9 @@
 {
 	"did": "did:web:planar-hamidashi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"hash": "PENohlMIwVP8ZafdUlb95xV1T0bQWEc8QD_xK0Dnz_I",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }
