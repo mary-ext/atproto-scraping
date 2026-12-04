@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.opendatingprotocol.com/",
 	"status": "online",
-	"version": "0.5.57",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794897029979,
 	"errorAt": null

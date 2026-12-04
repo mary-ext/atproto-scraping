@@ -1,9 +1,9 @@
 {
 	"did": "did:web:codomain-bebut.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "5UqsDK5n09PazkugMpfC1vlq27V2SY8F9vs-_RDPjmI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

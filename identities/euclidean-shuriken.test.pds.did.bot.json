@@ -1,9 +1,9 @@
 {
 	"did": "did:web:euclidean-shuriken.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "zCg3QDrdAFx3F8a5wuWLwPh-rUOAzHvOUEeUlfandyM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

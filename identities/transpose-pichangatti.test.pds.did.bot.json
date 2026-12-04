@@ -1,9 +1,9 @@
 {
 	"did": "did:web:transpose-pichangatti.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "FB_fFmNjHSrTJHTnCV_S5jMGMdPM4XdOuXWlpIvJ36o",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

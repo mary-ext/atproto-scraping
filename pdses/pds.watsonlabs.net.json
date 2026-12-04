@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.watsonlabs.net/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1785982902417,
-	"errorAt": 1796243144164
+	"errorAt": null
 }

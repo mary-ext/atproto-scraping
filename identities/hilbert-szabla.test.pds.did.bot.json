@@ -1,9 +1,9 @@
 {
 	"did": "did:web:hilbert-szabla.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "RAp1YxA3cjtsdCGdBdUV1znQabzqTWYATw0qkx0ghMk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

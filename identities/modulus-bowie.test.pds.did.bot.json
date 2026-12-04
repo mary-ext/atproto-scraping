@@ -1,9 +1,9 @@
 {
 	"did": "did:web:modulus-bowie.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "5q--8sw5wg3y2z4cWC72k-Hnr1iCVj4_Yo72x4CD2kI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

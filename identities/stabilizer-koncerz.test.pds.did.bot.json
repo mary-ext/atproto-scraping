@@ -1,9 +1,9 @@
 {
 	"did": "did:web:stabilizer-koncerz.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "YHhRrQGz_EInpE55ZdlU1NX_TSn4ucKC7LNQGLAt2S0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

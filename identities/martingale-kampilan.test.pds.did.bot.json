@@ -1,9 +1,9 @@
 {
 	"did": "did:web:martingale-kampilan.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "CpoBrxEqZVncbxGW6GVisnog6nyOWGGvmVXyVOV52wg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

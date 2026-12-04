@@ -1,9 +1,9 @@
 {
 	"did": "did:web:unitary-rondel-2.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "ynnhjORvrgJlZxutCAzhrprhnYTuoRr5_0cBdGm8Kso",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

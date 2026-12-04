@@ -1,9 +1,9 @@
 {
 	"did": "did:web:cokernel-chilanum.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "ksQ5nC4b4Q2-ir3JXRMAKSHb1NItJSkYVqumMDswDVo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

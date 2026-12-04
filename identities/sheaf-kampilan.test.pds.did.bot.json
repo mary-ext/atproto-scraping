@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sheaf-kampilan.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "BJCrVa7mBWBdQRMEH6dUzNJOEl5MrFS9jL-sz2RIG1E",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

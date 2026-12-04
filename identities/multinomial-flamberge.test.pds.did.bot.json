@@ -1,9 +1,9 @@
 {
 	"did": "did:web:multinomial-flamberge.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "DjdI6_aoSaUBsv_S4lKdlh_hUZXwyYNNJb5dW8mCQtk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

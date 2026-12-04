@@ -1,9 +1,9 @@
 {
 	"did": "did:web:modulus-bebut.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "1_05-iSLj0keXleaD5bLDSrrT2A44plvHtRM1qtYEJQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

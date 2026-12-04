@@ -1,7 +1,7 @@
 {
 	"url": "https://grilledcheese.app/",
 	"did": "did:plc:5jdjunle4twtclxozfbr4ho2",
-	"status": "online",
+	"status": "offline",
 	"firstSeenAt": 1790306667317,
-	"errorAt": null
+	"errorAt": 1796342736259
 }

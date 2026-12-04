@@ -1,9 +1,9 @@
 {
 	"did": "did:web:conglomerate-numbat.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "42WB1S_Xj_nzkqb7e0rq1uwca7aVCpqz5ZNYF4vMhVg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

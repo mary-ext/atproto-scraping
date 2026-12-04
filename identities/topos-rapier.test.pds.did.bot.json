@@ -1,9 +1,9 @@
 {
 	"did": "did:web:topos-rapier.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "QWdhKe5K0fbU5SqUW90s3MciJu2O5l23xm7Z9L7VIOA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

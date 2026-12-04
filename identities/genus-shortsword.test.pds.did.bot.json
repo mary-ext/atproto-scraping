@@ -1,9 +1,9 @@
 {
 	"did": "did:web:genus-shortsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "TyfWlUBZ_hMd-ZOyRyirzO41V9zg_9VduBMqgiyvr2o",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

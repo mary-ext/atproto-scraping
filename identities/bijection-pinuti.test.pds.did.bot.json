@@ -1,9 +1,9 @@
 {
 	"did": "did:web:bijection-pinuti.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "Nj1mq6GpTwg5tqrDaDJwYj2rIfg408_f5C9filSSFB4",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

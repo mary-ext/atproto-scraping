@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.crate.social/",
 	"status": "online",
-	"version": "1.3.0+7ca3fc13e94a1aa1444c7dde2e1e121ccc1c2f87",
+	"version": "1.3.0+c92bf0c18d761356a47db41e6799420bd5326a3c",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794372084053,
 	"errorAt": null

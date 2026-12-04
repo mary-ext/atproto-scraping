@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.meetwork.at/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.5051",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1795323737242,
-	"errorAt": 1796243144164
+	"errorAt": null
 }

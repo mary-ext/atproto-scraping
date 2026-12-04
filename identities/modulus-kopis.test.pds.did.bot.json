@@ -1,9 +1,9 @@
 {
 	"did": "did:web:modulus-kopis.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "YXPNuIkMsTN01K5B9EbEqSkzS0x0HPHRF5V9WLc_Nfg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

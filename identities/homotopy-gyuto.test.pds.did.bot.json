@@ -1,9 +1,9 @@
 {
 	"did": "did:web:homotopy-gyuto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "znNnBXHtOfJQM2D9RQVkv4_saNK5vhNys64zuQSUquU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

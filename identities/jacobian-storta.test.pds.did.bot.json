@@ -1,9 +1,9 @@
 {
 	"did": "did:web:jacobian-storta.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "bQP_TuowemEoU7pqw_-phQVD9VbN47gZWnVcUo2Bkhg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

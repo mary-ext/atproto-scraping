@@ -1,9 +1,9 @@
 {
 	"did": "did:web:convolution-schiavona.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "vrt78lyynAf-8jD3i75951NQ7CqDn7UKS8pmQnbJieQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

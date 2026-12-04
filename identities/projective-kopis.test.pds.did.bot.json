@@ -1,9 +1,9 @@
 {
 	"did": "did:web:projective-kopis.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "rytfoQPhIEAhaNPHZW0JLqBkZtMRP6XuFMX8R4q13jY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

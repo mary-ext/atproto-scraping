@@ -1,9 +1,9 @@
 {
 	"did": "did:web:gradient-katana.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "U5KKdrhy6f03j0npXNkekTGv4v54rnMWXCpJuN8sMXo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

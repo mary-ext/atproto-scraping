@@ -1,9 +1,9 @@
 {
 	"did": "did:web:polytope-gyuto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "Jj_sfLEO3KyyzRpvkD9zBZVBEXtGNLB3U8oZwyDyMqQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

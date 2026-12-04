@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orbit-greatsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "UbPNWMK9hEFwbzFS0nYXfCkymYUpBe3ggVnlTJe-VYY",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

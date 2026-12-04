@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.philly.pm/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.5065",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795675784436,
-	"errorAt": 1796243144164
+	"errorAt": null
 }

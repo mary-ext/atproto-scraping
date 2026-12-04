@@ -1,9 +1,9 @@
 {
 	"did": "did:web:normalizer-smallsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "c7na_TuQ-7BV79fj1PcJ3DXQ1UJvdg--97fSnO6l_dc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

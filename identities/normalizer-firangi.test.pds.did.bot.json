@@ -1,0 +1,9 @@
+{
+	"did": "did:web:normalizer-firangi.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796341452920,
+	"errorAt": null,
+	"hash": "qeuyd58tzmHZ2dlHCWt3GFjIDlALmtHVypZF_j8G0MU",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

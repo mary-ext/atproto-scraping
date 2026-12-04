@@ -1,8 +1,8 @@
 {
 	"url": "https://pds-staging.k8s.witchcraft.systems/",
-	"status": "online",
+	"status": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796241748173,
-	"errorAt": null
+	"errorAt": 1796342736259
 }

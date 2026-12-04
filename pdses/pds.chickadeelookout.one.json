@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.chickadeelookout.one/",
-	"status": "offline",
-	"version": "tranquil 0.8.0",
+	"status": "online",
+	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1781225637400,
-	"errorAt": 1796243144164
+	"errorAt": null
 }

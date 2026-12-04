@@ -1,9 +1,9 @@
 {
 	"did": "did:web:fibration-talwar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "LfzB-5ZPxz6fPObF--RWAaobKaSWdt_q7INyNYUFXxo",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:resultant-bolo.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "9sAuYeDS-gdfVV0LzshFLa3m4FuddnnGCGkj8LZSpYI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

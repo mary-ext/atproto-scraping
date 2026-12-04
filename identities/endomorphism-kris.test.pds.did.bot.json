@@ -1,9 +1,9 @@
 {
 	"did": "did:web:endomorphism-kris.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"hash": "QIRVjZK4ng6As3mQiCqXUxR_pDbM3zB5loHOKJIe1l8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }
