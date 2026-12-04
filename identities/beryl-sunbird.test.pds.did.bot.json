@@ -1,9 +1,9 @@
 {
 	"did": "did:web:beryl-sunbird.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "5kAv4uJxIGkayOarFRCSU7JMQo-uFhd3WxiI8Qeyem8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

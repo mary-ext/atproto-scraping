@@ -1,9 +1,9 @@
 {
 	"did": "did:web:matrix-shotel.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "BO3bfRH9AUacgkugqa4gzbpxgEDqxYc2V8bU9LHdao8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

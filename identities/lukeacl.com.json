@@ -1,9 +1,9 @@
 {
 	"did": "did:web:lukeacl.com",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "pKHeBQiS0TkNaDte66Qupyc7YKY_EidTwd9cE79Jt58",
 	"pds": "https://pds.lukeacl.com/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

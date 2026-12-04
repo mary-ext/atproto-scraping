@@ -1,9 +1,9 @@
 {
 	"did": "did:web:coefficient-spadroon.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "i07dJVeHKuEuzuxw8NqqPkMhnk6W41MUEWD_0ADbLHA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sheaf-rapier.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "hXHazS0IPp0mLmgaupiQECIjq8v99jXK0bjQUoCkK_8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

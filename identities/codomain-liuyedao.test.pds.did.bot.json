@@ -1,9 +1,9 @@
 {
 	"did": "did:web:codomain-liuyedao.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "-NFPKG7EhRjjhopUEzlUI5EN0Yt08yMMzFMDD2nX_fE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

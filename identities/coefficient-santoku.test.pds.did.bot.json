@@ -1,9 +1,9 @@
 {
 	"did": "did:web:coefficient-santoku.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "ddfCI-klYYgVcEWbrmwt66yom8SRbsSqCwTOYQTJ8-w",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

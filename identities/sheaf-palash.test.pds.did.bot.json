@@ -1,9 +1,9 @@
 {
 	"did": "did:web:sheaf-palash.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "nM2zSoc6vBsOP6k_8u9tQxQdwuAuvUtPTft7Tr7hHW0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

@@ -1,0 +1,9 @@
+{
+	"did": "did:web:tensor-flamberge.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796388954861,
+	"errorAt": null,
+	"hash": "5ZV4N2-enwmeGnTjJe3Qo8FIhyzxKWB02CnN-b0THMg",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

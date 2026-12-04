@@ -1,9 +1,9 @@
 {
 	"did": "did:web:alternating-messer.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "eR-JnKMeAfvuZLAbkB5J3ttpZYOYUxerKPt_h8KCvwE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

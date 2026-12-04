@@ -1,9 +1,9 @@
 {
 	"did": "did:web:induction-messer.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "ltEzsQAtMVfwwe0FX17igyymTvBS1PUUkUAMUVG6wLM",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

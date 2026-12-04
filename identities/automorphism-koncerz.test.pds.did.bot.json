@@ -1,9 +1,9 @@
 {
 	"did": "did:web:automorphism-koncerz.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "2toc0TOW5P3SjAlJRk9wxqu8_Ht1tA50pEGsoFgC0dU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

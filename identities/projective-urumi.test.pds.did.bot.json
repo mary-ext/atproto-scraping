@@ -1,9 +1,9 @@
 {
 	"did": "did:web:projective-urumi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "sC1IaD-CA3jE3FPJIRXum70s2TSD_HxuOc89S7JmAV8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:simplex-rhomphaia.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "ulu1zYAYTobGIEdS8HAzF7koxglCqADzLKu4LeDoaGE",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

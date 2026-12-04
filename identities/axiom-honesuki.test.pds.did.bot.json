@@ -1,9 +1,9 @@
 {
 	"did": "did:web:axiom-honesuki.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "VsMgz69007Dw-fCMR8gCjiC649mvjtJH-7TSSCCYBic",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

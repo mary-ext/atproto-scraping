@@ -1,8 +1,8 @@
 {
 	"url": "https://etnos-identity-host.giyaibo.workers.dev/",
-	"status": "online",
+	"status": "offline",
 	"version": "etnos-identity-host",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795153320933,
-	"errorAt": null
+	"errorAt": 1796389564442
 }

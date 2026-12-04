@@ -1,9 +1,9 @@
 {
 	"did": "did:web:transpose-poniard.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "i48HUxPoMyey2xLwMSz4oIcEznTESZya2iiU2nhuRfQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

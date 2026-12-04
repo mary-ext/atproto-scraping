@@ -1,9 +1,9 @@
 {
 	"did": "did:web:normalizer-shotel.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "Z6ezZCtHrienKKR9ro8jrpDA-tgoh33wjRROTVGUOKw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

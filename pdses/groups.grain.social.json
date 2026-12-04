@@ -1,8 +1,8 @@
 {
 	"url": "https://groups.grain.social/",
 	"status": "online",
-	"version": "0.9.0",
-	"inviteCodeRequired": true,
+	"version": "0.11.0",
+	"inviteCodeRequired": false,
 	"firstSeenAt": 1795761714754,
 	"errorAt": null
 }

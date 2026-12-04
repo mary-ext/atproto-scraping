@@ -1,9 +1,9 @@
 {
 	"did": "did:web:symmetric-falchion.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "7i_Vxy5_h1OJocuUX6w8ICZzrhzvMG1x-Uf5AHe_ID8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:dense-misericorde.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "1l2Wg10dyNLTs41NqW_JENwzzLmSYWP58gYd1m4moBA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

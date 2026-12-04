@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.ohmmmm.com/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.5.34",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795589893495,
-	"errorAt": null
+	"errorAt": 1796389564442
 }

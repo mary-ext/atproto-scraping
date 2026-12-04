@@ -1,9 +1,9 @@
 {
 	"did": "did:web:decidable-odachi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"hash": "AUCpp7puY7Kj7jUhCHWYQKnoD-ofwDuQi0HKcf_s6NA",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }
