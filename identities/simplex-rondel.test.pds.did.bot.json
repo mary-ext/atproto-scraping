@@ -1,9 +1,9 @@
 {
 	"did": "did:web:simplex-rondel.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"hash": "o2g4V0bbGXy_Xk94coQD8bZDHXForKfi8tbhJMCR94E",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796388954861,
+	"errorAt": null
 }

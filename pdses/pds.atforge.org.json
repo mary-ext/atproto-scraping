@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.atforge.org/",
 	"status": "online",
-	"version": "PDS1.1-ACCT.23-ID.13-INV.2-ADM.9-MOD.1-REPO.16-BLOB.7-OPS.18-SYNC.12-OAUTH.29-SP.21-UI.42-MFA.4-PROXY.12-CHAT.4-OBJ.1",
+	"version": "PDS1.1-ACCT.23-ID.13-INV.2-ADM.9-MOD.1-REPO.16-BLOB.7-OPS.19-SYNC.12-OAUTH.29-SP.21-UI.42-MFA.4-PROXY.13-CHAT.4-OBJ.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796241748173,
 	"errorAt": null

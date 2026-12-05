@@ -1,7 +1,7 @@
 {
 	"url": "https://ec2-13-61-190-180.eu-north-1.compute.amazonaws.com/",
-	"did": "did:plc:6zjqkupb4xa3q4nelhc56775",
+	"did": "did:plc:7c7tx56n64jhzezlwox5dja6",
 	"status": "unreachable",
 	"firstSeenAt": 1796388954861,
-	"errorAt": 1796389564442
+	"errorAt": 1796451240223
 }

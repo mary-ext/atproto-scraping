@@ -1,9 +1,9 @@
 {
 	"did": "did:web:matrix-koncerz.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"hash": "RYdOewo7teViZpCGLRakQR2Kl5TIbaqt71_JqrB7FmI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796388954861,
+	"errorAt": null
 }

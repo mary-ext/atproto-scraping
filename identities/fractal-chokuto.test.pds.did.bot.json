@@ -1,9 +1,9 @@
 {
 	"did": "did:web:fractal-chokuto.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"hash": "KfOehP2c6p54A3VE3GfnFiDWM7mbwGiH-lJAJWOA524",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796388954861,
+	"errorAt": null
 }

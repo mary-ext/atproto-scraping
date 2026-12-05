@@ -1,9 +1,9 @@
 {
 	"did": "did:web:orbit-deba.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"hash": "P0k14z6sJcBGkZCSfIUO-esNqhEsIhxk9zaNXang3pw",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796388954861,
+	"errorAt": null
 }

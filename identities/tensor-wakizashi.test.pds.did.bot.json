@@ -1,9 +1,9 @@
 {
 	"did": "did:web:tensor-wakizashi.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"hash": "WKUiYfbHf5N5DqlJLx6hNnknJmjC3xjN843_YATYk1Y",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796388954861,
+	"errorAt": null
 }

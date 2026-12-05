@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.porchsocial.app/",
 	"status": "online",
-	"version": "0.6.1",
+	"version": "0.6.3",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796341452920,
 	"errorAt": null

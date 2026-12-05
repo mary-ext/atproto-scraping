@@ -1,9 +1,9 @@
 {
 	"did": "did:web:isomorphism-koncerz.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"hash": "IzOShK5-DHBOG6-bz5bHxSSxqCB92I3_k8_b1P2XTF0",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796388954861,
+	"errorAt": null
 }

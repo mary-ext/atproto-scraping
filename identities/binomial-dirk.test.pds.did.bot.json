@@ -1,9 +1,9 @@
 {
 	"did": "did:web:binomial-dirk.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"hash": "0BmlF4VRKw_oNN2RgSDD5GIXzHRbX1N_vBMSBvsBW-A",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796388954861,
+	"errorAt": null
 }

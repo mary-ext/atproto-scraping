@@ -1,9 +1,9 @@
 {
 	"did": "did:web:corollary-rhomphaia.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"hash": "ZudDqoJAbO0gLrKycv1k5JsOMdw1r1iPyDQqFG8qH2w",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796388954861,
+	"errorAt": null
 }

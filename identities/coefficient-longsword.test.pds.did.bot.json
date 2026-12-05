@@ -1,9 +1,9 @@
 {
 	"did": "did:web:coefficient-longsword.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"hash": "aRc5d4xTUtP9ll1gSAo6o5mucNjPwEFsNYkM9u_AWpc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796388954861,
+	"errorAt": null
 }

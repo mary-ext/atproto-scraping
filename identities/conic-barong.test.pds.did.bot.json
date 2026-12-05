@@ -1,9 +1,9 @@
 {
 	"did": "did:web:conic-barong.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"hash": "o_MrOPYpIEMOB-Ffh4iu57Fzm0YAU1jjeCk7KXXsKx8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796388954861,
+	"errorAt": null
 }

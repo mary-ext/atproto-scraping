@@ -1,8 +1,8 @@
 {
 	"url": "https://truanon-labeler.fly.dev/",
 	"did": "did:plc:wcgz2los3zp2mpcgujsdb37p",
-	"status": "online",
+	"status": "offline",
 	"version": "0.2.0",
 	"firstSeenAt": 1796018886917,
-	"errorAt": null
+	"errorAt": 1796451240223
 }

@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.biscuits.at/",
-	"status": "online",
+	"status": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1788490425346,
-	"errorAt": null
+	"errorAt": 1796451240223
 }

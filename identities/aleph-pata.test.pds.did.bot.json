@@ -1,9 +1,9 @@
 {
 	"did": "did:web:aleph-pata.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"hash": "-oWVmv1_lYkCrW9uSYm4iFaRoWRBKy4mdl_2gVMjcpc",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796388954861,
+	"errorAt": null
 }
