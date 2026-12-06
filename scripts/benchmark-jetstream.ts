@@ -85,7 +85,7 @@ function benchmarkInstance(url: string): Promise<BenchmarkResult> {
 			ws.send(
 				JSON.stringify({
 					type: 'options_update',
-					payload: { wantedCollections: [] },
+					payload: { wantedCollections: ['invalid.nsid.record'] },
 				}),
 			);
 		});
@@ -151,6 +151,7 @@ for (const url of INSTANCES) {
 	const host = new URL(url).hostname;
 	console.log(`benchmarking ${host}...`);
 
+	// oxlint-disable-next-line no-await-in-loop -- benchmark instances sequentially to avoid contention
 	const result = await benchmarkInstance(url);
 	results.push(result);
 
