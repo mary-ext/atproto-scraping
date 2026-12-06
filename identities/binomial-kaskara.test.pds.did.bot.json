@@ -1,9 +1,9 @@
 {
 	"did": "did:web:binomial-kaskara.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796450336844,
-	"errorAt": null,
 	"hash": "1no2ODRiPKwU0msQcVjqN4Hw0kk7Tz6d6mPmEGeyyLs",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796450336844,
+	"errorAt": null
 }

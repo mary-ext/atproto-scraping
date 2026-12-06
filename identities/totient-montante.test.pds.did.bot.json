@@ -1,9 +1,9 @@
 {
 	"did": "did:web:totient-montante.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796450336844,
-	"errorAt": null,
 	"hash": "81Uqu99OQ14FZcWYDrYQmatYw14YMvhRGy5fNnsyREU",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796450336844,
+	"errorAt": null
 }

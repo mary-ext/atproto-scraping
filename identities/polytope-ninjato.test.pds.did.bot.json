@@ -1,9 +1,9 @@
 {
 	"did": "did:web:polytope-ninjato.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796450336844,
-	"errorAt": null,
 	"hash": "6oHGm-xX6S6hcZFWD2exyjfGv2UKfkCV88T-vPGfAhg",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796450336844,
+	"errorAt": null
 }

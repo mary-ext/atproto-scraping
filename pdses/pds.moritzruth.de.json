@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.moritzruth.de/",
-	"status": "online",
+	"status": "offline",
 	"version": null,
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784340715391,
-	"errorAt": null
+	"errorAt": 1796537142157
 }

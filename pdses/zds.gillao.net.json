@@ -1,8 +1,8 @@
 {
 	"url": "https://zds.gillao.net/",
-	"status": "online",
+	"status": "offline",
 	"version": "v0.25.8",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792119983106,
-	"errorAt": null
+	"errorAt": 1796537142157
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:scalar-pata.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796450336844,
-	"errorAt": null,
 	"hash": "kKtTpoy4uJCcZ7bBjxzMT-fz6hKxopQxuZ8C1euww_U",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796450336844,
+	"errorAt": null
 }

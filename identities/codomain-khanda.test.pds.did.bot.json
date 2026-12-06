@@ -1,9 +1,9 @@
 {
 	"did": "did:web:codomain-khanda.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796450336844,
-	"errorAt": null,
 	"hash": "qMY5fQl6jwT_wpdNHGjtPIHI4dW8r1a7Xq6AUgwVdgI",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796450336844,
+	"errorAt": null
 }

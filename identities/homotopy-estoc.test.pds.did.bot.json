@@ -1,9 +1,9 @@
 {
 	"did": "did:web:homotopy-estoc.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796450336844,
-	"errorAt": null,
 	"hash": "lrZFFK8g-uGzfriWD6T8CK7eyxHN3jJFzs4SzJS47og",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796450336844,
+	"errorAt": null
 }

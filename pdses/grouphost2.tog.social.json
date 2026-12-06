@@ -1,8 +1,8 @@
 {
 	"url": "https://grouphost2.tog.social/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.10.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796341452920,
-	"errorAt": null
+	"errorAt": 1796537142157
 }

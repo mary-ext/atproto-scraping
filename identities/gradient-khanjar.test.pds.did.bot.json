@@ -1,9 +1,9 @@
 {
 	"did": "did:web:gradient-khanjar.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796450336844,
-	"errorAt": null,
 	"hash": "qm29XBciJLq67UQaD1cR0aUpMJXJEPJfAg3zsaEnJ7s",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796450336844,
+	"errorAt": null
 }

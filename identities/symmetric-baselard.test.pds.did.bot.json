@@ -1,0 +1,9 @@
+{
+	"did": "did:web:symmetric-baselard.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796536066507,
+	"errorAt": null,
+	"hash": "1Uh0sZJzQgV4VWEWqTondnc-XUiGYWIuR0L6VeLJ854",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

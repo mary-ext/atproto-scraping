@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.scuba323.com/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794897029979,
-	"errorAt": 1796451240223
+	"errorAt": null
 }

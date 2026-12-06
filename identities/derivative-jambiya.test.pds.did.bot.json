@@ -1,9 +1,9 @@
 {
 	"did": "did:web:derivative-jambiya.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796450336844,
-	"errorAt": null,
 	"hash": "1tqRSVdC73wsJSMUeuF1IK9qMyoQ78sKZwV4JskJve8",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796450336844,
+	"errorAt": null
 }

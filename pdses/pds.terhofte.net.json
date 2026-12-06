@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.terhofte.net/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792984264159,
-	"errorAt": 1796389564442
+	"errorAt": null
 }

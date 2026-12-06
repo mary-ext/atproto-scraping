@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.hextheory.games/",
-	"status": "online",
+	"status": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796018886917,
-	"errorAt": null
+	"errorAt": 1796537142157
 }

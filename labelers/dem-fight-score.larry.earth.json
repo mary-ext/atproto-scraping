@@ -1,7 +1,7 @@
 {
 	"url": "https://dem-fight-score.larry.earth/",
 	"did": "did:plc:dmgga7qx7u6vjjqp3snshga4",
-	"status": "unreachable",
+	"status": "online",
 	"firstSeenAt": 1796388954861,
-	"errorAt": 1796389564442
+	"errorAt": null
 }

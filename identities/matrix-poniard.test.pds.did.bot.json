@@ -1,0 +1,9 @@
+{
+	"did": "did:web:matrix-poniard.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796536066507,
+	"errorAt": null,
+	"hash": "2Gs5gWuU1VEXen9mpztxP3w2PnnuywXhR1UJd8wwg5M",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}
