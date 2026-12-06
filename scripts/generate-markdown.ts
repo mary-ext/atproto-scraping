@@ -1,5 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
+import { MAX_FAILURE_DAYS } from '../src/constants.ts';
 import { readEntityDir } from '../src/io.ts';
 import { labelerSchema, pdsSchema } from '../src/state.ts';
 
@@ -22,7 +23,7 @@ Last updated: {{time}}[^1]
 Found by enumerating plc.directory and bsky.network, some instances might not be
 part of mainnet.
 
-Instances that have not been active for more than 14 days gets dropped off from this list.
+Instances that have not been active for more than ${MAX_FAILURE_DAYS} days gets dropped off from this list.
 
 ## Personal data servers
 

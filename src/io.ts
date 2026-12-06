@@ -3,19 +3,6 @@ import { glob, readFile, rm, writeFile } from 'node:fs/promises';
 import type * as v from '@badrap/valita';
 import { dequal } from 'dequal';
 
-/** Read + validate a single entity file. Returns undefined if the file doesn't exist. */
-export const readEntity = async <T>(path: string, schema: v.Type<T>): Promise<T | undefined> => {
-	let raw: string;
-
-	try {
-		raw = await readFile(path, 'utf-8');
-	} catch {
-		return undefined;
-	}
-
-	return schema.parse(JSON.parse(raw), { mode: 'passthrough' });
-};
-
 /** Read all entity files from a directory. Returns a Map of filename (without .json) → parsed entity. */
 export const readEntityDir = async <T>(dir: string, schema: v.Type<T>): Promise<Map<string, T>> => {
 	const entries: [string, T][] = [];

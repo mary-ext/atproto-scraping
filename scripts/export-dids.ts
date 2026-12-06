@@ -119,6 +119,7 @@ const trackLabeler = (url: string, did: string) => {
 	do {
 		const url = `${PLC_URL}/export?count=${limit}` + (after ? `&after=${after}` : '');
 
+		// oxlint-disable-next-line no-await-in-loop -- cursor pagination is sequential
 		const response = await get(url);
 		const stream = response.body!.pipeThrough(new TextDecoderStream()).pipeThrough(new LineBreakStream());
 
@@ -126,6 +127,7 @@ const trackLabeler = (url: string, did: string) => {
 
 		let count = 0;
 
+		// oxlint-disable-next-line no-await-in-loop -- draining stream per cursor page
 		for await (const raw of stream) {
 			const json = JSON.parse(raw) as ExportEntry;
 			const { did, operation, createdAt } = json;
@@ -368,8 +370,8 @@ const trackLabeler = (url: string, did: string) => {
 	await writeFile(STATE_FILE, JSON.stringify(cursors, null, '\t') + '\n');
 }
 
-async function get(url: string, signal?: AbortSignal): Promise<Response> {
-	const response = await fetch(url, { signal, headers: DEFAULT_HEADERS });
+async function get(url: string): Promise<Response> {
+	const response = await fetch(url, { headers: DEFAULT_HEADERS });
 
 	if (response.status === 429) {
 		const delay = 90_000;
@@ -377,7 +379,7 @@ async function get(url: string, signal?: AbortSignal): Promise<Response> {
 		console.log(`[-] ratelimited, waiting ${delay} ms`);
 
 		await sleep(delay);
-		return get(url, signal);
+		return get(url);
 	}
 
 	if (!response.ok) {

@@ -1,7 +1,6 @@
-export const PLC_URL = `https://plc.directory`;
-export const RELAY_URL = `https://relay1.us-west.bsky.network`;
+export const PLC_URL = 'https://plc.directory';
 
-export const JETSTREAM_URL = `wss://jetstream1.us-east.fire.hose.cam`;
+export const JETSTREAM_URL = 'wss://jetstream1.us-east.fire.hose.cam';
 
 /** If `now` and `errorAt` has passed this amount of days, it should stop tracking. */
 export const MAX_FAILURE_DAYS = 14;
