@@ -310,7 +310,7 @@ const trackLabeler = (url: string, did: string) => {
 
 				entry.errorAt = null;
 
-				if (entry.status === 'unreachable') {
+				if (entry.status !== 'online') {
 					entry.status = 'online';
 				}
 
