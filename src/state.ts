@@ -14,13 +14,19 @@ const status = v.picklist(['online', 'offline', 'unreachable']);
 
 export type EntityStatus = v.InferOutput<typeof status>;
 
-// Per-entity schemas
+const relayStatus = v.picklist(['active', 'idle', 'offline', 'banned', 'throttled']);
+
+export type RelayHostStatus = v.InferOutput<typeof relayStatus>;
+
+// #region per-entity schemas
 
 export const pdsSchema = v.object({
 	url: v.string(),
 	status: status,
+	relayStatus: v.optional(v.nullable(relayStatus)),
 	version: v.optional(v.nullable(v.string())),
 	inviteCodeRequired: v.optional(v.boolean()),
+	availableUserDomains: v.optional(v.array(v.string())),
 	firstSeenAt: dateInt,
 
 	errorAt: v.nullable(dateInt),
@@ -53,7 +59,9 @@ export const identitySchema = v.object({
 
 export type IdentityEntry = v.InferOutput<typeof identitySchema>;
 
-// Cursor-only state (persisted in state.json)
+// #endregion
+
+// #region cursor-only state (persisted in state.json)
 
 export const cursorState = v.object({
 	plc: v.object({
@@ -65,3 +73,5 @@ export const cursorState = v.object({
 });
 
 export type CursorState = v.InferOutput<typeof cursorState>;
+
+// #endregion
