@@ -1,9 +1,9 @@
 import * as QueryLabels from '@atcute/atproto/types/label/queryLabels';
 import * as DescribeServer from '@atcute/atproto/types/server/describeServer';
 import { Client, ok, simpleFetchHandler } from '@atcute/client';
-import * as v from '@badrap/valita';
 import { differenceInDays } from 'date-fns/differenceInDays';
 import pmap from 'p-map';
+import * as v from 'valibot';
 
 import { DEFAULT_HEADERS, MAX_FAILURE_DAYS } from '../src/constants.ts';
 import { readEntityDir, removeEntity, writeEntity } from '../src/io.ts';
@@ -13,7 +13,7 @@ import { jsonFetch } from '../src/utils/json-fetch.ts';
 const now = Date.now();
 
 const offHealthResponse = v.object({
-	version: v.string().assert((input) => input.length <= 130),
+	version: v.pipe(v.string(), v.maxLength(130)),
 });
 
 // Load entities
@@ -146,7 +146,7 @@ async function getVersion(client: Client, prev: string | null | undefined) {
 	try {
 		// oxlint-disable-next-line typescript/no-unsafe-type-assertion
 		const response = await client.get('_health' as any, { headers: DEFAULT_HEADERS, as: 'json' });
-		const { version } = offHealthResponse.parse(response.data, { mode: 'passthrough' });
+		const { version } = v.parse(offHealthResponse, response.data);
 
 		return /^[0-9a-f]{40}$/.test(version) ? `git-${version.slice(0, 7)}` : version;
 	} catch {

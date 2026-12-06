@@ -13,11 +13,11 @@
 		"@atcute/identity-resolver": "^2.0.3",
 		"@atcute/jetstream": "^2.2.1",
 		"@atcute/lexicons": "^2.1.1",
-		"@badrap/valita": "^0.4.6",
 		"date-fns": "^4.4.0",
 		"dequal": "^2.0.3",
 		"p-map": "^7.1.1",
-		"tldts": "^7.6.4"
+		"tldts": "^7.6.4",
+		"valibot": "^1.6.0"
 	},
 	"devDependencies": {
 		"@mary-ext/oxlint-rules": "^0.1.2",

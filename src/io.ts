@@ -1,10 +1,13 @@
 import { glob, readFile, rm, writeFile } from 'node:fs/promises';
 
-import type * as v from '@badrap/valita';
 import { dequal } from 'dequal';
+import * as v from 'valibot';
 
 /** Read all entity files from a directory. Returns a Map of filename (without .json) → parsed entity. */
-export const readEntityDir = async <T>(dir: string, schema: v.Type<T>): Promise<Map<string, T>> => {
+export const readEntityDir = async <T>(
+	dir: string,
+	schema: v.GenericSchema<unknown, T>,
+): Promise<Map<string, T>> => {
 	const entries: [string, T][] = [];
 
 	for await (const relname of glob('*.json', { cwd: dir })) {
@@ -12,7 +15,7 @@ export const readEntityDir = async <T>(dir: string, schema: v.Type<T>): Promise<
 		const absname = `${dir}/${relname}`;
 
 		const raw = await readFile(absname, 'utf-8');
-		const parsed = schema.parse(JSON.parse(raw), { mode: 'passthrough' });
+		const parsed = v.parse(schema, JSON.parse(raw));
 
 		entries.push([key, parsed]);
 	}

@@ -6,6 +6,7 @@ import { AtprotoWebDidDocumentResolver } from '@atcute/identity-resolver';
 import { JetstreamSubscription } from '@atcute/jetstream';
 import { differenceInDays } from 'date-fns/differenceInDays';
 import pmap from 'p-map';
+import * as v from 'valibot';
 
 import {
 	DEFAULT_HEADERS,
@@ -38,7 +39,7 @@ let state: CursorState | undefined;
 {
 	try {
 		const source = await readFile(STATE_FILE, 'utf-8');
-		state = cursorState.parse(JSON.parse(source));
+		state = v.parse(cursorState, JSON.parse(source));
 	} catch {
 		/* empty */
 	}
@@ -110,6 +111,27 @@ const trackLabeler = (url: string, did: string) => {
 
 // Iterate through PLC events
 {
+	const plcServiceSchema = v.object({
+		endpoint: v.optional(v.string()),
+	});
+
+	const plcExportEntrySchema = v.object({
+		did: v.string(),
+		createdAt: v.string(),
+		operation: v.union([
+			v.object({
+				type: v.literal('plc_operation'),
+				services: v.object({
+					atproto_pds: v.optional(plcServiceSchema),
+					atproto_labeler: v.optional(plcServiceSchema),
+				}),
+			}),
+			v.object({
+				type: v.string(),
+			}),
+		]),
+	});
+
 	const limit = 1000;
 	let after: string | undefined = plcCursor;
 
@@ -129,10 +151,10 @@ const trackLabeler = (url: string, did: string) => {
 
 		// oxlint-disable-next-line no-await-in-loop -- draining stream per cursor page
 		for await (const raw of stream) {
-			const json = JSON.parse(raw) as ExportEntry;
+			const json = v.parse(plcExportEntrySchema, JSON.parse(raw));
 			const { did, operation, createdAt } = json;
 
-			if (operation.type === 'plc_operation') {
+			if (operation.type === 'plc_operation' && 'services' in operation) {
 				const pds = coerceServiceEndpoint(operation.services.atproto_pds?.endpoint);
 				const labeler = coerceServiceEndpoint(operation.services.atproto_labeler?.endpoint);
 
@@ -159,47 +181,6 @@ const trackLabeler = (url: string, did: string) => {
 	} while (after !== undefined);
 
 	console.log(`  ending ${plcCursor || '<root>'}`);
-
-	interface ExportEntry {
-		did: string;
-		operation: PlcOperation;
-		cid: string;
-		nullified: boolean;
-		createdAt: string;
-	}
-
-	type PlcOperation = LegacyGenesisOp | OperationOp | TombstoneOp;
-
-	interface OperationOp {
-		type: 'plc_operation';
-		rotationKeys: string[];
-		verificationMethods: Record<string, string>;
-		alsoKnownAs: string[];
-		services: Record<string, Service | undefined>;
-		prev: string | null;
-		sig: string;
-	}
-
-	interface TombstoneOp {
-		type: 'plc_tombstone';
-		prev: string;
-		sig: string;
-	}
-
-	interface LegacyGenesisOp {
-		type: 'create';
-		signingKey: string;
-		recoveryKey: string;
-		handle: string;
-		service: string;
-		prev: string | null;
-		sig: string;
-	}
-
-	interface Service {
-		type: string;
-		endpoint: string;
-	}
 }
 
 // Watch the relay to find any did:web identities

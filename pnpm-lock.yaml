@@ -26,9 +26,6 @@ importers:
       '@atcute/lexicons':
         specifier: ^2.1.1
         version: 2.1.1
-      '@badrap/valita':
-        specifier: ^0.4.6
-        version: 0.4.6
       date-fns:
         specifier: ^4.4.0
         version: 4.4.0
@@ -41,6 +38,9 @@ importers:
       tldts:
         specifier: ^7.6.4
         version: 7.6.4
+      valibot:
+        specifier: ^1.6.0
+        version: 1.6.0
     devDependencies:
       '@mary-ext/oxlint-rules':
         specifier: ^0.1.2
@@ -113,10 +113,6 @@ packages:
 
   '@atcute/util-text@1.3.4':
     resolution: {integrity: sha512-u2UAM7iSM09sQaSG9jtxWFSPgB8boVj50/BoyMvYnhVgGBu+nXIuAcdDUQCsZA44YZgTPPhN/b86JX+jH7SPzQ==}
-
-  '@badrap/valita@0.4.6':
-    resolution: {integrity: sha512-4kdqcjyxo/8RQ8ayjms47HCWZIF5981oE5nIenbfThKDxWXtEHKipAOWlflpPJzZx9y/JWYQkp18Awr7VuepFg==}
-    engines: {node: '>= 18'}
 
   '@mary-ext/ds-queue@0.1.0':
     resolution: {integrity: sha512-7CIK/NZrACIzPq2x8SyRFMe7glujx4v1foQfJV6/WOvfosMcn/XOX+ZzrGo3+vjIGE5aEmQpFjWO3lktnOu+xQ==}
@@ -612,8 +608,6 @@ snapshots:
   '@atcute/util-text@1.3.4':
     dependencies:
       unicode-segmenter: 0.17.3
-
-  '@badrap/valita@0.4.6': {}
 
   '@mary-ext/ds-queue@0.1.0': {}
 

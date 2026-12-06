@@ -1,68 +1,63 @@
-import * as v from '@badrap/valita';
+import * as v from 'valibot';
 
-const dateInt = v.number().chain((value) => {
-	const date = new Date(value);
-	const ts = date.getTime();
+const dateInt = v.pipe(
+	v.number(),
+	v.transform((value) => new Date(value).getTime()),
+	v.check((ts) => !Number.isNaN(ts), 'invalid date'),
+);
 
-	if (Number.isNaN(ts)) {
-		return v.err(`invalid date`);
-	}
+const status = v.picklist(['online', 'offline', 'unreachable']);
 
-	return v.ok(ts);
-});
-
-const status = v.union(v.literal('online'), v.literal('offline'), v.literal('unreachable'));
-
-export type EntityStatus = v.Infer<typeof status>;
+export type EntityStatus = v.InferOutput<typeof status>;
 
 // Per-entity schemas
 
 export const pdsSchema = v.object({
 	url: v.string(),
 	status: status,
-	version: v.string().nullable().optional(),
-	inviteCodeRequired: v.boolean().optional(),
+	version: v.optional(v.nullable(v.string())),
+	inviteCodeRequired: v.optional(v.boolean()),
 	firstSeenAt: dateInt,
 
-	errorAt: dateInt.nullable(),
+	errorAt: v.nullable(dateInt),
 });
 
-export type PDSEntry = v.Infer<typeof pdsSchema>;
+export type PDSEntry = v.InferOutput<typeof pdsSchema>;
 
 export const labelerSchema = v.object({
 	url: v.string(),
 	did: v.string(),
 	status: status,
-	version: v.string().nullable().optional(),
+	version: v.optional(v.nullable(v.string())),
 	firstSeenAt: dateInt,
 
-	errorAt: dateInt.nullable(),
+	errorAt: v.nullable(dateInt),
 });
 
-export type LabelerEntry = v.Infer<typeof labelerSchema>;
+export type LabelerEntry = v.InferOutput<typeof labelerSchema>;
 
 export const identitySchema = v.object({
 	did: v.string(),
 	status: status,
-	hash: v.string().optional(),
-	pds: v.string().nullable().optional(),
-	labeler: v.string().nullable().optional(),
+	hash: v.optional(v.string()),
+	pds: v.optional(v.nullable(v.string())),
+	labeler: v.optional(v.nullable(v.string())),
 	firstSeenAt: dateInt,
 
-	errorAt: dateInt.nullable(),
+	errorAt: v.nullable(dateInt),
 });
 
-export type IdentityEntry = v.Infer<typeof identitySchema>;
+export type IdentityEntry = v.InferOutput<typeof identitySchema>;
 
 // Cursor-only state (persisted in state.json)
 
 export const cursorState = v.object({
 	plc: v.object({
-		cursor: v.string().optional(),
+		cursor: v.optional(v.string()),
 	}),
 	firehose: v.object({
-		cursor: v.number().optional(),
+		cursor: v.optional(v.number()),
 	}),
 });
 
-export type CursorState = v.Infer<typeof cursorState>;
+export type CursorState = v.InferOutput<typeof cursorState>;
