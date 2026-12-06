@@ -6,8 +6,8 @@ const isProperHostname = (hostname: string): boolean => {
 		return false;
 	}
 
-	const parsed = tldts.parse(hostname);
-	if (!parsed.domain || !(parsed.isIcann || parsed.isIp)) {
+	const parsed = tldts.parse(hostname, { detectSpecialUse: true });
+	if (!parsed.domain || parsed.isSpecialUse || !(parsed.isIcann || parsed.isIp)) {
 		return false;
 	}
 

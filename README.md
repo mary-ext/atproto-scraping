@@ -1,6 +1,6 @@
 # Scraped AT Protocol instances
 
-Last updated: 2026-12-06T10:42:27.089Z[^1]
+Last updated: 2026-12-06T13:44:06.473Z[^1]
 
 Found by enumerating plc.directory, public relays, and Jetstream; some instances might not be
 part of mainnet.
@@ -9,11 +9,11 @@ Instances that have not been active for more than 14 days gets dropped off from 
 
 ## Personal data servers
 
-**4674** instances active  
+**4604** instances active  
 **3803** online  
-**871** offline  
+**801** offline  
 **92** hosted by Bluesky  
-**4582** hosted by third-parties
+**4512** hosted by third-parties
 
 ### Bluesky-hosted servers
 
@@ -252,75 +252,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ ap.is-hardly.online | No | active | 0.4.208 |
 | ✅ apds.echsen.club | No | - | 0.4.6000 |
 | ✅ apeace.cool | No | active | 0.4.204 |
-| ❌ api.bluesky.25yeh7vtb4astohl4omktuuet2sg2zoe5pczrvlvaimbgdtmqmgnrwyd.onion | No | - | ??? |
-| ❌ api.bluesky.2aws5txvjkoonc2sn2olpy4gpa4lhzw4kvm5x47guueuzhlpgyo2gbqd.onion | No | - | ??? |
-| ❌ api.bluesky.2fkw4pkqnunao5vsp7us2bh6fe7ch5joc2jpf2vgvzh2wziyqzkyaoid.onion | No | - | ??? |
-| ❌ api.bluesky.2hhpikz3ilqrkylgc2qyeydxk4yxtsnp2gjv5dqblryqsl3qtvcjqfad.onion | No | - | ??? |
-| ❌ api.bluesky.3hwdwvmxlnujjdrerre4yzznz6u5l6faljh6hb6vswvuy533wwq5v3ad.onion | No | - | ??? |
-| ❌ api.bluesky.3il7qsmmbusvfqsx776nwwmr4qmr4b4kw3uvlu2wwdsy4gbcn6cmnhid.onion | No | - | ??? |
-| ❌ api.bluesky.3lwej42e3s457zyh5qfzqmlnvgmitfhugrzcrgv5no3nejjl7ib43jqd.onion | No | - | ??? |
-| ❌ api.bluesky.3qru775c6pqwbfggbo6idwzj3v7nq23x3fdulw6nwm4y4j2j7aubc4ad.onion | No | - | ??? |
-| ❌ api.bluesky.42pe2sh6bvnktygqohcnqg5p6m6q46vznvrtympdxazrdykvqerjbhqd.onion | No | - | ??? |
-| ❌ api.bluesky.4yskxm66aqwr7acfhvl24c434izl4keigmgzt5tyg4yuxx76czgqktqd.onion | No | - | ??? |
-| ❌ api.bluesky.5guire77ohkexpab2slzf7q7cxpaknowp3ibmkob45zbjxm7s7mftryd.onion | No | - | ??? |
-| ❌ api.bluesky.5odz3cttbmxbrcyp3dlm44boz5irtk6lsai4jc26dnx53u6eiiip2dad.onion | No | - | ??? |
-| ❌ api.bluesky.5oqltlgxtdi22m7hgnen4knnmdw4hklhcto3mgqbjyyg2tahauy3ohad.onion | No | - | ??? |
-| ❌ api.bluesky.5t6zg4eyl75tprejjhreatg6clz2xkbjjmjbpszf7keizqsi6u3g6eid.onion | No | - | ??? |
-| ❌ api.bluesky.647hsqzzs5jjrqnhricsoviqh2ax64xfnoyqxidaarzrby35irflgvqd.onion | No | - | ??? |
-| ❌ api.bluesky.6s6i7wtlq752mhxypxkjqucnfttq27zwchkhix643rd7wki73gcrsqqd.onion | No | - | ??? |
-| ❌ api.bluesky.7zze5ty7wynjxhifbp7ii3vxrc6lbusrpnrnn2dj33yqomd34bj5niyd.onion | No | - | ??? |
-| ❌ api.bluesky.aa4yotdvidoxi3fecqyenj4glxkksozy6oz7frjuxdjzznx5gkewmvqd.onion | No | - | ??? |
-| ❌ api.bluesky.amm2hfaycubkcnwwzownutubdgh2ie6h766yd5z54vpsgiaotwjpv5qd.onion | No | - | ??? |
-| ❌ api.bluesky.bsbxcwkbz6pref5gp64gophhfduaxvfkn6otkurpomosxhwrltrtumqd.onion | No | - | ??? |
-| ❌ api.bluesky.ccvinvrjszjszwmizbddhear3dfbkqsa5aqn7tbw7zz435ic3qwwo5id.onion | No | - | ??? |
-| ❌ api.bluesky.cf5pzfymw6sjpx24kk7tlwzsxjia7e7e6gs4mqlvpqmn6ngxlcyqooad.onion | No | - | ??? |
-| ❌ api.bluesky.d6pvdnqktpf23c352aehbh7jsyx5jn37mguuwnxozrh6ikgk37vuu3id.onion | No | - | ??? |
-| ❌ api.bluesky.e2xhyxuyzqoek2bprkjbymktzrtmdawtqhevx4kh44ejmsrs6khf4iad.onion | No | - | ??? |
-| ❌ api.bluesky.e4kx4q56lsdgw3rnql4q5n4phj5i5pt46obsm3brvhgvh772pdq6c3yd.onion | No | - | ??? |
-| ❌ api.bluesky.eozrigldsqrwu2nk4oqhpdayxwki75usjwy2l2gt2zbxisjlsg62twid.onion | No | - | ??? |
-| ❌ api.bluesky.f5def6j4imfnm3d42za4anzef7pp5n5nl3q27g4ddlwzer6lipzavnid.onion | No | - | ??? |
-| ❌ api.bluesky.gdy5mgf67txz7wxhjbkpc5wr2ao3owqyi5c4u7pjsljednd772jw7kid.onion | No | - | ??? |
-| ❌ api.bluesky.hr5uxley77bbqk5znaatt4wrh5lflc6g7e4goqmrwm4xzj53b4c5dxqd.onion | No | - | ??? |
-| ❌ api.bluesky.i7eahfli43kqsesboe32z6hlc4mgvwbohqcq5vfjkkz2y2c63uzwtcid.onion | No | - | ??? |
-| ❌ api.bluesky.iajscfqmidefyazyo4t2m6vttcvrqqtance674tip4yx2affhdtmspyd.onion | No | - | ??? |
-| ❌ api.bluesky.jakrlvdocmcvuonfhwm3k3h24iu6g3goht2czunrgus7qndbrpleqnid.onion | No | - | ??? |
-| ❌ api.bluesky.k3z3673jhshwykeet5hbsoydnpmcgbiahuczdolaipctgxi6vx53mmad.onion | No | - | ??? |
-| ❌ api.bluesky.ln4huqzhp34mawszjgbfnqpbyzbidpcwn6rgkoqd2t54whuoepzva4ad.onion | No | - | ??? |
-| ❌ api.bluesky.mrqod5taghrobzhqpkn7fauzzkt5hu7r3m5fo3ycriyub5lqg6g5zgyd.onion | No | - | ??? |
-| ❌ api.bluesky.mtlqnzbpm2swqoomramhruxbfavrcugo5d26gckj3betjhwh52tclvid.onion | No | - | ??? |
-| ❌ api.bluesky.ngertb3z63noeqhk6at3mbbeytyg3cnnncohsh7j2db4osqpwyxyjzad.onion | No | - | ??? |
-| ❌ api.bluesky.njqovcbozej627g5deuxvjrrgn77zjdlvucaizytepu3pnlyxxg3b3ad.onion | No | - | ??? |
-| ❌ api.bluesky.np64mmarbsycdv5jueu5ktnjloomh256phjjpp462r35jgywf4oqf7qd.onion | No | - | ??? |
-| ❌ api.bluesky.nrlkbwjakzp2ejfbiduw4micutjj2q72fqzl4n65irw36yn56fzo65id.onion | No | - | ??? |
-| ❌ api.bluesky.nxt4kfee3pspqtk7sl74uktpp6nbodv2obzg7u2zmdvz3og26ovoqbyd.onion | No | - | ??? |
-| ❌ api.bluesky.oa4jhacbh4gd4ti3qiqjj66jdty6t6mdniczxrczvdw34yxxcqzwltad.onion | No | - | ??? |
-| ❌ api.bluesky.oljwjypea7rc7k56wfdklsx6rid53jwgihrzp6siecoe5ekvj77r7iid.onion | No | - | ??? |
-| ❌ api.bluesky.oq4h6j2cvh3cmiz7aladh4ygsi7exr3d3fkymbv6abannjk3vw54bjid.onion | No | - | ??? |
-| ❌ api.bluesky.p73ade7v4y6lkwfzoebm2lomljybh7n7cxtgdwhnivg5blmrmmhwq7qd.onion | No | - | ??? |
-| ❌ api.bluesky.pa3uz3g3e4fnqzwisxqig4vbgls27zr5uj4ogpyhclcr7ar44u4ulqyd.onion | No | - | ??? |
-| ❌ api.bluesky.plie3s5e7kf6nemyblpbvndzjbjydugb65gm3rknec3qywurff3s4kqd.onion | No | - | ??? |
-| ❌ api.bluesky.pn2olaxwhrxtgfcd7u2nbw6byhjhyd5yw3y4vxe3jjnoejssd6ueczid.onion | No | - | ??? |
-| ❌ api.bluesky.pxjtgqqa737mcjdp4twcclljxbh5g54fdhidx4nfjmvkmxyw5fh2pwad.onion | No | - | ??? |
-| ❌ api.bluesky.qdwtytf3y2fshgjviz76n6teldbzb6tepehokpbxgk24ukok3zgoabqd.onion | No | - | ??? |
-| ❌ api.bluesky.qdyktbhlxytb4jkhk2josoukpcosjjanktqkhs7jkgwac22omhzu6dad.onion | No | - | ??? |
-| ❌ api.bluesky.qqj3nhkn23rmj564oqujeam2n4q7tcdajybgxgalc3um3rasmxlv57yd.onion | No | - | ??? |
-| ❌ api.bluesky.rgbxvngqnconh3b5yp3eejslj3vuljnyoyhfscjvo5qdywppohv5egid.onion | No | - | ??? |
-| ❌ api.bluesky.rh5px7v3345ydoprsbi3qhua2dpp7hvff5zyoiouqozmzlzcebtc3eid.onion | No | - | ??? |
-| ❌ api.bluesky.rpw5lfs6qlncvl2rwy2wqpxatbwfn7yimpkgcmezkoq2l4sq4m4kgaqd.onion | No | - | ??? |
-| ❌ api.bluesky.s6wonx4ybrp6rfz32sf654425xgxvcybggb2cwaqdn3mm6haukpzi4id.onion | No | - | ??? |
-| ❌ api.bluesky.sj5sjwvu3puggjskrebnzu77hbhogdnjhu7ij7nj7ps3f7yhb6knboqd.onion | No | - | ??? |
-| ❌ api.bluesky.uhuzbpmywqkksvfdurmtqrh2jivzszfrkbg3pjtnbccoduwtj2gslpyd.onion | No | - | ??? |
-| ❌ api.bluesky.ukehrd77eazjr7elpnqrncmg5jmo6usachvzfy54yzwbacie2xacafyd.onion | No | - | ??? |
-| ❌ api.bluesky.v4f4rrr56nzg5ewe34kducrkanzjykflyp74brrmqzuzwxezjz5gknyd.onion | No | - | ??? |
-| ❌ api.bluesky.v6gzk7wsrvp7f7whfrwffewwb4dfhtq2fngxnpxzcb32hvepprg4nlid.onion | No | - | ??? |
-| ❌ api.bluesky.w2hcymut23em6nujytm3erayra5ftvjuqqkezixjdaz4sqztnp2siuid.onion | No | - | ??? |
-| ❌ api.bluesky.w2oxxtu5ponr6hoefs2lriwptmtg5noyauzqnthszzctywrn4es2rjyd.onion | No | - | ??? |
-| ❌ api.bluesky.wihfuvupxgymuyigqrulxmowihvau5xtyekjmxgewognueqm22xvv6id.onion | No | - | ??? |
-| ❌ api.bluesky.xth45o2z2or455zucdawuo3z45mhcaca2bq27q2i2pubmptl6hs6ekyd.onion | No | - | ??? |
-| ❌ api.bluesky.yhgs6w3gxwce27low62dokchnk7c4m27cassan4y5kq5dv7go36jneqd.onion | No | - | ??? |
-| ❌ api.bluesky.ylwytl3z2quo45n5m3u4iyncguzg6etnifwagko6q627du7r2rhreoid.onion | No | - | ??? |
-| ❌ api.bluesky.z3prcmkxckwyaurn2gi5mqiisdl5bumoeh5xgexs6nvdrcbso7aohuid.onion | No | - | ??? |
-| ❌ api.bluesky.z64vei6lijao62dbzhnhined5do2vctpcvjtknzibqsau2hv3t3pkrad.onion | No | - | ??? |
 | ❌ api.giftlist.tynanpurdy.com | No | - | ??? |
 | ❌ api.happyproto.at | No | - | ??? |
 | ❌ api.roomy.space | No | - | ??? |
@@ -1685,7 +1616,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ eveepup.me | No | active | 0.4.5069 |
 | ✅ eventsatrc.info | No | offline | 0.4.5046 |
 | ✅ evil.gay | No | active | 0.4.6000 |
-| ❌ example.com | No | - | ??? |
 | ✅ exeverse.net | No | active | 0.4.219 |
 | ✅ exp.justin-stanley.com | No | active | 0.4.6000 |
 | ✅ expdmn-834735.com | No | active | 0.4.6000 |
@@ -4705,9 +4635,9 @@ Instances that have not been active for more than 14 days gets dropped off from 
 
 ## Labelers
 
-**327** instances active  
+**325** instances active  
 **154** online  
-**173** offline
+**171** offline
 
 ### Bluesky labelers
 
@@ -4780,7 +4710,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ❌ ec2-13-61-190-180.eu-north-1.compute.amazonaws.com | ??? |
 | ✅ elitometer-bsky-labeler.nwrasl.easypanel.host | N/A |
 | ❌ enstarslabel.onrender.com | ??? |
-| ❌ example.com | ??? |
 | ✅ facts.kiesel.app | 0.2.0 |
 | ❌ fairshare.help | ??? |
 | ✅ fanworkslabeler.fujocoded.com | N/A |
@@ -4830,7 +4759,6 @@ Instances that have not been active for more than 14 days gets dropped off from 
 | ✅ labeler.colibri.social | 0.2.0 |
 | ✅ labeler.contestdashboard.live | 0.2.0 |
 | ✅ labeler.cozysky.quest | N/A |
-| ❌ labeler.example.com | ??? |
 | ❌ labeler.indexx.dev | ??? |
 | ❌ labeler.infodrift.stream | ??? |
 | ✅ labeler.meowing.zip | N/A |
