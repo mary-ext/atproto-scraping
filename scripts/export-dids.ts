@@ -1,5 +1,5 @@
 import { hash } from 'node:crypto';
-import { glob, readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 
 import { getLabelerEndpoint, getPdsEndpoint } from '@atcute/identity';
 import { AtprotoWebDidDocumentResolver } from '@atcute/identity-resolver';
@@ -53,6 +53,10 @@ const pdses = await readEntityDir('pdses', pdsSchema);
 const labelers = await readEntityDir('labelers', labelerSchema);
 const identities = await readEntityDir('identities', identitySchema);
 
+const dirtyPdses = new Set<string>();
+const dirtyLabelers = new Set<string>();
+const dirtyIdentities = new Set<string>();
+
 // Helper: ensure a PDS is tracked
 const trackPds = (url: string) => {
 	if (EXCLUSIONS_RE.test(url)) {
@@ -73,9 +77,11 @@ const trackPds = (url: string) => {
 		};
 
 		pdses.set(host, entry);
+		dirtyPdses.add(host);
 	} else if (existing.errorAt !== null) {
 		console.log(`  found pds: ${url} (errored, resetting)`);
 		existing.errorAt = null;
+		dirtyPdses.add(host);
 	}
 };
 
@@ -100,12 +106,17 @@ const trackLabeler = (url: string, did: string) => {
 		};
 
 		labelers.set(host, entry);
+		dirtyLabelers.add(host);
 	} else {
 		if (existing.errorAt !== null) {
 			console.log(`  found labeler: ${url} (errored, resetting)`);
 			existing.errorAt = null;
+			dirtyLabelers.add(host);
 		}
-		existing.did = did;
+		if (existing.did !== did) {
+			existing.did = did;
+			dirtyLabelers.add(host);
+		}
 	}
 };
 
@@ -238,9 +249,11 @@ const trackLabeler = (url: string, did: string) => {
 					};
 
 					identities.set(host, entry);
+					dirtyIdentities.add(host);
 				} else if (existing.errorAt !== null) {
 					console.log(`  found ${did} (errored, resetting)`);
 					existing.errorAt = null;
+					dirtyIdentities.add(host);
 				}
 			}
 		}
@@ -259,6 +272,7 @@ const trackLabeler = (url: string, did: string) => {
 	await pmap(
 		Array.from(identities.entries()),
 		async ([host, entry]) => {
+			const prev = dirtyIdentities.has(host) ? undefined : structuredClone(entry);
 			const did = entry.did;
 
 			try {
@@ -299,6 +313,8 @@ const trackLabeler = (url: string, did: string) => {
 				if (entry.status === 'unreachable') {
 					entry.status = 'online';
 				}
+
+				await writeEntity(`identities/${host}.json`, entry, prev);
 			} catch (err) {
 				if (entry.errorAt === null) {
 					entry.errorAt = now;
@@ -307,8 +323,12 @@ const trackLabeler = (url: string, did: string) => {
 					}
 				} else if (differenceInDays(now, entry.errorAt) > MAX_FAILURE_DAYS) {
 					identities.delete(host);
+					await removeEntity(`identities/${host}.json`);
+					console.log(`  ${did}: removed (${String(err)})`);
+					return;
 				}
 
+				await writeEntity(`identities/${host}.json`, entry, prev);
 				console.log(`  ${did}: fail (${String(err)})`);
 			}
 		},
@@ -316,29 +336,31 @@ const trackLabeler = (url: string, did: string) => {
 	);
 }
 
-// Persist entity files
+// Persist newly discovered or reset PDS/labeler files
 {
 	console.log(`writing entity files`);
 
-	for (const [host, entry] of pdses) {
-		await writeEntity(`pdses/${host}.json`, entry);
-	}
+	await pmap(
+		dirtyPdses,
+		async (host) => {
+			const entry = pdses.get(host);
+			if (entry !== undefined) {
+				await writeEntity(`pdses/${host}.json`, entry);
+			}
+		},
+		{ concurrency: 16 },
+	);
 
-	for (const [host, entry] of labelers) {
-		await writeEntity(`labelers/${host}.json`, entry);
-	}
-
-	for (const [host, entry] of identities) {
-		await writeEntity(`identities/${host}.json`, entry);
-	}
-
-	// Clean up deleted identity files
-	for await (const relname of glob('*.json', { cwd: 'identities' })) {
-		const key = relname.replace(/\.json$/, '');
-		if (!identities.has(key)) {
-			await removeEntity(`identities/${relname}`);
-		}
-	}
+	await pmap(
+		dirtyLabelers,
+		async (host) => {
+			const entry = labelers.get(host);
+			if (entry !== undefined) {
+				await writeEntity(`labelers/${host}.json`, entry);
+			}
+		},
+		{ concurrency: 16 },
+	);
 }
 
 // Persist cursor state
