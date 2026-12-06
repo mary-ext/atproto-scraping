@@ -1,8 +1,8 @@
 {
 	"url": "https://labels.fairfate.com/",
 	"did": "did:plc:yehb6js3fd3w7gprvkl4cd4j",
-	"status": "online",
+	"status": "offline",
 	"version": "0.2.0",
 	"firstSeenAt": 1787101476020,
-	"errorAt": null
+	"errorAt": 1796553362877
 }

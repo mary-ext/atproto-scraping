@@ -1,6 +1,6 @@
 {
 	"did": "did:web:genco.me",
-	"status": "offline",
+	"status": "online",
 	"hash": "IoPejDLA5L3pPwXMaGZ1_HtxoKDnYVpWBVqytBpPJJQ",
 	"pds": "https://goeo.lol/",
 	"labeler": null,

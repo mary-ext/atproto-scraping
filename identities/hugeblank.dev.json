@@ -1,6 +1,6 @@
 {
 	"did": "did:web:hugeblank.dev",
-	"status": "offline",
+	"status": "online",
 	"hash": "ohLfPdEwSglI27Yj1QInFwMdiI3SHAqmhEecDeEk3b0",
 	"pds": "https://pds.atproto.hugeblank.dev/",
 	"labeler": null,

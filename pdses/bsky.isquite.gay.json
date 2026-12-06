@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784340715391,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.isquite.gay"
+	],
+	"relayStatus": "active"
 }

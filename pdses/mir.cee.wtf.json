@@ -4,5 +4,9 @@
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782434973261,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".mir.cee.wtf"
+	],
+	"relayStatus": "active"
 }

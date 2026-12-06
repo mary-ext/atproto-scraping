@@ -4,5 +4,9 @@
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784600860531,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.zimbri.cc"
+	],
+	"relayStatus": "offline"
 }

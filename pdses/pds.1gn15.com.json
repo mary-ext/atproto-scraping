@@ -4,5 +4,9 @@
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1776213348046,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.1gn15.com"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "pegasus dev",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1775003559559,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".puppydataserver.com"
+	],
+	"relayStatus": "active"
 }

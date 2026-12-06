@@ -4,5 +4,9 @@
 	"version": "0.4.5062",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1786499006861,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pdpds.dholms.at"
+	],
+	"relayStatus": "offline"
 }

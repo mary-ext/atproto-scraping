@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780448260688,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".sky.funk.net"
+	],
+	"relayStatus": "active"
 }

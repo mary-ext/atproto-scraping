@@ -4,5 +4,8 @@
 	"version": "0.4.5037",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1783046694041,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".watershed-agent.dev"
+	]
 }

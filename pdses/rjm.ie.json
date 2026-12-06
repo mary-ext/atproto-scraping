@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1781744035026,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".rjm.ie"
+	],
+	"relayStatus": "active"
 }

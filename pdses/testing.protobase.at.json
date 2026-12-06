@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784946385136,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".testing.protobase.at"
+	],
+	"relayStatus": "active"
 }

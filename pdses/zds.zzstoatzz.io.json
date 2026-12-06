@@ -4,5 +4,9 @@
 	"version": "zds 0.26.3",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794632063543,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".zds.zzstoatzz.io"
+	],
+	"relayStatus": "active"
 }

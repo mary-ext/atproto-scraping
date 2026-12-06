@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780620599850,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.herve.bzh"
+	],
+	"relayStatus": "active"
 }

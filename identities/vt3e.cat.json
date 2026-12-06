@@ -1,6 +1,6 @@
 {
 	"did": "did:web:vt3e.cat",
-	"status": "offline",
+	"status": "online",
 	"hash": "KFrl9BJLMRI8GpeEqiBIqKCtSWTW6L7Mp_AuyAJLG_Q",
 	"pds": "https://tranquil.at.vt3e.cat/",
 	"labeler": null,

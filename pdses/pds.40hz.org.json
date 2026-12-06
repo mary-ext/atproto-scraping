@@ -4,5 +4,9 @@
 	"version": "cocoon dev-b85bbdab849c4e4c3d483c5a80e0009794ca5767",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787274445808,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.40hz.org"
+	],
+	"relayStatus": "active"
 }

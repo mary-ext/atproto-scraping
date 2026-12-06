@@ -1,8 +1,9 @@
 {
 	"url": "https://at.drigs.org/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1796553362877,
+	"relayStatus": "offline"
 }

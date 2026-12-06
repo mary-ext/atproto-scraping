@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792897845829,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.behri.org"
+	],
+	"relayStatus": "active"
 }

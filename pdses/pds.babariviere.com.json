@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796450336844,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.babariviere.com"
+	],
+	"relayStatus": "active"
 }

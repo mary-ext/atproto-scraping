@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794026282322,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"labrats.cc"
+	],
+	"relayStatus": "active"
 }

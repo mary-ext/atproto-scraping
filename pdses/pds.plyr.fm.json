@@ -4,5 +4,9 @@
 	"version": "0.25.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796134463114,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.plyr.fm"
+	],
+	"relayStatus": "active"
 }

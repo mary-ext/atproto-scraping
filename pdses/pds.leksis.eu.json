@@ -4,5 +4,9 @@
 	"version": null,
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1784340715391,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".leksis.eu"
+	],
+	"relayStatus": "active"
 }

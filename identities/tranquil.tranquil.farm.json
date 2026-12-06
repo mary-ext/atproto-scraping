@@ -1,7 +1,7 @@
 {
 	"did": "did:web:tranquil.tranquil.farm",
-	"status": "offline",
-	"hash": "DxyZSLmoLC0K1KwL38aDBYDaW4SGq7UdgkveEVKXBHU",
+	"status": "online",
+	"hash": "TxMqevHb2wIeqkOf2yErYtWsQhcFXzQFWuiQunQBCBU",
 	"pds": "https://tranquil.farm/",
 	"labeler": null,
 	"firstSeenAt": 1773912872947,

@@ -1,0 +1,12 @@
+{
+	"url": "https://bsky.ayy.re/",
+	"status": "online",
+	"version": "0.4.67",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bsky.ayy.re"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

@@ -4,5 +4,9 @@
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1785637969082,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"dyke.solutions"
+	],
+	"relayStatus": "active"
 }

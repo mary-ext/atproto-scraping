@@ -4,5 +4,9 @@
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789182348097,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.gjessing.io"
+	],
+	"relayStatus": "active"
 }

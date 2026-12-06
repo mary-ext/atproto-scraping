@@ -4,5 +4,11 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787447347760,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".gregbair.dev",
+		".gregbair.me",
+		".ursalabs.dev"
+	],
+	"relayStatus": "active"
 }

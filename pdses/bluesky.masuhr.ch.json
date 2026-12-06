@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792379636938,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".masuhr.ch"
+	],
+	"relayStatus": "active"
 }

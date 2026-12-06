@@ -4,5 +4,9 @@
 	"version": "krisware 0.0.2-deltarune-tomorrow",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796134463114,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".kralsei.stream"
+	],
+	"relayStatus": "active"
 }

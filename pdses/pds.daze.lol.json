@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.7",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1785809857866,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"daze.lol"
+	],
+	"relayStatus": "idle"
 }

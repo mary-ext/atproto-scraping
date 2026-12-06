@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.cuddles.rs/",
+	"status": "online",
+	"version": "0.4.5001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.cuddles.rs"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

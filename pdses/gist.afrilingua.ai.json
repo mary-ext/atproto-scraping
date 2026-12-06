@@ -4,5 +4,9 @@
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1776817899805,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".gist.afrilingua.ai"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1788233551312,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.foyerr.app"
+	],
+	"relayStatus": "idle"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780965935130,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".hellobrock.com"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": null,
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795930558454,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".brightblur.app"
+	],
+	"relayStatus": "active"
 }

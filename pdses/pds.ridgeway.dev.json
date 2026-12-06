@@ -2,5 +2,6 @@
 	"url": "https://pds.ridgeway.dev/",
 	"status": "unreachable",
 	"firstSeenAt": 1792638952979,
-	"errorAt": 1795931380145
+	"errorAt": 1795931380145,
+	"relayStatus": "offline"
 }

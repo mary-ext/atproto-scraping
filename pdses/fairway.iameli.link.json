@@ -4,5 +4,9 @@
 	"version": "streamplace v0.13.5-c9117bfe",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791172902793,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".fairway.iameli.link"
+	],
+	"relayStatus": "idle"
 }

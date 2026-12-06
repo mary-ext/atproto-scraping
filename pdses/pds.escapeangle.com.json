@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1778373734747,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.escapeangle.com"
+	],
+	"relayStatus": "offline"
 }

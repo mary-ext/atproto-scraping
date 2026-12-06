@@ -4,5 +4,8 @@
 	"version": "0.0.0-spaces-alpha-20261124235736",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789182348097,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".demo.getair.space"
+	]
 }

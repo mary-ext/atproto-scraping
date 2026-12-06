@@ -1,7 +1,7 @@
 {
 	"did": "did:web:planar-espadon.test.pds.did.bot",
-	"status": "offline",
-	"hash": "wWrxpi7hPuzIgzYsGPvIOc0JA3SfIGcKLBxr_lqEtFo",
+	"status": "online",
+	"hash": "pDOnCM9sKm7O2YWnIe4DMUD0JhseGAhPLKRN6_6UJos",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1792552644079,

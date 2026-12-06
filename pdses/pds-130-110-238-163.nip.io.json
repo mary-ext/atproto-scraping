@@ -4,5 +4,8 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1788490425346,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds-130-110-238-163.nip.io"
+	]
 }

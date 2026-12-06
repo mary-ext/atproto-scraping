@@ -4,5 +4,10 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782780472125,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".atmosphere.money",
+		".pds.atmosphere.money"
+	],
+	"relayStatus": "active"
 }

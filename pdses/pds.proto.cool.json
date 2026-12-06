@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.proto.cool/",
+	"status": "online",
+	"version": "0.4.5034",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.proto.cool"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

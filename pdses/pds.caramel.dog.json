@@ -4,5 +4,9 @@
 	"version": null,
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792897845829,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"caramel.dog"
+	],
+	"relayStatus": "active"
 }

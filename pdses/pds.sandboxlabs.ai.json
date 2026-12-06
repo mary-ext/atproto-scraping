@@ -4,5 +4,9 @@
 	"version": "0.4.219",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1776904621212,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.sandboxlabs.ai"
+	],
+	"relayStatus": "active"
 }

@@ -1,6 +1,6 @@
 {
 	"did": "did:web:tiddi.es",
-	"status": "offline",
+	"status": "online",
 	"hash": "DklIrxqKsu1azijKErAZYYR-Dw6aEZelImSHsY40OZk",
 	"pds": "https://pds.pfy.ch/",
 	"labeler": null,

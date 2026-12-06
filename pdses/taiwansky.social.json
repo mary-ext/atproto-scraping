@@ -3,5 +3,10 @@
 	"status": "online",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1787360630711,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		".taiwansky.social"
+	],
+	"relayStatus": "active"
 }

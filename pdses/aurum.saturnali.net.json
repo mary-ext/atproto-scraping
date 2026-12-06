@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791869242107,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".aurum.saturnali.net"
+	],
+	"relayStatus": "active"
 }

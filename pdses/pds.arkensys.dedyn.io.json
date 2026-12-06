@@ -4,5 +4,9 @@
 	"version": "cocoon v0.15.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787447347760,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.arkensys.dedyn.io"
+	],
+	"relayStatus": "active"
 }

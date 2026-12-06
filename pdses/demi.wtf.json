@@ -4,5 +4,8 @@
 	"version": "0.5.65",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795846599821,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".demi.wtf"
+	]
 }

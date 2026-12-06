@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782867018853,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.allishare.com"
+	],
+	"relayStatus": "active"
 }

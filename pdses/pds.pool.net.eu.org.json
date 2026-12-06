@@ -4,5 +4,9 @@
 	"version": "0.4.5043",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1776126924470,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.pool.net.eu.org"
+	],
+	"relayStatus": "offline"
 }

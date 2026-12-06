@@ -4,5 +4,9 @@
 	"version": "0.4.5043",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1779151571026,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".radial.fan"
+	],
+	"relayStatus": "active"
 }

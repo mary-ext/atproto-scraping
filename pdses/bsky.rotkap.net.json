@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1777163773896,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.rotkap.net"
+	],
+	"relayStatus": "offline"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780101906821,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.grantgunner.org"
+	],
+	"relayStatus": "offline"
 }

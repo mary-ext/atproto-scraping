@@ -4,5 +4,9 @@
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782521196354,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.usemaia.app"
+	],
+	"relayStatus": "active"
 }

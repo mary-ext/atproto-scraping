@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1778805740891,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".gay.pet"
+	],
+	"relayStatus": "active"
 }

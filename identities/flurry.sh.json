@@ -1,6 +1,6 @@
 {
 	"did": "did:web:flurry.sh",
-	"status": "offline",
+	"status": "online",
 	"hash": "XLPAJRWkP6zXHvb7pYh5rIfDIboUL0MGaGNBpt07w-A",
 	"pds": "https://pds.flurry.sh/",
 	"labeler": null,

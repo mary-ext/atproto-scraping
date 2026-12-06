@@ -4,5 +4,9 @@
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795930558454,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.zkbom.com"
+	],
+	"relayStatus": "active"
 }

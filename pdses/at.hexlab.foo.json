@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.2",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1779065074214,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"at.hexlab.foo"
+	],
+	"relayStatus": "idle"
 }

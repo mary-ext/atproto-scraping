@@ -1,8 +1,12 @@
 {
 	"url": "https://pds.ebil.club/",
 	"status": "online",
-	"version": null,
+	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1774657648880,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"ebil.club"
+	],
+	"relayStatus": "active"
 }

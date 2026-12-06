@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1793506936953,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"nimeses.dev"
+	],
+	"relayStatus": "offline"
 }

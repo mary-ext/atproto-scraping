@@ -4,5 +4,6 @@
 	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1785205272583,
-	"errorAt": 1795509416089
+	"errorAt": 1795509416089,
+	"relayStatus": "idle"
 }

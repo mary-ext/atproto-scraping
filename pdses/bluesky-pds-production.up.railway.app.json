@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1781139050507,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bluesky-pds-production.up.railway.app"
+	],
+	"relayStatus": "offline"
 }

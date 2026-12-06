@@ -4,5 +4,9 @@
 	"version": "0.4.5046",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1790480331267,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".wtfos.me"
+	],
+	"relayStatus": "active"
 }

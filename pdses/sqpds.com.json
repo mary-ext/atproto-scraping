@@ -4,5 +4,17 @@
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789268854801,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".adores.monster",
+		".hunts.monster",
+		".isfurry.fyi",
+		".needs.monster",
+		".needsmusic.fyi",
+		".posts.motorcycles",
+		".sqhome.uk",
+		".sqpds.com",
+		".starts.quest"
+	],
+	"relayStatus": "offline"
 }

@@ -4,5 +4,9 @@
 	"version": "cocoon b51c513",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.wamellow.com"
+	],
+	"relayStatus": "active"
 }

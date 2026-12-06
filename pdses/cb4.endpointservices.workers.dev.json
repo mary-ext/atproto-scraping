@@ -3,5 +3,10 @@
 	"status": "online",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792984264159,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		".cloudbrain.social"
+	],
+	"relayStatus": "active"
 }

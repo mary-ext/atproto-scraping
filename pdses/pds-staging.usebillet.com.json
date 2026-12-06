@@ -4,5 +4,10 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793683195278,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds-staging.usebillet.com",
+		".usebillet.com"
+	],
+	"relayStatus": "active"
 }

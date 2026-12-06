@@ -4,5 +4,9 @@
 	"version": "custos v0.21.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782175656469,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"ezpds-staging.up.railway.app"
+	],
+	"relayStatus": "offline"
 }

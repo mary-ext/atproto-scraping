@@ -2,5 +2,10 @@
 	"url": "https://pds-gl3tv4i4.bluetide.space/",
 	"status": "online",
 	"firstSeenAt": 1796241748173,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		"bluetide.space"
+	],
+	"relayStatus": "banned"
 }

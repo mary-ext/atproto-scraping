@@ -1,8 +1,8 @@
 {
 	"url": "https://imasml-labeler.endless.dance/",
 	"did": "did:plc:s65ok3hbo6bmykmt3io6tgqm",
-	"status": "online",
+	"status": "offline",
 	"version": null,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1796553362877
 }

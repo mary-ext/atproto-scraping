@@ -4,5 +4,9 @@
 	"version": "0.5.52",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds-dev.si46.world"
+	],
+	"relayStatus": "offline"
 }

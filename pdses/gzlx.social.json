@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1785120066926,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".gzlx.social"
+	],
+	"relayStatus": "active"
 }

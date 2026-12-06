@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795930558454,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.pixp.cc"
+	],
+	"relayStatus": "active"
 }

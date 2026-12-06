@@ -4,5 +4,9 @@
 	"version": "0.6.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1788922976720,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".delve.town"
+	],
+	"relayStatus": "active"
 }

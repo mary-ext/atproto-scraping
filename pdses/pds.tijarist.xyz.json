@@ -4,5 +4,9 @@
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780879933258,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.tijarist.xyz"
+	],
+	"relayStatus": "active"
 }

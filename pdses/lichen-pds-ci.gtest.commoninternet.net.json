@@ -4,5 +4,9 @@
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787814983193,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".lichen-pds-ci.gtest.commoninternet.net"
+	],
+	"relayStatus": "active"
 }

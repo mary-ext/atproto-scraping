@@ -4,5 +4,9 @@
 	"version": "0.4.5065",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1774056469302,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.spencerboucher.com"
+	],
+	"relayStatus": "active"
 }

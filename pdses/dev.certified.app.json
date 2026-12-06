@@ -4,5 +4,9 @@
 	"version": "0.5.66",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".dev.certified.app"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,8 @@
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787360630711,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".at.mikchan.net"
+	]
 }

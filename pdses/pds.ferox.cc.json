@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1779065074214,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.ferox.cc"
+	],
+	"relayStatus": "active"
 }

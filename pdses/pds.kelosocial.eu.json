@@ -4,5 +4,9 @@
 	"version": "0.4.219",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1784946385136,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".kelosocial.eu"
+	],
+	"relayStatus": "active"
 }

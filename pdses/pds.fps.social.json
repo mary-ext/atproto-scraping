@@ -4,5 +4,9 @@
 	"version": "v0.17.4",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1788404077006,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.fps.social"
+	],
+	"relayStatus": "active"
 }

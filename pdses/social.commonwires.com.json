@@ -2,5 +2,6 @@
 	"url": "https://social.commonwires.com/",
 	"status": "unreachable",
 	"firstSeenAt": 1796241748173,
-	"errorAt": 1796342736259
+	"errorAt": 1796342736259,
+	"relayStatus": "active"
 }

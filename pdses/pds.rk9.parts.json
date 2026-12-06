@@ -4,5 +4,10 @@
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793941445400,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".atbooru.org",
+		".rk9.parts"
+	],
+	"relayStatus": "offline"
 }

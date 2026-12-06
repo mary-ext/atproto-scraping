@@ -1,6 +1,6 @@
 {
 	"did": "did:web:mr.epqu.ca",
-	"status": "offline",
+	"status": "online",
 	"hash": "EiBwf3xlvkUmz643p712Uq_JCXmCttWoxsntID6ACwU",
 	"pds": "https://epochal.quest/",
 	"labeler": null,

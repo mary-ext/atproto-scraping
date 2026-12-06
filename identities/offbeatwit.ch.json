@@ -1,7 +1,7 @@
 {
 	"did": "did:web:offbeatwit.ch",
-	"status": "offline",
-	"hash": "9bmNwniQzQhYHRa3-npMHRSxhb6GDanOy2HuhUW_IWI",
+	"status": "online",
+	"hash": "gvTFosFduLZ4U2wwIqIPl73V1BR8opa87nEEdB4fj30",
 	"pds": "https://pds.offbeatwit.ch/",
 	"labeler": null,
 	"firstSeenAt": 1773912872947,

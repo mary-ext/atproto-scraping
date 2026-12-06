@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.superthread.org/",
+	"status": "online",
+	"version": "0.4.5051",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".superthread.org"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

@@ -4,5 +4,6 @@
 	"version": "0.5.64",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795323737242,
-	"errorAt": 1796537142157
+	"errorAt": 1796537142157,
+	"relayStatus": "active"
 }

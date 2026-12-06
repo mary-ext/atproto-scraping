@@ -2,5 +2,6 @@
 	"url": "https://did-key-zq3shhcbanwvpm2annsvvyks6tntj39w6ujyeevseopgqbf88.xrpc.fedproxy.com/",
 	"status": "unreachable",
 	"firstSeenAt": 1796134463114,
-	"errorAt": 1796135952229
+	"errorAt": 1796135952229,
+	"relayStatus": "offline"
 }

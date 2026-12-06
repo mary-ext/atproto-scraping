@@ -4,5 +4,9 @@
 	"version": "0.6.0",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1778891980688,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".es-atproto-setup-squirrel.uk"
+	],
+	"relayStatus": "active"
 }

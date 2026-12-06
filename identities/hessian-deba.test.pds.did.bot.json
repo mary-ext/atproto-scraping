@@ -1,7 +1,7 @@
 {
 	"did": "did:web:hessian-deba.test.pds.did.bot",
-	"status": "offline",
-	"hash": "4lQ2deGTExo_PwN0bOjeLT3J1KX2RvNwq3Xie_T3Klw",
+	"status": "online",
+	"hash": "XZpqYr9AmZvO49O7ZLW9hCSSaE7u-lxqTEICY6wD-98",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1792552644079,

@@ -4,5 +4,8 @@
 	"version": "0.5.7",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1786152073309,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds-production-e399.up.railway.app"
+	]
 }

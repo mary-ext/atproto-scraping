@@ -4,5 +4,9 @@
 	"version": "perohub-mongodb-1",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1784168643232,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".perohub.com"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,8 @@
 	"version": "0.5.60",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795675784436,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds-spaces-staging.flow.industries"
+	]
 }

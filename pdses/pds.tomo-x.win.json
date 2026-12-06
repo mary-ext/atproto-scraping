@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789701025089,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.tomo-x.win"
+	],
+	"relayStatus": "active"
 }

@@ -1,7 +1,7 @@
 {
 	"did": "did:web:vl1.is.waff.ing",
-	"status": "offline",
-	"hash": "RLqqmvGpOXiNb1Kuwa0y_pbE6IQWm2R4lNOQ13Iwsx0",
+	"status": "online",
+	"hash": "Zyigf6UTzyG437PEOF2uxJ0PCFxV3jSWg3QUBua_hOw",
 	"pds": "https://pds.tokyonight.city/",
 	"labeler": null,
 	"firstSeenAt": 1782175656469,

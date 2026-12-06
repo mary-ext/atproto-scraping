@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793419223655,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".at.north.engineer"
+	],
+	"relayStatus": "active"
 }

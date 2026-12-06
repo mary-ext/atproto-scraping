@@ -4,5 +4,9 @@
 	"version": "1.5.1+8ba1d55ac93d",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791087483434,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".vlpds.jazco.dev"
+	],
+	"relayStatus": "active"
 }

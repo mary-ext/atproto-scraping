@@ -1,0 +1,12 @@
+{
+	"url": "https://stuartmiller.dev/",
+	"status": "online",
+	"version": "0.4.208",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".stuartmiller.dev"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

@@ -4,5 +4,10 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1777682344800,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".jackson.dev",
+		".pds.jackson.dev"
+	],
+	"relayStatus": "offline"
 }

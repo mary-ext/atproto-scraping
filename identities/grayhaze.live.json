@@ -1,6 +1,6 @@
 {
 	"did": "did:web:grayhaze.live",
-	"status": "offline",
+	"status": "online",
 	"hash": "FWz37Vy3_TuKAfXTC7lJVgDL5HrcmZ38rsL4E6YzA6w",
 	"pds": "https://pds.atproto.hugeblank.dev/",
 	"labeler": null,

@@ -4,5 +4,10 @@
 	"version": null,
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1776817899805,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.spacepandas.eu",
+		".s.spacepandas.eu"
+	],
+	"relayStatus": "active"
 }

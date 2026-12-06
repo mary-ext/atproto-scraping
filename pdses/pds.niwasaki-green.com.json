@@ -4,5 +4,10 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795846599821,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".niwasaki-green.com",
+		".slowferry.xyz"
+	],
+	"relayStatus": "active"
 }

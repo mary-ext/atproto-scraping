@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792119983106,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.jeeves.reo101.xyz"
+	],
+	"relayStatus": "offline"
 }

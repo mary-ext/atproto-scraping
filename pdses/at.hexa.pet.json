@@ -1,0 +1,12 @@
+{
+	"url": "https://at.hexa.pet/",
+	"status": "online",
+	"version": "tranquil 0.6.2",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		"at.hexa.pet"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "idle"
+}

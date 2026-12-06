@@ -3,5 +3,9 @@
 	"status": "online",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1790999217650,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".opensocial.fyi"
+	],
+	"relayStatus": "active"
 }

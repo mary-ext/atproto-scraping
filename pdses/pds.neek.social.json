@@ -4,5 +4,9 @@
 	"version": "v0.15.73",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796134463114,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".neek.social"
+	],
+	"relayStatus": "offline"
 }

@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1783306696221,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"auralglow.me"
+	],
+	"relayStatus": "idle"
 }

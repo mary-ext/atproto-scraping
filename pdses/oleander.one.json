@@ -4,5 +4,9 @@
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1778200803872,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".oleander.one"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".megacross.co.uk"
+	],
+	"relayStatus": "active"
 }

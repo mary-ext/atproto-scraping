@@ -1,6 +1,6 @@
 {
 	"did": "did:web:comet.sh",
-	"status": "offline",
+	"status": "online",
 	"hash": "_BVQMyCwkxjQbz9LaGcU_xql3XMHjciIhbCgimH_wxU",
 	"pds": "https://pds.ovy.cloud/",
 	"labeler": null,

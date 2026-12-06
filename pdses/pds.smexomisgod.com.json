@@ -4,5 +4,8 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796536066507,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.smexomisgod.com"
+	]
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.6001",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".eepy.day"
+	],
+	"relayStatus": "active"
 }

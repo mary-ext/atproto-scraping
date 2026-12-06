@@ -4,5 +4,13 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".67.gay",
+		".dummy.to",
+		".lsky.app",
+		".realms.you",
+		".silly.gay"
+	],
+	"relayStatus": "active"
 }

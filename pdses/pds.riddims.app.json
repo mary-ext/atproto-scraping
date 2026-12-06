@@ -4,5 +4,9 @@
 	"version": "git-7d01142",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1776990996363,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.riddims.app"
+	],
+	"relayStatus": "offline"
 }

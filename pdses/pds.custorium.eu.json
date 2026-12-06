@@ -4,5 +4,6 @@
 	"version": "custorium v0.8.15-0.20261201132337-69f8f92a8a4b",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795239421687,
-	"errorAt": 1796243144164
+	"errorAt": 1796243144164,
+	"relayStatus": "offline"
 }

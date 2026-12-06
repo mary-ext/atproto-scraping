@@ -4,5 +4,6 @@
 	"version": "pegasus e02c44f",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1788233551312,
-	"errorAt": 1795509416089
+	"errorAt": 1795509416089,
+	"relayStatus": "offline"
 }

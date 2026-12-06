@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1774225746283,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bapu.app"
+	],
+	"relayStatus": "offline"
 }

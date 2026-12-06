@@ -4,5 +4,9 @@
 	"version": "0.4.107",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1788836507982,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.fzn.gg"
+	],
+	"relayStatus": "offline"
 }

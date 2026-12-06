@@ -4,5 +4,9 @@
 	"version": "socialweb-pds",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792811732742,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"did-key-zq3shtw3fksxbgfe8ow8kzsrruwqnmqgfcpr4uudz6hqckgf2.xrpc.fedproxy.com"
+	],
+	"relayStatus": "active"
 }

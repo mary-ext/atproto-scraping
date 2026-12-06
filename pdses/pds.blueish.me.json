@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789787194807,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"alt.blueish.me"
+	],
+	"relayStatus": "active"
 }

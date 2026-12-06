@@ -1,8 +1,12 @@
 {
 	"url": "https://bsky.tea-cats.co.uk/",
 	"status": "online",
-	"version": "0.4.226",
+	"version": "0.6.4",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.tea-cats.co.uk"
+	],
+	"relayStatus": "active"
 }

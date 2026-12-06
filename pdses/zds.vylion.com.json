@@ -4,5 +4,9 @@
 	"version": "v0.15.3",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794026282322,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".zds.vylion.com"
+	],
+	"relayStatus": "active"
 }

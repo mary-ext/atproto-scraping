@@ -4,5 +4,11 @@
 	"version": "1.14.21+git.1796179466.7dc8c0317679",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794462240177,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".livtet.com",
+		".olamaelcu.net",
+		".pds.olamaelcu.net"
+	],
+	"relayStatus": "active"
 }

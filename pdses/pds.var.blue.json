@@ -4,5 +4,10 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794290117441,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"smartfridge.solutions",
+		"var.blue"
+	],
+	"relayStatus": "active"
 }

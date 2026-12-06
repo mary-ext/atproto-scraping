@@ -4,5 +4,9 @@
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784515455306,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.areolagrundle.xyz"
+	],
+	"relayStatus": "active"
 }

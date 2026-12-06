@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.5",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782261801772,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"vegum.no"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.204",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1775694335991,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.raymaika.ca"
+	],
+	"relayStatus": "offline"
 }

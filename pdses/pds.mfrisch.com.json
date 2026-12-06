@@ -4,5 +4,9 @@
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793593429618,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".mfrisch.com"
+	],
+	"relayStatus": "active"
 }

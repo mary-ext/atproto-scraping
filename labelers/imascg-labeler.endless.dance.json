@@ -1,8 +1,8 @@
 {
 	"url": "https://imascg-labeler.endless.dance/",
 	"did": "did:plc:rip3j226kpjcatt6k47kvyuj",
-	"status": "online",
+	"status": "offline",
 	"version": null,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1796553362877
 }

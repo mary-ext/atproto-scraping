@@ -4,5 +4,11 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780879933258,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".netzgnom.de",
+		".nordra.me",
+		".skyen.live"
+	],
+	"relayStatus": "active"
 }

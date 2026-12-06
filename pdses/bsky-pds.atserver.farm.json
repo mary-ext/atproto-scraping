@@ -4,5 +4,8 @@
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1781139050507,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky-pds.atserver.farm"
+	]
 }

@@ -4,5 +4,8 @@
 	"version": null,
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".mmattbtw-xd3.hf.space"
+	]
 }

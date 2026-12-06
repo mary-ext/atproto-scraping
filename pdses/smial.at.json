@@ -4,5 +4,9 @@
 	"version": "v0.1.16-71422f70*",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792379636938,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".smial.at"
+	],
+	"relayStatus": "active"
 }

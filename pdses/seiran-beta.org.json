@@ -3,5 +3,10 @@
 	"status": "online",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1783651728603,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		"seiran-beta.org"
+	],
+	"relayStatus": "active"
 }

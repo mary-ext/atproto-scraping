@@ -2,5 +2,9 @@
 	"url": "https://nattermere.com/",
 	"status": "online",
 	"firstSeenAt": 1796018886917,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		".nattermere.com"
+	]
 }

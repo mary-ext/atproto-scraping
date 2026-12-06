@@ -4,5 +4,9 @@
 	"version": "0.4.5009",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1784860073638,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".householder.dev"
+	],
+	"relayStatus": "active"
 }

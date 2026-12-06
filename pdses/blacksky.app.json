@@ -4,5 +4,14 @@
 	"version": "1.15.3",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".acorn.place",
+		".afrolatinsky.app",
+		".blacksky.app",
+		".cryptoanarchy.network",
+		".latinsky.app",
+		".myatproto.social"
+	],
+	"relayStatus": "active"
 }

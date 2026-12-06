@@ -1,6 +1,6 @@
 {
 	"did": "did:web:pp0.co",
-	"status": "offline",
+	"status": "online",
 	"hash": "rmJzjsno_lrvgFMqMMPXts0IkbS8cUX4BDTJGEH3qrg",
 	"pds": "https://pp0.co/",
 	"labeler": null,

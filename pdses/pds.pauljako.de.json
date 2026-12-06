@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1783046694041,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.pauljako.de"
+	],
+	"relayStatus": "idle"
 }

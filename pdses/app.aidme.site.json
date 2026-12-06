@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.0",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1795508521805,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"aidme.site"
+	],
+	"relayStatus": "active"
 }

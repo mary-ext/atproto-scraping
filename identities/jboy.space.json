@@ -1,7 +1,7 @@
 {
 	"did": "did:web:jboy.space",
-	"status": "offline",
-	"hash": "gn_B5VRvEGkedEqYums1QEpOarHWpe_mwR8dLYQRrw4",
+	"status": "online",
+	"hash": "VxFvZ_tfo8yw3sZWJxYF_KUz4XcbYcZcpR8-0vSxWGo",
 	"pds": "https://pds.bius.moe/",
 	"labeler": null,
 	"firstSeenAt": 1773912872947,

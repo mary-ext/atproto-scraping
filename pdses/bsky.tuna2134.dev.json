@@ -3,5 +3,10 @@
 	"status": "online",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1787274445808,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		".bsky.tuna2134.dev"
+	],
+	"relayStatus": "active"
 }

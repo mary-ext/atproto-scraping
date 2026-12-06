@@ -4,5 +4,9 @@
 	"version": "0.68.2",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1785120066926,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bear1.croft.click"
+	],
+	"relayStatus": "active"
 }

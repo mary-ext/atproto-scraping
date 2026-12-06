@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791346621701,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"tranquil.anna.lgbt"
+	],
+	"relayStatus": "offline"
 }

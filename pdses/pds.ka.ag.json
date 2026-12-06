@@ -4,5 +4,9 @@
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1774056469302,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.ka.ag"
+	],
+	"relayStatus": "offline"
 }

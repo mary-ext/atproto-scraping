@@ -4,5 +4,10 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1789268854801,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".knight.cool",
+		".squire.quest"
+	],
+	"relayStatus": "active"
 }

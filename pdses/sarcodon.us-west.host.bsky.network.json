@@ -4,5 +4,8 @@
 	"version": "git-ae220d5",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794462240177,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".sarcodon.us-west.host.bsky.network"
+	]
 }

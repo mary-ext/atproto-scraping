@@ -1,6 +1,6 @@
 {
 	"did": "did:web:entropia.de",
-	"status": "offline",
+	"status": "online",
 	"hash": "Q7WQkmsRwEPriBN4Vz1ZIXz0yN1SXjfHN59Bv5CEjfo",
 	"pds": "https://pds.entropia.de/",
 	"labeler": null,

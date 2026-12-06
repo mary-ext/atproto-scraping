@@ -4,5 +4,10 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787360630711,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".kaeck.name",
+		".tabletoproleplaying.blog"
+	],
+	"relayStatus": "active"
 }

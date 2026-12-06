@@ -4,5 +4,9 @@
 	"version": "0.0.0-spaces-alpha-20261117141222",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789701025089,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".spaces.actor"
+	],
+	"relayStatus": "offline"
 }

@@ -4,5 +4,6 @@
 	"version": "socialweb-pds",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794718032652,
-	"errorAt": 1796135952229
+	"errorAt": 1796135952229,
+	"relayStatus": "offline"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.5065",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795846599821,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.iftodo.ai"
+	],
+	"relayStatus": "active"
 }

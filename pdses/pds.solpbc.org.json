@@ -3,5 +3,10 @@
 	"status": "online",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1774916948798,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		"pds.solpbc.org"
+	],
+	"relayStatus": "active"
 }

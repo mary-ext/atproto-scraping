@@ -4,5 +4,8 @@
 	"version": "0.1.0",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds-message-demo.nate-8fe.workers.dev"
+	]
 }

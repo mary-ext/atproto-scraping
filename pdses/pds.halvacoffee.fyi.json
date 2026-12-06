@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782348487260,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.halvacoffee.fyi"
+	],
+	"relayStatus": "active"
 }

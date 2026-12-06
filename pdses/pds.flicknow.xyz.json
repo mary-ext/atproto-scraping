@@ -4,5 +4,12 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".flicknow.xyz",
+		".labeler.flicknow.xyz",
+		".labeler.labeler.flicknow.xyz",
+		".pds.flicknow.xyz"
+	],
+	"relayStatus": "active"
 }

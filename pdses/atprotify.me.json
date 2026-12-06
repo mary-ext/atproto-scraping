@@ -1,7 +1,8 @@
 {
 	"url": "https://atprotify.me/",
-	"status": "online",
+	"status": "offline",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1796553362877,
+	"relayStatus": "offline"
 }

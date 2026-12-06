@@ -4,5 +4,9 @@
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792379636938,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.seekkey.tech"
+	],
+	"relayStatus": "active"
 }

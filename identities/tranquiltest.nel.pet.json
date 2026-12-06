@@ -1,6 +1,6 @@
 {
 	"did": "did:web:tranquiltest.nel.pet",
-	"status": "offline",
+	"status": "online",
 	"hash": "DICg0dexAXhHnlfrEOPBph2q25alEmfs78IuvEVm12U",
 	"pds": "https://buttercup.wizardry.systems/",
 	"labeler": null,

@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1779410737512,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"drac.gay"
+	],
+	"relayStatus": "offline"
 }

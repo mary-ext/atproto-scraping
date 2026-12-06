@@ -1,7 +1,7 @@
 {
 	"did": "did:web:malpercio.dev",
-	"status": "offline",
-	"hash": "wWsKI6WFmo4eHCHQLIqk1ZO2ZJdDZpKEF4XINePNr0E",
+	"status": "online",
+	"hash": "FimwSyMEzADaIMDm-dF5B5UfLSuA0jjY3IqNcUImpRM",
 	"pds": "https://pds.obsign.org/",
 	"labeler": null,
 	"firstSeenAt": 1784946385136,

@@ -4,5 +4,9 @@
 	"version": "0.4.5036",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1785896019924,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.cosocial.ca"
+	],
+	"relayStatus": "active"
 }

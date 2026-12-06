@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.wico.lol/",
+	"status": "online",
+	"version": "0.5.2",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.wico.lol"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

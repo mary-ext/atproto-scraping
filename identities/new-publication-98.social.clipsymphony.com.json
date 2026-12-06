@@ -1,7 +1,7 @@
 {
 	"did": "did:web:new-publication-98.social.clipsymphony.com",
-	"status": "offline",
-	"hash": "9NzHfqhjA8ybFZw6ZEAAggAkSID-6HL9iSdijl6vsNE",
+	"status": "online",
+	"hash": "EVuKcO5Vwl4PEBSMSqzdexsI2LxLxkBNmS76kCv3GTU",
 	"pds": "https://pds.social.clipsymphony.com/",
 	"labeler": null,
 	"firstSeenAt": 1793072474529,

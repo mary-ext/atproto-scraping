@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.5",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1781830715691,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"haiku.garden"
+	],
+	"relayStatus": "idle"
 }

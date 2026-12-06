@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793767746299,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"atpds.solar1st.xyz"
+	],
+	"relayStatus": "active"
 }

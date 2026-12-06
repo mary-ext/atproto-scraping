@@ -4,5 +4,9 @@
 	"version": "0.5.26",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1786238779920,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".tardigradecircus.xyz"
+	],
+	"relayStatus": "active"
 }

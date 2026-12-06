@@ -3,5 +3,10 @@
 	"status": "online",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1794718032652,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		"bytescape.social"
+	],
+	"relayStatus": "active"
 }

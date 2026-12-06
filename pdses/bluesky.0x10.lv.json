@@ -4,5 +4,9 @@
 	"version": "0.4.5001",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bluesky.0x10.lv"
+	],
+	"relayStatus": "offline"
 }

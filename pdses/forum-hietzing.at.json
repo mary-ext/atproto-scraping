@@ -4,5 +4,30 @@
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".forum-alsergrund.at",
+		".forum-brigittenau.at",
+		".forum-doebling.at",
+		".forum-favoriten.at",
+		".forum-floridsdorf.at",
+		".forum-hernals.at",
+		".forum-hietzing.at",
+		".forum-innerestadt.at",
+		".forum-josefstadt.at",
+		".forum-landstrasse.at",
+		".forum-leopoldstadt.at",
+		".forum-liesing.at",
+		".forum-margareten.at",
+		".forum-mariahilf.at",
+		".forum-meidling.at",
+		".forum-neubau.at",
+		".forum-ottakring.at",
+		".forum-penzing.at",
+		".forum-rudolfsheim.at",
+		".forum-simmering.at",
+		".forum-waehring.at",
+		".forum-wieden.at"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,11 @@
 	"version": "tranquil 0.8.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1781916554623,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"amonsul.net",
+		"boomerland.de",
+		"wxbu.de"
+	],
+	"relayStatus": "offline"
 }

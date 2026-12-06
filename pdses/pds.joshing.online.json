@@ -4,5 +4,11 @@
 	"version": "0.5.62",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787360630711,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".blinkinglights.org",
+		".joshing.online",
+		".pds.joshing.online"
+	],
+	"relayStatus": "active"
 }

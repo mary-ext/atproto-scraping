@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791778716341,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"edwardh.dev"
+	],
+	"relayStatus": "idle"
 }

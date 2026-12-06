@@ -4,5 +4,9 @@
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1785896019924,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".tala.family"
+	],
+	"relayStatus": "offline"
 }

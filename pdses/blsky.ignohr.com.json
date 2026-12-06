@@ -1,0 +1,12 @@
+{
+	"url": "https://blsky.ignohr.com/",
+	"status": "online",
+	"version": "0.4.5049",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".blsky.ignohr.com"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

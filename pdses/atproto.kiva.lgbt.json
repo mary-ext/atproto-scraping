@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787274445808,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"atproto.kiva.lgbt"
+	],
+	"relayStatus": "idle"
 }

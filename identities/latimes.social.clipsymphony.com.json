@@ -1,7 +1,7 @@
 {
 	"did": "did:web:latimes.social.clipsymphony.com",
-	"status": "offline",
-	"hash": "iFzL6qZsYLrKh3YfzqroX1mz2lmQ2ca8cDDbBuLB_e0",
+	"status": "online",
+	"hash": "CY57EimlpqW_fMGqBLU3x3aiBctjscsK8Zq0hAw7SL0",
 	"pds": "https://pds.social.clipsymphony.com/",
 	"labeler": null,
 	"firstSeenAt": 1789787194807,

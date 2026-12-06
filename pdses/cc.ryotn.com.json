@@ -4,5 +4,6 @@
 	"version": "concrnt-atproto-bridge main",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793159859555,
-	"errorAt": null
+	"errorAt": null,
+	"relayStatus": "active"
 }

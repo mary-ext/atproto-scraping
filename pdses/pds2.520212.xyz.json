@@ -3,5 +3,10 @@
 	"status": "online",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796536066507,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		".pds2.520212.xyz"
+	],
+	"relayStatus": "offline"
 }

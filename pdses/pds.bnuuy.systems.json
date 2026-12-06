@@ -4,5 +4,9 @@
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794462240177,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.bnuuy.systems"
+	],
+	"relayStatus": "active"
 }

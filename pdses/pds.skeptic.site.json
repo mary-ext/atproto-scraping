@@ -4,5 +4,10 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782607729398,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.skeptic.site",
+		".skeptic.site"
+	],
+	"relayStatus": "offline"
 }

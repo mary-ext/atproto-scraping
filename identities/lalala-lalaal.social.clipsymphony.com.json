@@ -1,7 +1,7 @@
 {
 	"did": "did:web:lalala-lalaal.social.clipsymphony.com",
-	"status": "offline",
-	"hash": "LZ4EIDlohcNXez55sgJwtgYOmm8M_chqBFLlaMDJOLU",
+	"status": "online",
+	"hash": "8tjopniMWR53VvNoJo8EX8ZJRlHhBAdS8PkMX6Q8heY",
 	"pds": "https://pds.social.clipsymphony.com/",
 	"labeler": null,
 	"firstSeenAt": 1790827665128,

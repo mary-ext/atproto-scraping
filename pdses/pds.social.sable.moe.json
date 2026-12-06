@@ -4,5 +4,8 @@
 	"version": "cocoon v0.15.2-0-gf86d791",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793855079349,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.social.sable.moe"
+	]
 }

@@ -4,5 +4,9 @@
 	"version": "tranquil 0.8.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1783651728603,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.crimson.ninja"
+	],
+	"relayStatus": "active"
 }

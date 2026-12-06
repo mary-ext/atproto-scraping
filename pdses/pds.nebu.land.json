@@ -4,5 +4,10 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1776645240481,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"nebu.land",
+		"nebulr.gg"
+	],
+	"relayStatus": "active"
 }

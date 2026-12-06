@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794897029979,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".thepurdys.online"
+	],
+	"relayStatus": "active"
 }

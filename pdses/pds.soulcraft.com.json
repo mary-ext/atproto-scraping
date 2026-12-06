@@ -4,5 +4,10 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793506936953,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.soulcraft.com",
+		".thestreet.social"
+	],
+	"relayStatus": "active"
 }

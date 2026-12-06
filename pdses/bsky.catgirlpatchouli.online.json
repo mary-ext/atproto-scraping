@@ -4,5 +4,9 @@
 	"version": "0.4.5026",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1786238779920,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.catgirlpatchouli.online"
+	],
+	"relayStatus": "active"
 }

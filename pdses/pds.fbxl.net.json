@@ -4,5 +4,9 @@
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1786238779920,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".social.fbxl.net"
+	],
+	"relayStatus": "active"
 }

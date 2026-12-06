@@ -3,5 +3,8 @@
 	"status": "online",
 	"version": "1.15.3",
 	"firstSeenAt": 1793072474529,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".snowdrop.at"
+	]
 }

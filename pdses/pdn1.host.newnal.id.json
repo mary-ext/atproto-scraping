@@ -4,5 +4,9 @@
 	"version": "0.9.5032",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1790655140612,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".newnal.id"
+	],
+	"relayStatus": "active"
 }

@@ -1,7 +1,7 @@
 {
 	"did": "did:web:customdomainadded.stage.clipsymphony.com",
-	"status": "offline",
-	"hash": "7ztQUEMaUxkg7KCmu4urG2rVRcdgytwfnM2Jq3-mrM0",
+	"status": "online",
+	"hash": "w5Ia1uHiPkyDV7K5Gj2iHzX1OYaY_7Ji-PeNmRayppQ",
 	"pds": "https://pds.social.clipsymphony.com/",
 	"labeler": null,
 	"firstSeenAt": 1793072474529,

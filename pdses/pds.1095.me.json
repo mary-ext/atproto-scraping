@@ -4,5 +4,11 @@
 	"version": "0.4.219",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1779151571026,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.1095.me",
+		".rebfy.com",
+		".vivatrinkets.com"
+	],
+	"relayStatus": "active"
 }

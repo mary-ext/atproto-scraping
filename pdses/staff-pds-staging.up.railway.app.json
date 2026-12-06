@@ -3,5 +3,8 @@
 	"status": "online",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789356055434,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".staff-pds-staging.up.railway.app"
+	]
 }

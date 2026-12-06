@@ -1,0 +1,12 @@
+{
+	"url": "https://social.nicu.pl/",
+	"status": "online",
+	"version": "0.4.5051",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".social.nicu.pl"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

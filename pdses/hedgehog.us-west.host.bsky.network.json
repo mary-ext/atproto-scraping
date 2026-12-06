@@ -4,5 +4,9 @@
 	"version": "git-fe4a2fe",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.test"
+	],
+	"relayStatus": "active"
 }

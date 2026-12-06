@@ -1,6 +1,6 @@
 {
 	"did": "did:web:hello.babu.dev",
-	"status": "offline",
+	"status": "online",
 	"hash": "IfNd6RwEEjPzs0OPfyZXuAeEpkhNYCfIp5sqc7AfZYo",
 	"pds": "https://babu.dev/",
 	"labeler": null,

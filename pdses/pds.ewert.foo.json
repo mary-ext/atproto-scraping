@@ -4,5 +4,9 @@
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1777077162909,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".ewert.foo"
+	],
+	"relayStatus": "active"
 }

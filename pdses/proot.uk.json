@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1783565137684,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".proot.uk"
+	],
+	"relayStatus": "active"
 }

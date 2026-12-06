@@ -1,6 +1,6 @@
 {
 	"did": "did:web:goose.business",
-	"status": "offline",
+	"status": "online",
 	"hash": "tzK5Z8bKg3BTYLgqzocKp6Mm2-jg8PonspPyAIX1x_k",
 	"pds": "https://cheeky.town/",
 	"labeler": null,

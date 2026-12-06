@@ -1,8 +1,12 @@
 {
 	"url": "https://at.mae.wtf/",
 	"status": "online",
-	"version": null,
+	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780275089858,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"at.mae.wtf"
+	],
+	"relayStatus": "active"
 }

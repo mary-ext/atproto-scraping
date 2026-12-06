@@ -4,5 +4,9 @@
 	"version": null,
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780448260688,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.foxwitch.net"
+	],
+	"relayStatus": "offline"
 }

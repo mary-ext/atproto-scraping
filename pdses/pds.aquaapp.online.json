@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1790913723283,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".aquaapp.online"
+	],
+	"relayStatus": "active"
 }

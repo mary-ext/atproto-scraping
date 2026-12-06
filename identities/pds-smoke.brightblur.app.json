@@ -1,6 +1,6 @@
 {
 	"did": "did:web:pds-smoke.brightblur.app",
-	"status": "offline",
+	"status": "online",
 	"hash": "7PryVmyi7yLUllw4andKTMf6hVLKMx6RcLqmC1yu9bc",
 	"pds": "https://account.brightblur.app/",
 	"labeler": null,

@@ -1,0 +1,12 @@
+{
+	"url": "https://pds2.mock.tangled.org/",
+	"status": "online",
+	"version": "tranquil 0.7.1",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		"pds2.mock.tangled.org"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "idle"
+}

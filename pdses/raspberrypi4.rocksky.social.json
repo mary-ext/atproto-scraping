@@ -4,5 +4,9 @@
 	"version": null,
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1790740650576,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".rocksky.social"
+	],
+	"relayStatus": "offline"
 }

@@ -4,5 +4,9 @@
 	"version": "0.6.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1788404077006,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".aster.id"
+	],
+	"relayStatus": "active"
 }

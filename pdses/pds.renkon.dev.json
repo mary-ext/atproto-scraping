@@ -4,5 +4,9 @@
 	"version": "0.4.5044",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792638952979,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.renkon.dev"
+	],
+	"relayStatus": "active"
 }

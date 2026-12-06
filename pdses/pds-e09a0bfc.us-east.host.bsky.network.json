@@ -4,5 +4,9 @@
 	"version": "git-3713745",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796134463114,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.social"
+	],
+	"relayStatus": "active"
 }

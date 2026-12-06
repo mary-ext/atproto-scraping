@@ -1,6 +1,6 @@
 {
 	"did": "did:web:me.ex.yza.kr",
-	"status": "offline",
+	"status": "online",
 	"hash": "JSz7ajx4oQsXQN2xZ7UfgDNRpITedqT77OE_qYtIiXo",
 	"pds": "https://blanket.exentio.sexy/",
 	"labeler": null,

@@ -4,5 +4,9 @@
 	"version": "0.1.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1783392736285,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".rx-sns.net"
+	],
+	"relayStatus": "active"
 }

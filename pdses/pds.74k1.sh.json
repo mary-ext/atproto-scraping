@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1776040409244,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".74k1.sh"
+	],
+	"relayStatus": "active"
 }

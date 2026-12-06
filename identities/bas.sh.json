@@ -1,6 +1,6 @@
 {
 	"did": "did:web:bas.sh",
-	"status": "offline",
+	"status": "online",
 	"hash": "Spa1EHPAshzFp4OT_QsFXxuEuyRH3GftQm9ycgjmvCU",
 	"pds": "https://tranquil.bas.sh/",
 	"labeler": null,

@@ -4,5 +4,9 @@
 	"version": "0.4.107",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792984264159,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bluesky.neodi.us"
+	],
+	"relayStatus": "active"
 }

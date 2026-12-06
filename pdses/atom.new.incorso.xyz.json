@@ -4,5 +4,9 @@
 	"version": "blue-nile-pds v1.0.0",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1785982902417,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"atom.new.incorso.xyz"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "0.5.62",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794897029979,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".spaces.jaystevens.me"
+	],
+	"relayStatus": "active"
 }

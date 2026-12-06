@@ -4,5 +4,19 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795589893495,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".hell.cloud",
+		".myfedi.app",
+		".myfedi.biz",
+		".myfedi.com",
+		".myfedi.net",
+		".myfedi.online",
+		".myfedi.org",
+		".myfedi.site",
+		".myfedi.space",
+		".myfedi.store",
+		".myfedi.vip"
+	],
+	"relayStatus": "active"
 }

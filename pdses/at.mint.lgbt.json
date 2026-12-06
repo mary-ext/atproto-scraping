@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795239421687,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".at.mint.lgbt"
+	],
+	"relayStatus": "offline"
 }

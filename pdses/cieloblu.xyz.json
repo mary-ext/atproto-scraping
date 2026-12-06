@@ -4,5 +4,10 @@
 	"version": "0.6.0",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1780965935130,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".cieloblu.xyz",
+		".id.cieloblu.xyz"
+	],
+	"relayStatus": "active"
 }

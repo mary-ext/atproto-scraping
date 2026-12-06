@@ -4,5 +4,9 @@
 	"version": null,
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1778373734747,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".kimbia.social"
+	],
+	"relayStatus": "active"
 }

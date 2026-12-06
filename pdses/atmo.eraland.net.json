@@ -4,5 +4,9 @@
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782521196354,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".atmo.eraland.net"
+	],
+	"relayStatus": "active"
 }

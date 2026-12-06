@@ -4,5 +4,9 @@
 	"version": "custos v0.21.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784946385136,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"obsign.org"
+	],
+	"relayStatus": "active"
 }

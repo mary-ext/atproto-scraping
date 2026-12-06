@@ -1,6 +1,12 @@
 {
 	"url": "https://pds.gnm.dev/",
-	"status": "unreachable",
+	"status": "online",
 	"firstSeenAt": 1795930558454,
-	"errorAt": 1795931380145
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.gnm.dev"
+	],
+	"relayStatus": "offline"
 }

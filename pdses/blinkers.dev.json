@@ -3,5 +3,7 @@
 	"status": "online",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793855079349,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"relayStatus": "active"
 }

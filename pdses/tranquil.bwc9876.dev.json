@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1774916948798,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"tranquil.bwc9876.dev"
+	],
+	"relayStatus": "active"
 }

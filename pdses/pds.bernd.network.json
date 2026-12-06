@@ -4,5 +4,9 @@
 	"version": "0.6.4",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.bernd.network"
+	],
+	"relayStatus": "active"
 }

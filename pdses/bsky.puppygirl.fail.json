@@ -1,8 +1,12 @@
 {
 	"url": "https://bsky.puppygirl.fail/",
 	"status": "online",
-	"version": null,
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782348487260,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".puppygirl.fail"
+	],
+	"relayStatus": "active"
 }

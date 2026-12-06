@@ -4,5 +4,10 @@
 	"version": "0.4.5036",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791605907136,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".federate.at",
+		".paperclips.meme",
+		".tormentnexus.social"
+	]
 }

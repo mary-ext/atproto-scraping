@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1786238779920,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pdxhackerspace.org"
+	],
+	"relayStatus": "active"
 }

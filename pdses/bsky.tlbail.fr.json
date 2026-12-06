@@ -4,5 +4,9 @@
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1785724480444,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.tlbail.fr"
+	],
+	"relayStatus": "offline"
 }

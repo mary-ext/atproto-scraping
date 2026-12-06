@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1775867322879,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".p.0rs.org"
+	],
+	"relayStatus": "active"
 }

@@ -3,5 +3,10 @@
 	"status": "online",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796341452920,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		".graphvision.studio",
+		".pds.graphvision.studio"
+	]
 }

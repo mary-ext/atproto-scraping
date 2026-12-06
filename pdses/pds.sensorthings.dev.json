@@ -4,5 +4,9 @@
 	"version": "1.3.0+91fa452",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.sensorthings.dev"
+	],
+	"relayStatus": "active"
 }

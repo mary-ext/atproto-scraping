@@ -4,5 +4,6 @@
 	"version": "robby/v0.4.0",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1785033190799,
-	"errorAt": null
+	"errorAt": null,
+	"relayStatus": "active"
 }

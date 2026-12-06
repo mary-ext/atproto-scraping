@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1781744035026,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"fuck.insure"
+	],
+	"relayStatus": "idle"
 }

@@ -4,5 +4,9 @@
 	"version": "0.1.0",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1790566638876,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".rocksky.social"
+	],
+	"relayStatus": "active"
 }

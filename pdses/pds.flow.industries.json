@@ -4,5 +4,8 @@
 	"version": "0.5.66",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791778716341,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".flow.talk"
+	]
 }

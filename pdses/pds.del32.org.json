@@ -4,5 +4,10 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1777163773896,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".del32.org",
+		".pds.del32.org"
+	],
+	"relayStatus": "active"
 }

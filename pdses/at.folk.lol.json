@@ -4,5 +4,10 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1786671804529,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".at.folk.lol",
+		".folk.lol"
+	],
+	"relayStatus": "active"
 }

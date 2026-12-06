@@ -4,5 +4,8 @@
 	"version": "cocoon 0.11.3",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1781139050507,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".cocoon-pds.atserver.farm"
+	]
 }

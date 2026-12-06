@@ -4,5 +4,8 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796134463114,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"beta.grapevyne.social"
+	]
 }

@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795323737242,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"vmohammad.dev"
+	],
+	"relayStatus": "active"
 }

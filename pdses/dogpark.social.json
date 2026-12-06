@@ -4,5 +4,9 @@
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1774311823079,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".dogpark.social"
+	],
+	"relayStatus": "active"
 }

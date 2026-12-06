@@ -4,5 +4,8 @@
 	"version": "0.4.182",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1775435460452,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky-pds.sharky.codes"
+	]
 }

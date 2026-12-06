@@ -4,5 +4,9 @@
 	"version": "0.4.182",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1778891980688,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".fuck.scd.lol"
+	],
+	"relayStatus": "offline"
 }

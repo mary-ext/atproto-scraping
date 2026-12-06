@@ -3,5 +3,10 @@
 	"status": "online",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796241748173,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		".coopsource.network",
+		".pds.coopsource.network"
+	]
 }

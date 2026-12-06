@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794804242058,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.awildfaerie.com"
+	],
+	"relayStatus": "active"
 }

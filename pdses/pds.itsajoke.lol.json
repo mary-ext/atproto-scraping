@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.itsajoke.lol/",
+	"status": "online",
+	"version": "0.4.193",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.itsajoke.lol"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

@@ -1,6 +1,6 @@
 {
 	"did": "did:web:bsky.ooo",
-	"status": "offline",
+	"status": "online",
 	"hash": "nv8F5hp7GA-YC1wgds3EqDkvq_m76RHzXg2WKEHSm9c",
 	"pds": "https://pds.vixen.computer/",
 	"labeler": null,

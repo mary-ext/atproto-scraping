@@ -4,5 +4,9 @@
 	"version": "git-02f717d",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780534635775,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".wickwork.cafe"
+	],
+	"relayStatus": "offline"
 }

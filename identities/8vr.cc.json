@@ -1,9 +1,9 @@
 {
 	"did": "did:web:8vr.cc",
-	"status": "online",
+	"status": "offline",
 	"hash": "yt0eviRPqQjDwufmaS7Ffj23zEW8ZGSa1lOxzhGRXic",
 	"pds": "https://pds.8vr.cc/",
 	"labeler": null,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1796553362877
 }

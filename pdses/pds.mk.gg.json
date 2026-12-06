@@ -4,5 +4,6 @@
 	"version": "cirrus 0.20.2",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"relayStatus": "active"
 }

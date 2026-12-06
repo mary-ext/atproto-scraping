@@ -4,5 +4,9 @@
 	"version": "0.4.5059",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794804242058,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".badcerts.club"
+	],
+	"relayStatus": "active"
 }

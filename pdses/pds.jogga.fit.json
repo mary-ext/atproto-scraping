@@ -4,5 +4,9 @@
 	"version": "1.14.19",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1790655140612,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".jogga.fit"
+	],
+	"relayStatus": "idle"
 }

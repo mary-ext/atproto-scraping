@@ -1,0 +1,12 @@
+{
+	"url": "https://bsky.caprica.cafe/",
+	"status": "online",
+	"version": "0.4.208",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bsky.caprica.cafe"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

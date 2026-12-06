@@ -4,5 +4,9 @@
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1776645240481,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.nevheavyindustry.com"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1786842484663,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.apcn.nz"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1775435460452,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".lam4i.uk"
+	],
+	"relayStatus": "offline"
 }

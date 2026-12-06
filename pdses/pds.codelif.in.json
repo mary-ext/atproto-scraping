@@ -4,5 +4,9 @@
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787447347760,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.codelif.in"
+	],
+	"relayStatus": "active"
 }

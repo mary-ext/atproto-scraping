@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784168643232,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.anturated.dev"
+	],
+	"relayStatus": "offline"
 }

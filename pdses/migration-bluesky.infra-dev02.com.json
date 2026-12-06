@@ -4,5 +4,9 @@
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796341452920,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".migration-bluesky.infra-dev02.com"
+	],
+	"relayStatus": "active"
 }

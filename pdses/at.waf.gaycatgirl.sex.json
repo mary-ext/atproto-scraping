@@ -4,5 +4,9 @@
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1775003559559,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".at.waf.gaycatgirl.sex"
+	],
+	"relayStatus": "active"
 }

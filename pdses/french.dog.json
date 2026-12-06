@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782175656469,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".french.dog"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,8 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1776990996363,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".at.yourdevocean.com"
+	]
 }

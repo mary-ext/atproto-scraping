@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1784515455306,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".zedsocial.ca"
+	],
+	"relayStatus": "active"
 }

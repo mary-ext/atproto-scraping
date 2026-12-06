@@ -4,5 +4,8 @@
 	"version": "0.6.3",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796341452920,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".porchsocial.app"
+	]
 }

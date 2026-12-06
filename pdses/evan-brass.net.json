@@ -4,5 +4,9 @@
 	"version": "cocoon v0.15-0-gec9eb18",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791691092014,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".evan-brass.net"
+	],
+	"relayStatus": "active"
 }

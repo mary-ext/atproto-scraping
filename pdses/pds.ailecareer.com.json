@@ -4,5 +4,9 @@
 	"version": "0.5.34",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1790306667317,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.ailecareer.com"
+	],
+	"relayStatus": "active"
 }

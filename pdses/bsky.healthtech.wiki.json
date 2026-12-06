@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1792897845829,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.healthtech.wiki"
+	],
+	"relayStatus": "active"
 }

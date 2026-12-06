@@ -4,5 +4,9 @@
 	"version": "1.14.10",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791605907136,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".newdisabledsouth.community"
+	],
+	"relayStatus": "active"
 }

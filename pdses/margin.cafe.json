@@ -4,5 +4,10 @@
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".margin.cafe",
+		".silly.best"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784081464014,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".sylveon.syndix.io"
+	],
+	"relayStatus": "active"
 }

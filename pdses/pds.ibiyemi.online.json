@@ -4,5 +4,12 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794199131147,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".com",
+		".ibiyemi.online",
+		".online",
+		".pds.ibiyemi.online"
+	],
+	"relayStatus": "offline"
 }

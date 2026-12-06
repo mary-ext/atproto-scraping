@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1793506936953,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".peopleandplanet.id"
+	],
+	"relayStatus": "active"
 }

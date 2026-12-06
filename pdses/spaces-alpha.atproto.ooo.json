@@ -4,5 +4,9 @@
 	"version": "0.5.62",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787909412523,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".spaces-alpha.atproto.ooo"
+	],
+	"relayStatus": "active"
 }

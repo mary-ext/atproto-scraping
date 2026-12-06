@@ -4,5 +4,9 @@
 	"version": "0.5.29",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787447347760,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds2.mkizka.dev"
+	],
+	"relayStatus": "active"
 }

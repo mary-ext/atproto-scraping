@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1786585549452,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.mocha.thoughtless.eu"
+	],
+	"relayStatus": "idle"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794897029979,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".boyslop.dev"
+	],
+	"relayStatus": "active"
 }

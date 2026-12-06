@@ -4,5 +4,9 @@
 	"version": "0.4.5037",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1791087483434,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.miekeroth.org"
+	],
+	"relayStatus": "active"
 }

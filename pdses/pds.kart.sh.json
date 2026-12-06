@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1776817899805,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".kart.sh"
+	],
+	"relayStatus": "active"
 }

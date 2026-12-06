@@ -3,5 +3,9 @@
 	"status": "online",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1775349077192,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		"peers.social"
+	]
 }

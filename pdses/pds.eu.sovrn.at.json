@@ -4,5 +4,10 @@
 	"version": "1.3.0+sovrn.64d3863f",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792033811407,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".at.test4.kilimanjaro.io",
+		".pds.eu.sovrn.at"
+	],
+	"relayStatus": "active"
 }

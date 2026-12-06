@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1783910035353,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.yote.sh"
+	],
+	"relayStatus": "active"
 }

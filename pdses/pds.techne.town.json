@@ -4,5 +4,9 @@
 	"version": "0.5.38",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1793767746299,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".techne.town"
+	],
+	"relayStatus": "active"
 }

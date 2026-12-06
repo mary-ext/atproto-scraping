@@ -4,5 +4,9 @@
 	"version": "0.12.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796241748173,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".a2.social"
+	],
+	"relayStatus": "active"
 }

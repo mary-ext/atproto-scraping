@@ -4,5 +4,9 @@
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1783736822669,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.coryd.dev"
+	],
+	"relayStatus": "active"
 }

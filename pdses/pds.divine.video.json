@@ -4,5 +4,9 @@
 	"version": "1.14.6",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780706830140,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".divine.video"
+	],
+	"relayStatus": "active"
 }

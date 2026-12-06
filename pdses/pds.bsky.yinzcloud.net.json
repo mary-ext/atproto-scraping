@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1794372084053,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".yinz.social"
+	],
+	"relayStatus": "active"
 }

@@ -1,8 +1,12 @@
 {
 	"url": "https://pds.atmoresphere.eu/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796341452920,
-	"errorAt": 1796389564442
+	"errorAt": null,
+	"availableUserDomains": [
+		".atmoresphere.eu"
+	],
+	"relayStatus": "offline"
 }

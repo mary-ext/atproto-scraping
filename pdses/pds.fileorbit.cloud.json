@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1782089636367,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".fileorbit.cloud"
+	],
+	"relayStatus": "active"
 }

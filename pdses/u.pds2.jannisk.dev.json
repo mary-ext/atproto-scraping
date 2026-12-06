@@ -4,5 +4,8 @@
 	"version": "cocoon 821936a",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794981198953,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".u.pds2.jannisk.dev"
+	]
 }

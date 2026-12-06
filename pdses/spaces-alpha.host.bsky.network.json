@@ -4,5 +4,9 @@
 	"version": "pds-spaces-alpha",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787187852054,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".spaces-alpha.bsky.network"
+	],
+	"relayStatus": "active"
 }

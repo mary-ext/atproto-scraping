@@ -4,5 +4,9 @@
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787101476020,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.hns.one"
+	],
+	"relayStatus": "active"
 }

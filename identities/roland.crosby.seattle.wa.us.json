@@ -1,6 +1,6 @@
 {
 	"did": "did:web:roland.crosby.seattle.wa.us",
-	"status": "offline",
+	"status": "online",
 	"hash": "729E1Vy0ROZ-hT4rEBvtgkQYQgthq2kpWcCX2FcygVA",
 	"pds": "https://pds.rolandcrosby.net/",
 	"labeler": null,

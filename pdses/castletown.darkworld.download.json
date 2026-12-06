@@ -4,5 +4,16 @@
 	"version": "tranquil 0.6.7-deltarune-tomorrow",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"atproto.com",
+		"atproto.europa.eu",
+		"atproto.gov",
+		"atproto.gov.lv",
+		"bsky.app",
+		"lsocial.eu",
+		"roblox.com",
+		"san-francisco.jarona"
+	],
+	"relayStatus": "offline"
 }

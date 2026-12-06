@@ -4,5 +4,9 @@
 	"version": "0.15.0-rc.4+ts1789589576",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789615465465,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".atprotocratespds.bringyourown.computer"
+	],
+	"relayStatus": "active"
 }

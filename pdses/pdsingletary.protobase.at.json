@@ -4,5 +4,10 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784946385136,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pdsingletary.protobase.at",
+		".protobase.psingletary.com"
+	],
+	"relayStatus": "active"
 }

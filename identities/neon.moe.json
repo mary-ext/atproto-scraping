@@ -1,6 +1,6 @@
 {
 	"did": "did:web:neon.moe",
-	"status": "offline",
+	"status": "online",
 	"hash": "VaGhnf0k2WRJ4gqWrIhrOWnasg84MJ28OxSCDFW5H90",
 	"pds": "https://planetary.defense.system.functional.technology/",
 	"labeler": null,

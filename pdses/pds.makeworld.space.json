@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1774916948798,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.makeworld.space"
+	],
+	"relayStatus": "active"
 }

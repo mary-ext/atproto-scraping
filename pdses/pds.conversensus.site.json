@@ -4,5 +4,8 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1778027826382,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.conversensus.site"
+	]
 }

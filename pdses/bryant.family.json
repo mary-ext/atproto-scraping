@@ -4,5 +4,8 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782953236069,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bryant.family"
+	]
 }

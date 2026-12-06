@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1777855213099,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bs.disruption-systems.com"
+	],
+	"relayStatus": "offline"
 }

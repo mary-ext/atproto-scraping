@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787101476020,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"vanhouzen.me"
+	],
+	"relayStatus": "active"
 }

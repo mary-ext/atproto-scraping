@@ -4,5 +4,9 @@
 	"version": "0.6.4",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1776299762045,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.scottlanoue.com"
+	],
+	"relayStatus": "active"
 }

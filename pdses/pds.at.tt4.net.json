@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1776558847387,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".account.at.tt4.net"
+	],
+	"relayStatus": "active"
 }

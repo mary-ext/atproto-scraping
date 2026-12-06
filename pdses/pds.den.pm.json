@@ -4,5 +4,11 @@
 	"version": "tranquil 0.6.7",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792119983106,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"den.pm",
+		"foxden.pm",
+		"fullpamps.com"
+	],
+	"relayStatus": "active"
 }

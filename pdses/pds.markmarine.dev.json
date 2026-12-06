@@ -4,5 +4,9 @@
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787533613154,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.markmarine.dev"
+	],
+	"relayStatus": "offline"
 }

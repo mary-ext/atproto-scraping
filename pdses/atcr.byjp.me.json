@@ -4,5 +4,9 @@
 	"version": "0.4.999",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793159859555,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".atcr.byjp.me"
+	],
+	"relayStatus": "active"
 }

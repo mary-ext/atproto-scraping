@@ -4,5 +4,8 @@
 	"version": "v0.15.74",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795846599821,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".staging.neek.social"
+	]
 }

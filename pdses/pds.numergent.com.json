@@ -4,5 +4,11 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".kotoba.at",
+		".numergent.com",
+		".tensei.at"
+	],
+	"relayStatus": "active"
 }

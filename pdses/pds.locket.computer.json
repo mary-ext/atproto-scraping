@@ -4,5 +4,9 @@
 	"version": "cocoon dev-locket",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.locket.computer"
+	],
+	"relayStatus": "offline"
 }

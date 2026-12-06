@@ -1,6 +1,6 @@
 {
 	"did": "did:web:a.retarded.cat",
-	"status": "offline",
+	"status": "online",
 	"hash": "QqAWiYtDyfvjbthAE2JpgXB1Q_q4-3nwemvF93mp-L0",
 	"pds": "https://sharkgirl.pet/",
 	"labeler": null,

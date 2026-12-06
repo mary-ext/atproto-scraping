@@ -1,6 +1,6 @@
 {
 	"did": "did:web:nouveauprintemps.org",
-	"status": "offline",
+	"status": "online",
 	"hash": "4aDq30uxLfAzSfKONQyYlYzfTcKNolF_EotTOiG3_Yw",
 	"pds": "https://bluesky.pds.nouveauprintemps.org/",
 	"labeler": null,

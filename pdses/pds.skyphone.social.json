@@ -4,5 +4,10 @@
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1781484874772,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.skyphone.social",
+		".skyphone.social"
+	],
+	"relayStatus": "active"
 }

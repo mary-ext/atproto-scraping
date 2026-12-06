@@ -4,5 +4,9 @@
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792119983106,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".social.w3bs.org"
+	],
+	"relayStatus": "active"
 }

@@ -1,6 +1,6 @@
 {
 	"did": "did:web:sly.ee",
-	"status": "offline",
+	"status": "online",
 	"hash": "azwuVHx6eMQUNmgu_fXbOyTb8FZ9app8cWvGPg_bcGc",
 	"pds": "https://bsky.ee/",
 	"labeler": null,

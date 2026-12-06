@@ -3,5 +3,9 @@
 	"status": "online",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1781052695768,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		"persona.spirallex.com"
+	]
 }

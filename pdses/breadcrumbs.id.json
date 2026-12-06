@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789268854801,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"breadcrumbs.id"
+	],
+	"relayStatus": "idle"
 }

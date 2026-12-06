@@ -4,5 +4,9 @@
 	"version": "0.4.5009",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1785551634815,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".sparknexus.app"
+	],
+	"relayStatus": "active"
 }

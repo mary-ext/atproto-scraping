@@ -1,6 +1,6 @@
 {
 	"did": "did:web:baub.au",
-	"status": "offline",
+	"status": "online",
 	"hash": "XELbls4SbZy37qu6-L-S57gwD7wl3qAq1Lu4JQO186g",
 	"pds": "https://pds.atproto.hugeblank.dev/",
 	"labeler": null,

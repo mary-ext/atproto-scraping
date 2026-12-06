@@ -4,5 +4,9 @@
 	"version": "0.10.4",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"fid.is"
+	],
+	"relayStatus": "active"
 }

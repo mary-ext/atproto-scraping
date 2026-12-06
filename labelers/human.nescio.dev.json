@@ -3,5 +3,6 @@
 	"did": "did:plc:nqvpozdidayems4vien27k2k",
 	"status": "online",
 	"firstSeenAt": 1795846599821,
-	"errorAt": null
+	"errorAt": null,
+	"version": null
 }

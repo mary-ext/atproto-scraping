@@ -4,5 +4,8 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1786325298483,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.bradpeebler.com"
+	]
 }

@@ -1,8 +1,12 @@
 {
 	"url": "https://pds.nerdylikeme.com/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796537142157
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.nerdylikeme.com"
+	],
+	"relayStatus": "offline"
 }

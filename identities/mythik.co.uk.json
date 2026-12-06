@@ -1,6 +1,6 @@
 {
 	"did": "did:web:mythik.co.uk",
-	"status": "offline",
+	"status": "online",
 	"hash": "NN2OATejRglcbgFrE-jrFYF7sNVfOqWOHHobFKzyBCo",
 	"pds": "https://pds.mythik.co.uk/",
 	"labeler": null,

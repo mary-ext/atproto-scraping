@@ -4,5 +4,9 @@
 	"version": "0.4.182",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1781139050507,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds-ymam49fgj516sp8qvl63kv1e.lighthouse-d.stme-int.com"
+	],
+	"relayStatus": "offline"
 }

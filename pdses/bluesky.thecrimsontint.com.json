@@ -4,5 +4,9 @@
 	"version": "0.4.1-r8",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780275089858,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bluesky.thecrimsontint.com"
+	],
+	"relayStatus": "idle"
 }

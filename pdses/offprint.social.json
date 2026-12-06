@@ -4,5 +4,10 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784168643232,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".offprint-prk0.protobase.at",
+		".offprint.social"
+	],
+	"relayStatus": "active"
 }

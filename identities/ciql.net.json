@@ -1,7 +1,7 @@
 {
 	"did": "did:web:ciql.net",
-	"status": "offline",
-	"hash": "wibkk6gq-PrhD1EPPbXwT1iH9zr_vgkx1oVO5ymHamg",
+	"status": "online",
+	"hash": "zJ_fxFDlkJU_ui_zJc9hRxwOuruLR841zNWbjjUmpDU",
 	"pds": "https://blue.ciql.net/",
 	"labeler": null,
 	"firstSeenAt": 1773912872947,

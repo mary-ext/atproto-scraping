@@ -1,6 +1,6 @@
 {
 	"did": "did:web:de1.tentacle.expert",
-	"status": "offline",
+	"status": "online",
 	"hash": "hVvyftjpXLHb4IH5hCpaHjVwiI6DpecXNmrfeT1pwD4",
 	"pds": "https://pds.tentacle.expert/",
 	"labeler": "https://feed.tentacle.expert/",

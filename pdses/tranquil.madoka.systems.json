@@ -4,5 +4,10 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1786238779920,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".mdk.moe",
+		".on.madoka.systems"
+	],
+	"relayStatus": "active"
 }

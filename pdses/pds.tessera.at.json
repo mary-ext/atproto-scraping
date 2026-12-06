@@ -4,5 +4,9 @@
 	"version": "0.1.60",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782953236069,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".tessera.at"
+	],
+	"relayStatus": "active"
 }

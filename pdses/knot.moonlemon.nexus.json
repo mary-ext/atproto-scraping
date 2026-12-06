@@ -3,5 +3,6 @@
 	"status": "online",
 	"version": null,
 	"firstSeenAt": 1795675784436,
-	"errorAt": null
+	"errorAt": null,
+	"relayStatus": "active"
 }

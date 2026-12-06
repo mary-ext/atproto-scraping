@@ -1,7 +1,7 @@
 {
 	"did": "did:web:sheaf-hamidashi.test.pds.did.bot",
-	"status": "offline",
-	"hash": "4W17gIJ5PbbpcemYPwZ9iAXsakh_jRluCZdaLVwcdqE",
+	"status": "online",
+	"hash": "4kZI1mIV45JeL2QTDgXOU_85f245sjKrRRrG9EI0bXA",
 	"pds": "https://pds.did.bot/",
 	"labeler": null,
 	"firstSeenAt": 1792552644079,

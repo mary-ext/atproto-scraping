@@ -3,5 +3,10 @@
 	"status": "online",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1783392736285,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		"rook.host"
+	],
+	"relayStatus": "active"
 }

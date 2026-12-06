@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1785896019924,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".social.gabelschnabel.de"
+	],
+	"relayStatus": "offline"
 }

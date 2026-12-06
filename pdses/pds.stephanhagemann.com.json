@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791172902793,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.stephanhagemann.com"
+	],
+	"relayStatus": "active"
 }

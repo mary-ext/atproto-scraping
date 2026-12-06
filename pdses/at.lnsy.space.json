@@ -4,5 +4,9 @@
 	"version": "cocoon b2989cf",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794111950378,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".at.lnsy.space"
+	],
+	"relayStatus": "active"
 }

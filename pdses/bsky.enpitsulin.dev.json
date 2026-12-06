@@ -4,5 +4,9 @@
 	"version": "0.5.32",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792119983106,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.enpitsulin.dev"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791087483434,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"tngl.sh"
+	],
+	"relayStatus": "active"
 }

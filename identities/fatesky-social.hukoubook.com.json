@@ -1,6 +1,6 @@
 {
 	"did": "did:web:fatesky-social.hukoubook.com",
-	"status": "offline",
+	"status": "online",
 	"hash": "1br_aN8SN8mQy3yIfx2V51L22pWA7PjGPeHwZ8ywIL4",
 	"pds": "https://network.hukoubook.com/",
 	"labeler": null,

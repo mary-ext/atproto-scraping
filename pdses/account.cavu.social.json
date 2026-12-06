@@ -4,5 +4,9 @@
 	"version": "1.5.1+eaa3082",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1793072474529,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".cavu.social"
+	],
+	"relayStatus": "active"
 }

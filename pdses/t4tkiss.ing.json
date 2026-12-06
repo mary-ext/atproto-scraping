@@ -4,5 +4,13 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".frotting.party",
+		".mutt.toys",
+		".puppygirl.auction",
+		".t4tkiss.ing",
+		".tgirlskiss.ing"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "0.5.49",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".punk-cafe-pds.com"
+	],
+	"relayStatus": "active"
 }

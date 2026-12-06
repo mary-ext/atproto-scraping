@@ -4,5 +4,9 @@
 	"version": "0.5.57",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794718032652,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bausor.dev"
+	],
+	"relayStatus": "active"
 }

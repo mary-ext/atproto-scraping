@@ -4,5 +4,10 @@
 	"version": "1.5.1+0f57955580-jib-4ad40bb",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795508521805,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.staging.jib.chat",
+		".staging.jib.bot"
+	],
+	"relayStatus": "active"
 }

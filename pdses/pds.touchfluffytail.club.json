@@ -4,5 +4,9 @@
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794372084053,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.touchfluffytail.club"
+	],
+	"relayStatus": "offline"
 }

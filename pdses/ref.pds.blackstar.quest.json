@@ -4,5 +4,9 @@
 	"version": "0.15.0-rc.4+ts1786736829",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1786755866101,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".ref.pds.blackstar.quest"
+	],
+	"relayStatus": "active"
 }

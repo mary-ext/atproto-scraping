@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780793461882,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.ralith.com"
+	],
+	"relayStatus": "active"
 }

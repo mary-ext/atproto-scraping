@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791262250476,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.eriskii.net"
+	],
+	"relayStatus": "active"
 }

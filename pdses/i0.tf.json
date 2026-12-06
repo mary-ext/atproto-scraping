@@ -1,8 +1,12 @@
 {
 	"url": "https://i0.tf/",
 	"status": "online",
-	"version": null,
+	"version": "0.4.193",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".i0.tf"
+	],
+	"relayStatus": "offline"
 }

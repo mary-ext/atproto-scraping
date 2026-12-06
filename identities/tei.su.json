@@ -1,6 +1,6 @@
 {
 	"did": "did:web:tei.su",
-	"status": "offline",
+	"status": "online",
 	"hash": "NCqLGvGLYiLIZOggoK8A7r9Xmt04uRDVi3Pj9IkUOa0",
 	"pds": "https://pds.stupid.fish/",
 	"labeler": null,

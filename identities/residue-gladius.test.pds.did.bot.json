@@ -1,0 +1,9 @@
+{
+	"did": "did:web:residue-gladius.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"hash": "E7T7JdLKxXwdXKJUWzLiyng7S5VEoAeGbyTZNJewfss",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

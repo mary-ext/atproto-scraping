@@ -1,9 +1,9 @@
 {
 	"did": "did:web:ergodic-balisong.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796536066507,
-	"errorAt": null,
-	"hash": "zX-YQF8xZnxnCKh_ZjXopH7pjV7cepZ9RezhDo4HfIQ",
+	"hash": "z3_ukTb0B961tJ6CDBhGJYmd9e0idsgdl7-jEOWVvzQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796536066507,
+	"errorAt": null
 }

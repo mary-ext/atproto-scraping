@@ -4,5 +4,8 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796388954861,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".apds.echsen.club"
+	]
 }

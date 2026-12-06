@@ -4,5 +4,10 @@
 	"version": "0.5.21",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".entryway-dev.wsocial.dev",
+		".pds-dev.wsocial.dev"
+	],
+	"relayStatus": "active"
 }

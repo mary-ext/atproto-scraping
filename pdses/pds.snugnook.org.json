@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795153320933,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.snugnook.org"
+	],
+	"relayStatus": "active"
 }

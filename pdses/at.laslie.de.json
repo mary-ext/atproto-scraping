@@ -1,8 +1,9 @@
 {
 	"url": "https://at.laslie.de/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.5065",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1785291916073,
-	"errorAt": null
+	"errorAt": 1796553362877,
+	"relayStatus": "offline"
 }

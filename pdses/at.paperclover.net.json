@@ -4,5 +4,9 @@
 	"version": "0.4.5034",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1778719485853,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".at.paperclover.net"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794290117441,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".lichen-fuzz-pds.gtest.commoninternet.net"
+	],
+	"relayStatus": "active"
 }

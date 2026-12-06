@@ -4,5 +4,9 @@
 	"version": "1.14.8",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789528713786,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".ouracorn.house"
+	],
+	"relayStatus": "offline"
 }

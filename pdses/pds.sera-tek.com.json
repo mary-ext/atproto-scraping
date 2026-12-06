@@ -4,5 +4,9 @@
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796134463114,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.sera-tek.com"
+	],
+	"relayStatus": "active"
 }

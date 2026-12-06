@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1775089652546,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.goo.garden"
+	],
+	"relayStatus": "active"
 }

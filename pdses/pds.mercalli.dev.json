@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793593429618,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.mercalli.dev"
+	],
+	"relayStatus": "active"
 }

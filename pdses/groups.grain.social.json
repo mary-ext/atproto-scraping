@@ -4,5 +4,9 @@
 	"version": "0.14.0",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1795761714754,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".groups.grain.social"
+	],
+	"relayStatus": "active"
 }

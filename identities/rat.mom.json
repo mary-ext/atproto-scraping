@@ -1,6 +1,6 @@
 {
 	"did": "did:web:rat.mom",
-	"status": "offline",
+	"status": "online",
 	"hash": "n0smvHxkifb3RuF6YMEmczyLTktWbhHHGQ-QaBp2_VE",
 	"pds": "https://rat.mom/",
 	"labeler": null,

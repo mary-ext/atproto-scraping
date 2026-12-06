@@ -4,5 +4,9 @@
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1788060979455,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.gautier.dev"
+	],
+	"relayStatus": "offline"
 }

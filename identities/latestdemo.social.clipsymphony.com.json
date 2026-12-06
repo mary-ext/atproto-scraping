@@ -1,7 +1,7 @@
 {
 	"did": "did:web:latestdemo.social.clipsymphony.com",
-	"status": "offline",
-	"hash": "2GrFJSlmx4sGjLOEj8QBGa4TPbDy66Bx7ei1-gCLg5c",
+	"status": "online",
+	"hash": "aIVL08isqUsoyyafkd3gViMWGYY-YqNAH6p9KvKRXUo",
 	"pds": "https://pds.social.clipsymphony.com/",
 	"labeler": null,
 	"firstSeenAt": 1792205909018,

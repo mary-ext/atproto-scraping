@@ -4,5 +4,9 @@
 	"version": "pegasus 95bb2c2",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.futur.blue"
+	],
+	"relayStatus": "active"
 }

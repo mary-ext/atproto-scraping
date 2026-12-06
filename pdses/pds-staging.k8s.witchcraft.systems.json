@@ -4,5 +4,8 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796241748173,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".k8s.witchcraft.systems"
+	]
 }

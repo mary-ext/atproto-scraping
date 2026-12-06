@@ -1,6 +1,6 @@
 {
 	"did": "did:web:me.vylion.com",
-	"status": "offline",
+	"status": "online",
 	"hash": "suJbGhFA3s4oJO8XQM3_U_Phjp3PHz41SrswRg0SAmI",
 	"pds": "https://zds.vylion.com/",
 	"labeler": null,

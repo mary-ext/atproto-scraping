@@ -4,5 +4,9 @@
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792552644079,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.amy.sh"
+	],
+	"relayStatus": "active"
 }

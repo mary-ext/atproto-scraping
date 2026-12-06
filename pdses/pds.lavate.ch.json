@@ -4,5 +4,9 @@
 	"version": null,
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780534635775,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.lavate.ch"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787909412523,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.edgarlop.es"
+	],
+	"relayStatus": "offline"
 }

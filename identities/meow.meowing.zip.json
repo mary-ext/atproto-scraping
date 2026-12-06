@@ -1,6 +1,6 @@
 {
 	"did": "did:web:meow.meowing.zip",
-	"status": "offline",
+	"status": "online",
 	"hash": "5SSlh7c5IlosPZl1GShx6prCoyEyejY1mj0HdcRXIq0",
 	"pds": "https://cafe.meowing.zip/",
 	"labeler": null,

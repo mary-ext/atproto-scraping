@@ -4,5 +4,11 @@
 	"version": "0.4.5034",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1790740650576,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".atproto.openclaw-france.fr",
+		".communaute-ia.fr",
+		".openclaw-france.fr"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1788663288554,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".at.arjentic.ai"
+	],
+	"relayStatus": "active"
 }

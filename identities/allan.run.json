@@ -1,6 +1,6 @@
 {
 	"did": "did:web:allan.run",
-	"status": "offline",
+	"status": "online",
 	"hash": "aaE1KoVfLv5EVTluGiFTQdmuwFo592obwWr8rE3MrjA",
 	"pds": "https://bsky.allan.run/",
 	"labeler": null,

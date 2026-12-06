@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784515455306,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky-pds.dextraspace.net"
+	],
+	"relayStatus": "offline"
 }

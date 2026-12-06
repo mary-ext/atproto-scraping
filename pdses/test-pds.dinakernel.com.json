@@ -4,5 +4,8 @@
 	"version": "0.4.208",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1775608267966,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".test-pds.dinakernel.com"
+	]
 }

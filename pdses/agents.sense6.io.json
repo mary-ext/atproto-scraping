@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795067599992,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".agents.sense6.io"
+	],
+	"relayStatus": "active"
 }

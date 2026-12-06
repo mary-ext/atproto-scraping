@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1788490425346,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".social-hell.uk"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1783736822669,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.shuuji3.xyz"
+	],
+	"relayStatus": "active"
 }

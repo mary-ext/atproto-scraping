@@ -4,5 +4,9 @@
 	"version": "cocoon 1667274",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.glados.computer"
+	],
+	"relayStatus": "active"
 }

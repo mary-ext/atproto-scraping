@@ -4,5 +4,9 @@
 	"version": "0.5.52",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792119983106,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.172-93-215-200.sslip.io"
+	],
+	"relayStatus": "active"
 }

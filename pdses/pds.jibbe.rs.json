@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1777509625268,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.jibbe.rs"
+	],
+	"relayStatus": "active"
 }

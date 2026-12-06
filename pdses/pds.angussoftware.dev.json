@@ -4,5 +4,9 @@
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784946385136,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.angussoftware.dev"
+	],
+	"relayStatus": "active"
 }

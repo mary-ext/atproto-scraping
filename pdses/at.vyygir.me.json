@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787814983193,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".at.vyygir.me"
+	],
+	"relayStatus": "active"
 }

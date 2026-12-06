@@ -4,5 +4,9 @@
 	"version": "0.5.40",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792466565146,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.vublox.com"
+	],
+	"relayStatus": "active"
 }

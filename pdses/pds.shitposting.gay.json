@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793683195278,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.shitposting.gay"
+	],
+	"relayStatus": "active"
 }

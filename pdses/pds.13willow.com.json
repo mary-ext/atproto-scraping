@@ -4,5 +4,9 @@
 	"version": "0.4.5026",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782780472125,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.13willow.com"
+	],
+	"relayStatus": "active"
 }

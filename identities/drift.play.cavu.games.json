@@ -1,6 +1,9 @@
 {
 	"did": "did:web:drift.play.cavu.games",
-	"status": "unreachable",
+	"status": "online",
 	"firstSeenAt": 1796388954861,
-	"errorAt": 1796388954861
+	"errorAt": null,
+	"hash": "3OtRqdIet6uyqF69MwqlZPNuizRXq24uIiX28N0TmYA",
+	"pds": "https://play.cavu.games/",
+	"labeler": null
 }

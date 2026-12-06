@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1794632063543,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".arc.shxre.one"
+	],
+	"relayStatus": "active"
 }

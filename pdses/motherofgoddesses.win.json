@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1795589893495,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".motherofgoddesses.win"
+	],
+	"relayStatus": "active"
 }

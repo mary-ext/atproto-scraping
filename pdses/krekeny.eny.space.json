@@ -4,5 +4,9 @@
 	"version": "0.4.204",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780101906821,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".krekeny.eny.space"
+	],
+	"relayStatus": "offline"
 }

@@ -4,5 +4,9 @@
 	"version": "PDS1.1-ACCT.23-ID.14-INV.2-ADM.9-MOD.1-REPO.16-BLOB.7-OPS.20-SYNC.12-OAUTH.29-SP.21-UI.42-MFA.5-PROXY.13-CHAT.4-OBJ.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796241748173,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.atforge.org"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "0.15.0-rc.8+unknown",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792379636938,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.rime.grandiras.net"
+	],
+	"relayStatus": "active"
 }

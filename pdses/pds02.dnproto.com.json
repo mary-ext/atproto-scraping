@@ -4,5 +4,9 @@
 	"version": "dnproto 71a263f",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds02.dnproto.com"
+	],
+	"relayStatus": "active"
 }

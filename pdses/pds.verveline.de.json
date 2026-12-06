@@ -4,5 +4,9 @@
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792811732742,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.verveline.de"
+	],
+	"relayStatus": "offline"
 }

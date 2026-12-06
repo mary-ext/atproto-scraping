@@ -1,6 +1,6 @@
 {
 	"did": "did:web:pdstest.nel.pet",
-	"status": "offline",
+	"status": "online",
 	"hash": "ieesmD2RVF2TDkQKkpwPKPgMfU9v-1DZpY8g4yZh_zU",
 	"pds": "https://pds.nel.pet/",
 	"labeler": null,

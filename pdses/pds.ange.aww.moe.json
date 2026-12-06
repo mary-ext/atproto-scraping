@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796450336844,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.ange.aww.moe"
+	],
+	"relayStatus": "active"
 }

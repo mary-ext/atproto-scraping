@@ -1,6 +1,11 @@
 {
 	"url": "https://pds2.social.clipsymphony.com/",
-	"status": "offline",
+	"status": "online",
 	"firstSeenAt": 1795761714754,
-	"errorAt": 1796537142157
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		"social.clipsymphony.com"
+	],
+	"relayStatus": "offline"
 }

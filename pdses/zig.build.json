@@ -3,5 +3,6 @@
 	"status": "online",
 	"version": "knot 1.2.0",
 	"firstSeenAt": 1794981198953,
-	"errorAt": null
+	"errorAt": null,
+	"relayStatus": "active"
 }

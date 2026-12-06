@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787015025689,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".harpoon-ipa.com"
+	],
+	"relayStatus": "active"
 }

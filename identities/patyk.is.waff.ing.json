@@ -1,7 +1,7 @@
 {
 	"did": "did:web:patyk.is.waff.ing",
-	"status": "offline",
-	"hash": "_J0a-WG6NjzzkfsKbL2xTrhy9uKBoZDzoB65slKXgy0",
+	"status": "online",
+	"hash": "4sTuaD8P0VFJNW1MHB0vqHpz1SlnrAWDzBkReY5Q8xc",
 	"pds": "https://pds.tokyonight.city/",
 	"labeler": null,
 	"firstSeenAt": 1782175656469,

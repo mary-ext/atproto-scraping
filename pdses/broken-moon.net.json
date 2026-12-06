@@ -2,5 +2,6 @@
 	"url": "https://broken-moon.net/",
 	"status": "unreachable",
 	"firstSeenAt": 1795930558454,
-	"errorAt": 1795931380145
+	"errorAt": 1795931380145,
+	"relayStatus": "offline"
 }

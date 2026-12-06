@@ -1,7 +1,8 @@
 {
 	"url": "https://dotnet.blue/",
 	"did": "did:plc:liuuwugrsmbf3kqv4prqwpaf",
-	"status": "offline",
+	"status": "online",
 	"firstSeenAt": 1793419223655,
-	"errorAt": 1796451240223
+	"errorAt": null,
+	"version": null
 }

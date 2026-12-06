@@ -4,5 +4,9 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787814983193,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.beoriginal.social"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1779670034628,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"ao.oyster.cafe"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "0.5.63",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1788490425346,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".oso.social"
+	],
+	"relayStatus": "active"
 }

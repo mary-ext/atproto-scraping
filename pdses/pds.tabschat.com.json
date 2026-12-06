@@ -4,5 +4,9 @@
 	"version": "0.5.36",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1790827665128,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".tabschat.com"
+	],
+	"relayStatus": "active"
 }

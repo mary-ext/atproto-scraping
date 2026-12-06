@@ -4,5 +4,9 @@
 	"version": "0.4.5046",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1776040409244,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".tolerance.group"
+	],
+	"relayStatus": "active"
 }

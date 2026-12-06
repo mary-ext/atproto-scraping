@@ -4,5 +4,11 @@
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1786755866101,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".dev.pds.konastat.com",
+		".users.konastat.com",
+		".users.wehepro.com"
+	],
+	"relayStatus": "active"
 }

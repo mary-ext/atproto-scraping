@@ -4,5 +4,9 @@
 	"version": "0.5.32",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787533613154,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".spaces.abnormal.zip"
+	],
+	"relayStatus": "offline"
 }

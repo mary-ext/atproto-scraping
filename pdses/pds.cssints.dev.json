@@ -3,5 +3,9 @@
 	"status": "online",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792466565146,
-	"errorAt": null
+	"errorAt": null,
+	"version": null,
+	"availableUserDomains": [
+		"cssints.dev"
+	]
 }

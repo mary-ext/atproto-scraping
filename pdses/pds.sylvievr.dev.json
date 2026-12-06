@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789182348097,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.sylvievr.dev"
+	],
+	"relayStatus": "idle"
 }

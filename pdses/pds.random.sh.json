@@ -1,0 +1,11 @@
+{
+	"url": "https://pds.random.sh/",
+	"status": "online",
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".id.random.sh"
+	]
+}

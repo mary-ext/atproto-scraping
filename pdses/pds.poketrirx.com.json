@@ -4,5 +4,9 @@
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1785637969082,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.poketrirx.com"
+	],
+	"relayStatus": "active"
 }

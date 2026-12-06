@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1785033190799,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".at.murad.social"
+	],
+	"relayStatus": "active"
 }

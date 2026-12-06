@@ -4,5 +4,9 @@
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".al.club.endormis.cat"
+	],
+	"relayStatus": "active"
 }

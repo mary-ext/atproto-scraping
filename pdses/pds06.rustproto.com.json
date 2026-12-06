@@ -4,5 +4,9 @@
 	"version": "rustproto bf3cde1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds06.rustproto.com"
+	],
+	"relayStatus": "active"
 }

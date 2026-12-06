@@ -4,5 +4,8 @@
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791172902793,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".data.scoreflo.at"
+	]
 }

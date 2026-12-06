@@ -4,5 +4,9 @@
 	"version": "1.5.1+530b3c8",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792379636938,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".stream.place"
+	],
+	"relayStatus": "active"
 }

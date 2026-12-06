@@ -1,7 +1,7 @@
 {
 	"did": "did:web:koree.koree.social",
-	"status": "offline",
-	"hash": "t2DkF9FWCbrLjHBLgt977Sa6wLhankBS4Xewu0EvpcE",
+	"status": "online",
+	"hash": "NDY1Lki79sXg8udfzMGGhulLr-6qfLP3S5FYAC6QKCA",
 	"pds": "https://koree.social/",
 	"labeler": null,
 	"firstSeenAt": 1788836507982,

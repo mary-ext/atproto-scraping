@@ -1,9 +1,9 @@
 {
 	"did": "did:web:contravariant-keris.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796536066507,
-	"errorAt": null,
-	"hash": "NjQXIk8bt7um5kSJqcOc0p7nQQ7TdPRRjbhnzXNBjTM",
+	"hash": "gV_kjwpidL_S0OnCyOtH-ThuX-KiGGbmp9DPC7r6cjk",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796536066507,
+	"errorAt": null
 }

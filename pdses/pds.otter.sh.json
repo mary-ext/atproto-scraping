@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.otter.sh/",
+	"status": "online",
+	"version": "0.4.5051",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.otter.sh"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

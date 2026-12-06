@@ -4,5 +4,6 @@
 	"version": "archival",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794290117441,
-	"errorAt": null
+	"errorAt": null,
+	"relayStatus": "active"
 }

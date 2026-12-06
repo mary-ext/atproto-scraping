@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.4",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1774916948798,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pollen.place"
+	],
+	"relayStatus": "offline"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.182",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1786152073309,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.haholula.kro.kr"
+	],
+	"relayStatus": "offline"
 }

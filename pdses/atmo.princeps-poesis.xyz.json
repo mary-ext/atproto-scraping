@@ -4,5 +4,8 @@
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784600860531,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".atmo.princeps-poesis.xyz"
+	]
 }

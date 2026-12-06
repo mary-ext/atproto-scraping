@@ -4,5 +4,9 @@
 	"version": "0.4.5065",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784255210476,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".chubbs.me"
+	],
+	"relayStatus": "offline"
 }

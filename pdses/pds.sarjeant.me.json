@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.2",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1779238077725,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"sarjeant.me"
+	],
+	"relayStatus": "idle"
 }

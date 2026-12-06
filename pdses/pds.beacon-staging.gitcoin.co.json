@@ -4,5 +4,9 @@
 	"version": "0.5.38",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1796134463114,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".beacon-staging.gitcoin.co",
+		".id.beacon-staging.gitcoin.co"
+	]
 }

@@ -3,5 +3,9 @@
 	"status": "online",
 	"version": null,
 	"firstSeenAt": 1782953236069,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".7rnx.net"
+	],
+	"relayStatus": "active"
 }

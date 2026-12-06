@@ -4,5 +4,9 @@
 	"version": "tranquil 0.6.7",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787706480239,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"pds.luxaritas.com"
+	],
+	"relayStatus": "active"
 }

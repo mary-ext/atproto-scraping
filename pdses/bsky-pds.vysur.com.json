@@ -1,0 +1,12 @@
+{
+	"url": "https://bsky-pds.vysur.com/",
+	"status": "online",
+	"version": "0.4.5065",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bsky-pds.vysur.com"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.bnd.social/",
+	"status": "online",
+	"version": "tranquil 0.9.1",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.bnd.social"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

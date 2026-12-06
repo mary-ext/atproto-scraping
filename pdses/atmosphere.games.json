@@ -4,5 +4,9 @@
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1776731696011,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".atmosphere.games"
+	],
+	"relayStatus": "active"
 }

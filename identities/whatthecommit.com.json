@@ -1,7 +1,7 @@
 {
 	"did": "did:web:whatthecommit.com",
-	"status": "offline",
-	"hash": "P5ng7VzhTRGVdl4-nbFYlr4OX02Y8cm4KKvnsIAYarA",
+	"status": "online",
+	"hash": "XmG1uRMHBwnD2DKeyr1PFhX5gfFLKEB8cmhCZIo7eic",
 	"pds": "https://pds.cauda.cloud/",
 	"labeler": null,
 	"firstSeenAt": 1773912872947,

@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795323737242,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".h0h0h0.res260.xyz"
+	],
+	"relayStatus": "active"
 }

@@ -1,6 +1,6 @@
 {
 	"did": "did:web:pdstest.nelind.dk",
-	"status": "offline",
+	"status": "online",
 	"hash": "GD5lH1WBmXj0bYmPYtmepUypdhgHvMcwX2Kc01hbbrY",
 	"pds": "https://pds.nelind.dk/",
 	"labeler": null,

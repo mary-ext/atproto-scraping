@@ -4,5 +4,9 @@
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787187852054,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"is.marshift.ing"
+	],
+	"relayStatus": "active"
 }

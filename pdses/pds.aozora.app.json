@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.aozora.app/",
+	"status": "online",
+	"version": null,
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		".aozora.app"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

@@ -4,5 +4,9 @@
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791605907136,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.y0t3.com"
+	],
+	"relayStatus": "offline"
 }

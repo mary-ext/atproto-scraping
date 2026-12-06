@@ -4,5 +4,9 @@
 	"version": "0.5.55",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794111950378,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.krtko.me"
+	],
+	"relayStatus": "offline"
 }

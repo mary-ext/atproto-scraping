@@ -4,5 +4,15 @@
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".ax",
+		".co.il",
+		".de",
+		".offsky.de",
+		".org.il",
+		".pub.org.il",
+		".test.pub.org.il"
+	],
+	"relayStatus": "active"
 }

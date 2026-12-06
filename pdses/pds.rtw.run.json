@@ -4,5 +4,9 @@
 	"version": "1.5.1+0f57955",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795508521805,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.rtw.run"
+	],
+	"relayStatus": "active"
 }

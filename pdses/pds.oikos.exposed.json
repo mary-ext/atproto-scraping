@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.oikos.exposed/",
+	"status": "online",
+	"version": "0.4.5009",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.oikos.exposed"
+	],
+	"firstSeenAt": 1796553362877,
+	"errorAt": null,
+	"relayStatus": "active"
+}

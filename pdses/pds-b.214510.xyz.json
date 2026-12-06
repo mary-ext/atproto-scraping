@@ -4,5 +4,8 @@
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793855079349,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds-b.214510.xyz"
+	]
 }

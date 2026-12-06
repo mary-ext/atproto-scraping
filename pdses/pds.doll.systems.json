@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795930558454,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.doll.systems"
+	],
+	"relayStatus": "active"
 }

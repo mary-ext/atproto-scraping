@@ -1,6 +1,6 @@
 {
 	"did": "did:web:trunked.at",
-	"status": "offline",
+	"status": "online",
 	"hash": "OjDqvVA4Hncy9CqBlfbWkoqXpPMsfS5H1IwmRFTBzKI",
 	"pds": "https://trunked.at/",
 	"labeler": null,

@@ -4,5 +4,9 @@
 	"version": "0.5.62",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794981198953,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".umbrae-spaces.nearhorizon.app"
+	],
+	"relayStatus": "active"
 }

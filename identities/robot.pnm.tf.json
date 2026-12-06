@@ -1,6 +1,6 @@
 {
 	"did": "did:web:robot.pnm.tf",
-	"status": "offline",
+	"status": "online",
 	"hash": "vhKawSWL-ltBHlbjKB65WiT_p1vcIYRoXLybLNFK9Uc",
 	"pds": "https://atproto.pnm.tf/",
 	"labeler": null,

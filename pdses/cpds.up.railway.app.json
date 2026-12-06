@@ -4,5 +4,9 @@
 	"version": "0.0.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784515455306,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"cpds.up.railway.app"
+	],
+	"relayStatus": "active"
 }

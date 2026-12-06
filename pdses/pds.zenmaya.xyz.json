@@ -4,5 +4,9 @@
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1778719485853,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.zenmaya.xyz"
+	],
+	"relayStatus": "active"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1780188544584,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.stellarpride.com"
+	],
+	"relayStatus": "offline"
 }

@@ -3,5 +3,9 @@
 	"status": "online",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789442549150,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds-staging.supper.party"
+	],
+	"relayStatus": "offline"
 }

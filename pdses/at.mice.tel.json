@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1774830636487,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"at.mice.tel"
+	],
+	"relayStatus": "active"
 }

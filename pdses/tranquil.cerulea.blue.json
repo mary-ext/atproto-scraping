@@ -4,5 +4,9 @@
 	"version": null,
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1774225746283,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"tranquil.cerulea.blue"
+	],
+	"relayStatus": "active"
 }

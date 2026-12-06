@@ -4,5 +4,16 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1776040409244,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"cub.cat",
+		"cub.pink",
+		"cub.pm",
+		"cub.tf",
+		"cubporn.zip",
+		"lesbianplu.sh",
+		"pinklo.li",
+		"zerv.al"
+	],
+	"relayStatus": "active"
 }

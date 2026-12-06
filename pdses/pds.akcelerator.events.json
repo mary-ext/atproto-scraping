@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1774571350018,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.akcelerator.events"
+	],
+	"relayStatus": "active"
 }

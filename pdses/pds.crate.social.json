@@ -4,5 +4,9 @@
 	"version": "1.3.0+unknown",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794372084053,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".crate.social"
+	],
+	"relayStatus": "active"
 }

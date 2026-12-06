@@ -4,5 +4,9 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793855079349,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		"tranquil.samantha.wiki"
+	],
+	"relayStatus": "active"
 }

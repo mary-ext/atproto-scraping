@@ -4,5 +4,9 @@
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1777596151162,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.mitchellh.com"
+	],
+	"relayStatus": "active"
 }

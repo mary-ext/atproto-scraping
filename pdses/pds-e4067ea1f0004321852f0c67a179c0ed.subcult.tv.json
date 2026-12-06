@@ -4,5 +4,9 @@
 	"version": "0.4.5036",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794111950378,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".subcult.tv"
+	],
+	"relayStatus": "offline"
 }

@@ -4,5 +4,9 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1778027826382,
-	"errorAt": null
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.progressiveknife.com"
+	],
+	"relayStatus": "active"
 }

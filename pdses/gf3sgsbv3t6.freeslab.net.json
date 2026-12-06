@@ -4,5 +4,6 @@
 	"version": "freeslab",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794462240177,
-	"errorAt": null
+	"errorAt": null,
+	"relayStatus": "active"
 }
