@@ -1,13 +1,12 @@
-import { definite } from '@mary-ext/array-fns';
-
 const MAX_LENGTH = 1 * 1000 * 1000;
 const MAX_DURATION = 10_000;
 
 export const jsonFetch: typeof globalThis.fetch = async (input, init) => {
+	const timeout = AbortSignal.timeout(MAX_DURATION);
 	const response = await fetch(input, {
 		...init,
 		keepalive: false,
-		signal: followAbortSignal([init?.signal, AbortSignal.timeout(MAX_DURATION)]),
+		signal: init?.signal ? AbortSignal.any([init.signal, timeout]) : timeout,
 	});
 
 	const headers = response.headers;
@@ -69,17 +68,4 @@ export const jsonFetch: typeof globalThis.fetch = async (input, init) => {
 		status: response.status,
 		statusText: response.statusText,
 	});
-};
-
-const followAbortSignal = (signals: (AbortSignal | null | undefined)[]): AbortSignal | undefined => {
-	const filtered = definite(signals);
-
-	if (filtered.length === 0) {
-		return;
-	}
-	if (filtered.length === 1) {
-		return filtered[0];
-	}
-
-	return AbortSignal.any(filtered);
 };

@@ -14,7 +14,6 @@
 		"@atcute/jetstream": "^2.2.1",
 		"@atcute/lexicons": "^2.1.1",
 		"@badrap/valita": "^0.4.6",
-		"@mary-ext/array-fns": "^0.1.0",
 		"date-fns": "^4.4.0",
 		"dequal": "^2.0.3",
 		"p-map": "^7.1.1",
