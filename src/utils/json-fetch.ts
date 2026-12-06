@@ -1,4 +1,4 @@
-import { definite } from '@mary/array-fns';
+import { definite } from '@mary-ext/array-fns';
 
 const MAX_LENGTH = 1 * 1000 * 1000;
 const MAX_DURATION = 10_000;
@@ -7,17 +7,14 @@ export const jsonFetch: typeof globalThis.fetch = async (input, init) => {
 	const response = await fetch(input, {
 		...init,
 		keepalive: false,
-		signal: followAbortSignal([
-			(init as RequestInit | undefined)?.signal,
-			AbortSignal.timeout(MAX_DURATION),
-		]),
+		signal: followAbortSignal([init?.signal, AbortSignal.timeout(MAX_DURATION)]),
 	});
 
 	const headers = response.headers;
 
 	const type = headers.get('content-type');
 	if (type === null || !/\bapplication\/json\b/.test(type)) {
-		response.body?.cancel();
+		void response.body?.cancel();
 		throw new TypeError(`expected 'application/json' as the response type`);
 	}
 
@@ -26,11 +23,11 @@ export const jsonFetch: typeof globalThis.fetch = async (input, init) => {
 	if (rawLength !== null) {
 		length = Number(rawLength);
 		if (!Number.isSafeInteger(length) || length <= 0) {
-			response.body?.cancel();
+			void response.body?.cancel();
 			throw new RangeError(`response length can't be determined`);
 		}
 		if (length > MAX_LENGTH) {
-			response.body?.cancel();
+			void response.body?.cancel();
 			throw new RangeError(`response length is more than expected`);
 		}
 	}
@@ -55,14 +52,14 @@ export const jsonFetch: typeof globalThis.fetch = async (input, init) => {
 				totalBytes += value.byteLength;
 				if (totalBytes > definedMaxLength) {
 					controller.error(new RangeError(`response length is more than expected (${definedMaxLength})`));
-					reader.cancel();
+					void reader.cancel();
 					return;
 				}
 
 				controller.enqueue(value);
 			},
 			cancel() {
-				reader.cancel();
+				return reader.cancel();
 			},
 		});
 	}

@@ -1,4 +1,4 @@
-import { glob } from 'node:fs/promises';
+import { glob, readFile, rm, writeFile } from 'node:fs/promises';
 
 import type * as v from '@badrap/valita';
 import { dequal } from 'dequal';
@@ -8,7 +8,7 @@ export const readEntity = async <T>(path: string, schema: v.Type<T>): Promise<T 
 	let raw: string;
 
 	try {
-		raw = await Deno.readTextFile(path);
+		raw = await readFile(path, 'utf-8');
 	} catch {
 		return undefined;
 	}
@@ -17,23 +17,20 @@ export const readEntity = async <T>(path: string, schema: v.Type<T>): Promise<T 
 };
 
 /** Read all entity files from a directory. Returns a Map of filename (without .json) → parsed entity. */
-export const readEntityDir = async <T>(
-	dir: string,
-	schema: v.Type<T>,
-): Promise<Map<string, T>> => {
+export const readEntityDir = async <T>(dir: string, schema: v.Type<T>): Promise<Map<string, T>> => {
 	const entries: [string, T][] = [];
 
 	for await (const relname of glob('*.json', { cwd: dir })) {
 		const key = relname.replace(/\.json$/, '');
 		const absname = `${dir}/${relname}`;
 
-		const raw = await Deno.readTextFile(absname);
+		const raw = await readFile(absname, 'utf-8');
 		const parsed = schema.parse(JSON.parse(raw), { mode: 'passthrough' });
 
 		entries.push([key, parsed]);
 	}
 
-	entries.sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0);
+	entries.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
 
 	return new Map(entries);
 };
@@ -45,19 +42,12 @@ export const writeEntity = async <T>(path: string, data: T, prev?: T): Promise<v
 	}
 
 	const json = JSON.stringify(data, null, '\t');
-	await Deno.writeTextFile(path, json + '\n');
+	await writeFile(path, json + '\n');
 };
 
 /** Remove an entity file. Silently succeeds if the file doesn't exist. */
 export const removeEntity = async (path: string): Promise<void> => {
-	try {
-		await Deno.remove(path);
-	} catch (err) {
-		if (err instanceof Deno.errors.NotFound) {
-			return;
-		}
-		throw err;
-	}
+	await rm(path, { force: true });
 };
 
 /** Derive a filesystem-safe filename from a URL's host. */

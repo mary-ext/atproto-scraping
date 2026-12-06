@@ -15,8 +15,8 @@ const isProperHostname = (hostname: string): boolean => {
 };
 
 /**
- * Validate and normalize an atproto service endpoint URL.
- * Returns the normalized URL string, or undefined if invalid.
+ * Validate and normalize an atproto service endpoint URL. Returns the normalized URL string, or undefined if
+ * invalid.
  */
 export const coerceServiceEndpoint = (endpointUrl: string | undefined): string | undefined => {
 	if (endpointUrl === undefined) {

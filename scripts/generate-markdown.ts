@@ -1,5 +1,7 @@
-import { labelerSchema, pdsSchema } from '../src/state.ts';
+import { readFile, writeFile } from 'node:fs/promises';
+
 import { readEntityDir } from '../src/io.ts';
+import { labelerSchema, pdsSchema } from '../src/state.ts';
 
 const RESULT_FILE = 'README.md';
 
@@ -104,7 +106,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 	let shouldWrite = true;
 
 	try {
-		const source = await Deno.readTextFile(RESULT_FILE);
+		const source = await readFile(RESULT_FILE, 'utf-8');
 
 		if (
 			PDS_3P_TABLE.exec(source)?.[0] === pds3pTable &&
@@ -129,7 +131,7 @@ Instances that have not been active for more than 14 days gets dropped off from 
 			.replace(LABELER_3P_RE, labeler3pTable)
 			.replace(LABELER_BSKY_RE, labelerBskyTable);
 
-		await Deno.writeTextFile(RESULT_FILE, final);
+		await writeFile(RESULT_FILE, final);
 		console.log(`wrote to ${RESULT_FILE}`);
 	} else {
 		console.log(`writing skipped`);
@@ -194,15 +196,15 @@ Instances that have not been active for more than 14 days gets dropped off from 
 			`**${offlineCount}** offline`
 		);
 	}
+}
 
-	function isBlueskyHost(host: string): boolean {
-		return /(?:^|\.)(?:bsky\.network|bsky\.app|bsky\.dev)$|^(?:bsky\.social)$/.test(host);
-	}
+function isBlueskyHost(host: string): boolean {
+	return /(?:^|\.)(?:bsky\.network|bsky\.app|bsky\.dev)$|^(?:bsky\.social)$/.test(host);
+}
 
-	function sanitize(str: string): string {
-		return str
-			.replace(/[^ a-zA-Z0-9-_=+.,:;!`'"<>()\[\]/\\]/g, '')
-			.replace(/([<\\\[!`]|(?<=\s)[_])/g, '\\$1')
-			.slice(0, 65);
-	}
+function sanitize(str: string): string {
+	return str
+		.replace(/[^ a-zA-Z0-9-_=+.,:;!`'"<>()[\]/\\]/g, '')
+		.replace(/([<\\[!`]|(?<=\s)[_])/g, '\\$1')
+		.slice(0, 65);
 }

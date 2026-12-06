@@ -12,10 +12,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Deno
-        uses: denoland/setup-deno@v2
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          deno-version: v2.x
+          node-version: 26
 
       - name: Benchmark Jetstream instances
-        run: deno run -A ./scripts/benchmark-jetstream.ts
+        run: node ./scripts/benchmark-jetstream.ts

@@ -1,0 +1,31 @@
+{
+	"$schema": "https://unpkg.com/oxfmt/configuration_schema.json",
+	"ignorePatterns": [
+		"README.md",
+		"dist/**",
+		"identities/**",
+		"labelers/**",
+		"pdses/**",
+		"state.json",
+		"pnpm-lock.yaml"
+	],
+	"trailingComma": "all",
+	"useTabs": true,
+	"tabWidth": 2,
+	"printWidth": 110,
+	"semi": true,
+	"singleQuote": true,
+	"bracketSpacing": true,
+	"jsdoc": {
+		"capitalizeDescriptions": false
+	},
+	"sortImports": {
+		"groups": [["builtin"], ["external"], ["parent"], ["sibling", "index"]]
+	},
+	"overrides": [
+		{
+			"files": ["*.md"],
+			"options": { "printWidth": 100, "proseWrap": "always" }
+		}
+	]
+}

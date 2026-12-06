@@ -1,5 +1,3 @@
 {
-	"recommendations": [
-		"denoland.vscode-deno"
-	]
+	"recommendations": ["oxc.oxc-vscode", "TypeScriptTeam.native-preview"]
 }

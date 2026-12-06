@@ -1,3 +1,6 @@
+import { appendFile } from 'node:fs/promises';
+import process from 'node:process';
+
 const INSTANCES = [
 	'wss://jetstream1.us-east.bsky.network',
 	'wss://jetstream2.us-east.bsky.network',
@@ -45,8 +48,12 @@ function benchmarkInstance(url: string): Promise<BenchmarkResult> {
 		let resolved = false;
 
 		const finish = (error?: string) => {
-			if (resolved) return;
+			if (resolved) {
+				return;
+			}
 			resolved = true;
+			clearTimeout(connectTimer);
+			clearTimeout(benchTimer);
 			try {
 				ws.close();
 			} catch {
@@ -71,47 +78,46 @@ function benchmarkInstance(url: string): Promise<BenchmarkResult> {
 		const benchTimer = setTimeout(() => finish(), BENCHMARK_DURATION_MS);
 		const connectTimer = setTimeout(() => finish('connection timeout'), CONNECT_TIMEOUT_MS);
 
-		ws.onopen = () => {
+		ws.addEventListener('open', () => {
 			clearTimeout(connectTimer);
 
 			// Filter to identity/account events only, matching export-dids usage
-			ws.send(JSON.stringify({
-				type: 'options_update',
-				payload: { wantedCollections: [] },
-			}));
-		};
+			ws.send(
+				JSON.stringify({
+					type: 'options_update',
+					payload: { wantedCollections: [] },
+				}),
+			);
+		});
 
-		ws.onmessage = (ev) => {
+		ws.addEventListener('message', (ev) => {
 			try {
 				const data = JSON.parse(String(ev.data));
-				if (!data.time_us) return;
+				if (!data.time_us) {
+					return;
+				}
 
 				eventCount++;
 				lastCursor = data.time_us;
 
 				if (lastCursor / 1_000 > Date.now() - 3_000) {
 					caughtUp = true;
-					clearTimeout(benchTimer);
 					finish();
 				}
 			} catch {
 				/* noop */
 			}
-		};
+		});
 
-		ws.onerror = () => {
-			clearTimeout(connectTimer);
-			clearTimeout(benchTimer);
+		ws.addEventListener('error', () => {
 			finish('connection error');
-		};
+		});
 
-		ws.onclose = (ev) => {
-			clearTimeout(connectTimer);
-			clearTimeout(benchTimer);
+		ws.addEventListener('close', (ev) => {
 			if (!resolved) {
 				finish(ev.wasClean ? undefined : `closed: ${ev.code} ${ev.reason}`);
 			}
-		};
+		});
 	});
 }
 
@@ -121,10 +127,14 @@ function round(n: number, decimals: number): number {
 }
 
 function formatDuration(seconds: number): string {
-	if (seconds < 60) return `${seconds}s`;
+	if (seconds < 60) {
+		return `${seconds}s`;
+	}
 	const m = Math.floor(seconds / 60);
 	const s = Math.round(seconds % 60);
-	if (m < 60) return `${m}m${s}s`;
+	if (m < 60) {
+		return `${m}m${s}s`;
+	}
 	const h = Math.floor(m / 60);
 	return `${h}h${m % 60}m`;
 }
@@ -147,14 +157,10 @@ for (const url of INSTANCES) {
 	if (result.error) {
 		console.log(`  error: ${result.error}`);
 	} else {
-		console.log(
-			`  ${result.eventsPerSec} events/s, ${result.replayRatio}x replay ratio, ` +
-				`${
-					result.caughtUp
-						? `caught up in ${result.elapsed}s`
-						: `${formatDuration(result.replayedSec)} replayed`
-				}`,
-		);
+		const detail = result.caughtUp
+			? `caught up in ${result.elapsed}s`
+			: `${formatDuration(result.replayedSec)} replayed`;
+		console.log(`  ${result.eventsPerSec} events/s, ${result.replayRatio}x replay ratio, ${detail}`);
 	}
 }
 
@@ -179,20 +185,29 @@ const rows = results.map((r) => {
 const W = { host: 38, evtSec: 10, ratio: 8, replayed: 10, caught: 9, error: 20 };
 
 console.log(
-	col('Instance', W.host) + rcol('Events/s', W.evtSec) + rcol('Ratio', W.ratio) +
-		rcol('Replayed', W.replayed) + rcol('Caught up', W.caught) + '  Error',
+	col('Instance', W.host) +
+		rcol('Events/s', W.evtSec) +
+		rcol('Ratio', W.ratio) +
+		rcol('Replayed', W.replayed) +
+		rcol('Caught up', W.caught) +
+		'  Error',
 );
 console.log('-'.repeat(W.host + W.evtSec + W.ratio + W.replayed + W.caught + 2 + W.error));
 
 for (const r of rows) {
 	console.log(
-		col(r.host, W.host) + rcol(r.evtSec, W.evtSec) + rcol(r.ratio, W.ratio) +
-			rcol(r.replayed, W.replayed) + rcol(r.caught, W.caught) + '  ' + r.error,
+		col(r.host, W.host) +
+			rcol(r.evtSec, W.evtSec) +
+			rcol(r.ratio, W.ratio) +
+			rcol(r.replayed, W.replayed) +
+			rcol(r.caught, W.caught) +
+			'  ' +
+			r.error,
 	);
 }
 
 // GitHub Actions step summary
-const summaryPath = Deno.env.get('GITHUB_STEP_SUMMARY');
+const summaryPath = process.env.GITHUB_STEP_SUMMARY;
 if (summaryPath) {
 	let md = '## Jetstream Replay Benchmark\n\n';
 	md += `Cursor offset: ${CURSOR_OFFSET_US / 1_000_000 / 3600}h, `;
@@ -204,5 +219,5 @@ if (summaryPath) {
 		md += `| ${r.host} | ${r.evtSec} | ${r.ratio} | ${r.replayed} | ${r.caught} | ${r.error} |\n`;
 	}
 
-	await Deno.writeTextFile(summaryPath, md, { append: true });
+	await appendFile(summaryPath, md);
 }

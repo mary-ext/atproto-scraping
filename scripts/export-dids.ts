@@ -1,12 +1,21 @@
-import { glob } from 'node:fs/promises';
+import { hash } from 'node:crypto';
+import { glob, readFile, writeFile } from 'node:fs/promises';
 
 import { getLabelerEndpoint, getPdsEndpoint } from '@atcute/identity';
 import { AtprotoWebDidDocumentResolver } from '@atcute/identity-resolver';
 import { JetstreamSubscription } from '@atcute/jetstream';
-
 import { differenceInDays } from 'date-fns/differenceInDays';
 import pmap from 'p-map';
 
+import {
+	DEFAULT_HEADERS,
+	DID_WEB_EXCLUSIONS_RE,
+	EXCLUSIONS_RE,
+	JETSTREAM_URL,
+	MAX_FAILURE_DAYS,
+	PLC_URL,
+} from '../src/constants.ts';
+import { hostFromUrl, readEntityDir, removeEntity, writeEntity } from '../src/io.ts';
 import {
 	type CursorState,
 	cursorState,
@@ -17,17 +26,7 @@ import {
 	type PDSEntry,
 	pdsSchema,
 } from '../src/state.ts';
-
-import {
-	DEFAULT_HEADERS,
-	DID_WEB_EXCLUSIONS_RE,
-	EXCLUSIONS_RE,
-	JETSTREAM_URL,
-	MAX_FAILURE_DAYS,
-	PLC_URL,
-} from '../src/constants.ts';
 import { coerceServiceEndpoint } from '../src/utils/did.ts';
-import { hostFromUrl, readEntityDir, writeEntity } from '../src/io.ts';
 import { LineBreakStream } from '../src/utils/stream.ts';
 
 const now = Date.now();
@@ -38,7 +37,7 @@ const STATE_FILE = 'state.json';
 let state: CursorState | undefined;
 {
 	try {
-		const source = await Deno.readTextFile(STATE_FILE);
+		const source = await readFile(STATE_FILE, 'utf-8');
 		state = cursorState.parse(JSON.parse(source));
 	} catch {
 		/* empty */
@@ -118,7 +117,7 @@ const trackLabeler = (url: string, did: string) => {
 	console.log(`  starting ${plcCursor || '<root>'}`);
 
 	do {
-		const url = `${PLC_URL}/export` + `?count=${limit}` + (after ? `&after=${after}` : '');
+		const url = `${PLC_URL}/export?count=${limit}` + (after ? `&after=${after}` : '');
 
 		const response = await get(url);
 		const stream = response.body!.pipeThrough(new TextDecoderStream()).pipeThrough(new LineBreakStream());
@@ -228,7 +227,7 @@ const trackLabeler = (url: string, did: string) => {
 
 		if (!throttled) {
 			throttled = true;
-			Deno.unrefTimer(setTimeout(() => (throttled = false), 60_000));
+			setTimeout(() => (throttled = false), 60_000).unref();
 
 			console.log(`  at ${new Date(eventCursor / 1_000).toISOString()}`);
 		}
@@ -274,60 +273,64 @@ const trackLabeler = (url: string, did: string) => {
 
 	console.log(`crawling known did:web identities`);
 
-	await pmap(Array.from(identities.entries()), async ([host, entry]) => {
-		const did = entry.did;
+	await pmap(
+		Array.from(identities.entries()),
+		async ([host, entry]) => {
+			const did = entry.did;
 
-		try {
-			const doc = await resolver.resolve(did as `did:web:${string}`, {
-				signal: AbortSignal.timeout(10_000),
-			});
+			try {
+				const doc = await resolver.resolve(did as `did:web:${string}`, {
+					signal: AbortSignal.timeout(10_000),
+				});
 
-			if (doc.id !== did) {
-				throw new Error(`did mismatch (got ${doc.id})`);
-			}
-
-			const text = JSON.stringify(doc);
-			const sha256sum = await getSha256Hash(text);
-
-			if (entry.hash !== sha256sum) {
-				const pds = coerceServiceEndpoint(getPdsEndpoint(doc));
-				const labeler = coerceServiceEndpoint(getLabelerEndpoint(doc));
-
-				console.log(`  ${did}: pass (updated)`);
-
-				if (pds) {
-					trackPds(pds);
+				if (doc.id !== did) {
+					throw new Error(`did mismatch (got ${doc.id})`);
 				}
 
-				if (labeler) {
-					trackLabeler(labeler, did);
+				const text = JSON.stringify(doc);
+				const sha256sum = hash('sha256', text, 'base64url');
+
+				if (entry.hash !== sha256sum) {
+					const pds = coerceServiceEndpoint(getPdsEndpoint(doc));
+					const labeler = coerceServiceEndpoint(getLabelerEndpoint(doc));
+
+					console.log(`  ${did}: pass (updated)`);
+
+					if (pds) {
+						trackPds(pds);
+					}
+
+					if (labeler) {
+						trackLabeler(labeler, did);
+					}
+
+					entry.hash = sha256sum;
+					entry.pds = pds ?? null;
+					entry.labeler = labeler ?? null;
+				} else {
+					console.log(`  ${did}: pass`);
 				}
 
-				entry.hash = sha256sum;
-				entry.pds = pds ?? null;
-				entry.labeler = labeler ?? null;
-			} else {
-				console.log(`  ${did}: pass`);
-			}
+				entry.errorAt = null;
 
-			entry.errorAt = null;
-
-			if (entry.status === 'unreachable') {
-				entry.status = 'online';
-			}
-		} catch (err) {
-			if (entry.errorAt === null) {
-				entry.errorAt = now;
-				if (entry.status === 'online') {
-					entry.status = 'offline';
+				if (entry.status === 'unreachable') {
+					entry.status = 'online';
 				}
-			} else if (differenceInDays(now, entry.errorAt) > MAX_FAILURE_DAYS) {
-				identities.delete(host);
-			}
+			} catch (err) {
+				if (entry.errorAt === null) {
+					entry.errorAt = now;
+					if (entry.status === 'online') {
+						entry.status = 'offline';
+					}
+				} else if (differenceInDays(now, entry.errorAt) > MAX_FAILURE_DAYS) {
+					identities.delete(host);
+				}
 
-			console.log(`  ${did}: fail (${err})`);
-		}
-	}, { concurrency: 8 });
+				console.log(`  ${did}: fail (${String(err)})`);
+			}
+		},
+		{ concurrency: 8 },
+	);
 }
 
 // Persist entity files
@@ -350,7 +353,7 @@ const trackLabeler = (url: string, did: string) => {
 	for await (const relname of glob('*.json', { cwd: 'identities' })) {
 		const key = relname.replace(/\.json$/, '');
 		if (!identities.has(key)) {
-			await Deno.remove(`identities/${relname}`);
+			await removeEntity(`identities/${relname}`);
 		}
 	}
 }
@@ -362,7 +365,7 @@ const trackLabeler = (url: string, did: string) => {
 		firehose: { cursor: firehoseCursor },
 	};
 
-	await Deno.writeTextFile(STATE_FILE, JSON.stringify(cursors, null, '\t') + '\n');
+	await writeFile(STATE_FILE, JSON.stringify(cursors, null, '\t') + '\n');
 }
 
 async function get(url: string, signal?: AbortSignal): Promise<Response> {
@@ -386,41 +389,4 @@ async function get(url: string, signal?: AbortSignal): Promise<Response> {
 
 function sleep(ms: number): Promise<void> {
 	return new Promise((resolve) => setTimeout(resolve, ms));
-}
-
-async function getSha256Hash(data: string) {
-	const encoder = new TextEncoder();
-	const bytes = encoder.encode(data);
-
-	const hash = await crypto.subtle.digest('SHA-256', bytes);
-
-	return toBase64Url(new Uint8Array(hash));
-}
-
-function toBase64Url(array: Uint8Array) {
-	const BASE64_ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
-	const len = array.length;
-
-	let result = '';
-	let idx = 0;
-	let triplet: number;
-
-	const at = (shift: number): string => {
-		return BASE64_ALPHABET[(triplet >> (6 * shift)) & 63];
-	};
-
-	for (; idx + 2 < len; idx += 3) {
-		triplet = (array[idx] << 16) + (array[idx + 1] << 8) + array[idx + 2];
-		result += at(3) + at(2) + at(1) + at(0);
-	}
-
-	if (idx + 2 === len) {
-		triplet = (array[idx] << 16) + (array[idx + 1] << 8);
-		result += at(3) + at(2) + at(1);
-	} else if (idx + 1 === len) {
-		triplet = array[idx] << 16;
-		result += at(3) + at(2);
-	}
-
-	return result;
 }
