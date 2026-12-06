@@ -1,7 +1,7 @@
 import { hash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 
-import { getLabelerEndpoint, getPdsEndpoint } from '@atcute/identity';
+import { getLabelerEndpoint, getPdsEndpoint, isAtprotoWebDid } from '@atcute/identity';
 import { AtprotoWebDidDocumentResolver } from '@atcute/identity-resolver';
 import { JetstreamSubscription } from '@atcute/jetstream';
 import { differenceInDays } from 'date-fns/differenceInDays';
@@ -230,7 +230,7 @@ const trackLabeler = (url: string, did: string) => {
 		if (kind === 'account' || kind === 'identity') {
 			const did = event.did;
 
-			if (did.startsWith('did:web:')) {
+			if (isAtprotoWebDid(did)) {
 				if (DID_WEB_EXCLUSIONS_RE.test(did)) {
 					continue;
 				}
@@ -276,7 +276,7 @@ const trackLabeler = (url: string, did: string) => {
 			const did = entry.did;
 
 			try {
-				const doc = await resolver.resolve(did as `did:web:${string}`, {
+				const doc = await resolver.resolve(did, {
 					signal: AbortSignal.timeout(10_000),
 				});
 

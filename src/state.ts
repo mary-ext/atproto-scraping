@@ -1,3 +1,5 @@
+import { isAtprotoWebDid } from '@atcute/identity';
+import type { Did } from '@atcute/lexicons';
 import * as v from 'valibot';
 
 const dateInt = v.pipe(
@@ -5,6 +7,8 @@ const dateInt = v.pipe(
 	v.transform((value) => new Date(value).getTime()),
 	v.check((ts) => !Number.isNaN(ts), 'invalid date'),
 );
+
+const atprotoWebDid = v.custom<Did<'web'>>(isAtprotoWebDid, 'expected an atproto did:web');
 
 const status = v.picklist(['online', 'offline', 'unreachable']);
 
@@ -37,7 +41,7 @@ export const labelerSchema = v.object({
 export type LabelerEntry = v.InferOutput<typeof labelerSchema>;
 
 export const identitySchema = v.object({
-	did: v.string(),
+	did: atprotoWebDid,
 	status: status,
 	hash: v.optional(v.string()),
 	pds: v.optional(v.nullable(v.string())),
