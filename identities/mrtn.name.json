@@ -1,0 +1,9 @@
+{
+	"did": "did:web:mrtn.name",
+	"status": "online",
+	"firstSeenAt": 1796659713018,
+	"errorAt": null,
+	"hash": "PqtNXZX6qgbbM7-xjZiwerjnwMsSOYvSMVGM5g8Y8z8",
+	"pds": "https://pds.mrtn.name/",
+	"labeler": null
+}

@@ -1,12 +1,12 @@
 {
 	"url": "https://selfhosted.social/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": null,
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".selfhosted.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1796659713018
 }

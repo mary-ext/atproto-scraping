@@ -1,9 +1,9 @@
 {
 	"did": "did:web:permutation-sica.test.pds.did.bot",
 	"status": "online",
-	"firstSeenAt": 1796536066507,
-	"errorAt": null,
-	"hash": "fQthxAl2MMerXvMlchea0DxHPlLEv1APUkWiJ3nlaRY",
+	"hash": "_8vJMTkuAAhu88J68cFkkNbwzV5YkB0fpNB7lw2SerQ",
 	"pds": "https://pds.did.bot/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796536066507,
+	"errorAt": null
 }

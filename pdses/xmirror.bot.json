@@ -1,12 +1,12 @@
 {
 	"url": "https://xmirror.bot/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789442549150,
-	"errorAt": null,
 	"availableUserDomains": [
 		".xmirror-bgkh.protobase.at",
 		".xmirror.bot"
-	]
+	],
+	"firstSeenAt": 1789442549150,
+	"errorAt": 1796659713018
 }

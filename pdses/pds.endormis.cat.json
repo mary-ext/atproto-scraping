@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.endormis.cat/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.endormis.cat"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1796659713018
 }

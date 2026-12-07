@@ -1,12 +1,12 @@
 {
 	"url": "https://zds.zzstoatzz.io/",
 	"status": "online",
-	"version": "zds 0.26.3",
+	"relayStatus": "active",
+	"version": "zds 0.26.4",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794632063543,
-	"errorAt": null,
 	"availableUserDomains": [
 		".zds.zzstoatzz.io"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794632063543,
+	"errorAt": null
 }

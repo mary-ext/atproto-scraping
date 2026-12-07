@@ -1,12 +1,12 @@
 {
 	"url": "https://xsbluesky.xsns.jp/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".xsbluesky.xsns.jp"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

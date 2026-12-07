@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.clxxiii.dev/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789442549150,
-	"errorAt": null,
 	"availableUserDomains": [
 		"pds.clxxiii.dev"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1789442549150,
+	"errorAt": null
 }

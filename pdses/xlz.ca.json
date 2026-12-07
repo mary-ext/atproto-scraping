@@ -1,12 +1,12 @@
 {
 	"url": "https://xlz.ca/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777682344800,
-	"errorAt": null,
 	"availableUserDomains": [
 		".xlz.ca"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1777682344800,
+	"errorAt": 1796659713018
 }

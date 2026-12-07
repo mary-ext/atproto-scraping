@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.nebu.land/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1776645240481,
-	"errorAt": null,
 	"availableUserDomains": [
 		"nebu.land",
 		"nebulr.gg"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1776645240481,
+	"errorAt": null
 }

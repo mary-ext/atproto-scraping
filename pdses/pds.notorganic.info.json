@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.notorganic.info/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5044",
-	"inviteCodeRequired": false,
-	"firstSeenAt": 1788749518435,
-	"errorAt": null,
+	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.notorganic.info"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1788749518435,
+	"errorAt": null
 }

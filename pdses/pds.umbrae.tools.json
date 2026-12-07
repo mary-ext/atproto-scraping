@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.umbrae.tools/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794981198953,
-	"errorAt": null,
 	"availableUserDomains": [
 		".umbrae.tools"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794981198953,
+	"errorAt": null
 }

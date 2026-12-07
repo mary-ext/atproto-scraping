@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.tokyonight.city/",
 	"status": "online",
-	"version": "tranquil 0.8.0",
+	"relayStatus": "active",
+	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1780793461882,
-	"errorAt": null,
 	"availableUserDomains": [
 		"is.waff.ing",
 		"pds.tokyonight.city"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1780793461882,
+	"errorAt": null
 }

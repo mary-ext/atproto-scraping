@@ -3,9 +3,10 @@
 	"status": "online",
 	"version": "1.8.10",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794897029979,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bylinesnetwork.social"
-	]
+	],
+	"firstSeenAt": 1794897029979,
+	"errorAt": null,
+	"relayStatus": "active"
 }

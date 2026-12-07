@@ -1,9 +1,9 @@
 {
 	"did": "did:web:jb.waf.moe",
-	"status": "offline",
+	"status": "online",
 	"hash": "ouNoQ-jreVeRmOPfHh9hzQm5dP8NnMFyGnvGhLPswMc",
 	"pds": "https://pds.tokyonight.city/",
 	"labeler": null,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796536066507
+	"errorAt": null
 }

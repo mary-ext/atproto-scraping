@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.matsuuratomoya.com/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".matsuuratomoya.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

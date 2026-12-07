@@ -1,11 +1,11 @@
 {
 	"url": "https://bsky.acrion.social/",
 	"status": "online",
-	"version": null,
+	"version": "0.4.5001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.acrion.social"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

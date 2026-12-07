@@ -1,12 +1,12 @@
 {
 	"url": "https://spaces.abnormal.zip/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.5.32",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787533613154,
-	"errorAt": null,
 	"availableUserDomains": [
 		".spaces.abnormal.zip"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1787533613154,
+	"errorAt": null
 }

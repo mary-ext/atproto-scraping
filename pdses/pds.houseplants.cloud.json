@@ -1,12 +1,13 @@
 {
 	"url": "https://pds.houseplants.cloud/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796536066507,
-	"errorAt": null,
 	"availableUserDomains": [
+		"houseplants.cloud",
 		"pds.houseplants.cloud"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796536066507,
+	"errorAt": null
 }

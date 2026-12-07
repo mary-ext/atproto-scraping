@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.pocketdeploy.dev/",
 	"status": "online",
-	"version": "0.5.49",
+	"relayStatus": "active",
+	"version": "0.5.70",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793767746299,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.pocketdeploy.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793767746299,
+	"errorAt": null
 }

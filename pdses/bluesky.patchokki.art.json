@@ -1,9 +1,12 @@
 {
 	"url": "https://bluesky.patchokki.art/",
-	"status": "offline",
+	"status": "online",
+	"relayStatus": "idle",
 	"version": "0.4.193",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796537142157,
-	"relayStatus": "idle"
+	"errorAt": null,
+	"availableUserDomains": [
+		".bluesky.patchokki.art"
+	]
 }

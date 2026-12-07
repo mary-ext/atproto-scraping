@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.3drx.top/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777768829568,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.3drx.top"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1777768829568,
+	"errorAt": null
 }

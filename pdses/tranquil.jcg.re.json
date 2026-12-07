@@ -1,12 +1,12 @@
 {
 	"url": "https://tranquil.jcg.re/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793247672259,
-	"errorAt": null,
 	"availableUserDomains": [
 		"tranquil.jcg.re"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1793247672259,
+	"errorAt": null
 }

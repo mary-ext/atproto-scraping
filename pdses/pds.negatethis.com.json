@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.negatethis.com/",
 	"status": "online",
-	"version": "0.4.5034",
+	"relayStatus": "offline",
+	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1776299762045,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.negatethis.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1776299762045,
+	"errorAt": null
 }

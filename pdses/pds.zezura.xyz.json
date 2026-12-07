@@ -1,9 +1,12 @@
 {
 	"url": "https://pds.zezura.xyz/",
-	"status": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782953236069,
-	"errorAt": 1796537142157,
-	"relayStatus": "active"
+	"errorAt": null,
+	"availableUserDomains": [
+		"zezura.xyz"
+	]
 }

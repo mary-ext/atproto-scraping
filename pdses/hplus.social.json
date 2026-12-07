@@ -1,9 +1,12 @@
 {
 	"url": "https://hplus.social/",
-	"status": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.5.64",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795323737242,
-	"errorAt": 1796537142157,
-	"relayStatus": "active"
+	"errorAt": null,
+	"availableUserDomains": [
+		".hplus.social"
+	]
 }

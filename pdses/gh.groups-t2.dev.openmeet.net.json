@@ -1,11 +1,12 @@
 {
 	"url": "https://gh.groups-t2.dev.openmeet.net/",
 	"status": "online",
-	"version": "0.8.0",
+	"version": "0.14.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"availableUserDomains": [
 		".groups-t2.dev.openmeet.net"
-	]
+	],
+	"firstSeenAt": 1796341452920,
+	"errorAt": null,
+	"relayStatus": "active"
 }

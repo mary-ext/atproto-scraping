@@ -1,12 +1,12 @@
 {
 	"url": "https://seiran.org/",
-	"status": "online",
-	"inviteCodeRequired": false,
-	"firstSeenAt": 1795153320933,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "active",
 	"version": null,
+	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		"seiran.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795153320933,
+	"errorAt": 1796659713018
 }

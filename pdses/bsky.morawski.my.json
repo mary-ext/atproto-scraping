@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.morawski.my/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1778287240363,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.morawski.my"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1778287240363,
+	"errorAt": null
 }

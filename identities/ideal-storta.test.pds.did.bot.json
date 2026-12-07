@@ -1,0 +1,9 @@
+{
+	"did": "did:web:ideal-storta.test.pds.did.bot",
+	"status": "online",
+	"firstSeenAt": 1796659713018,
+	"errorAt": null,
+	"hash": "ibPDyAaFWDJMqK66wM93Wi2E47fnONd1PXzH0qIF5r8",
+	"pds": "https://pds.did.bot/",
+	"labeler": null
+}

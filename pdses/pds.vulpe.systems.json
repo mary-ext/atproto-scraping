@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.vulpe.systems/",
 	"status": "online",
-	"version": "tranquil 0.8.0",
+	"relayStatus": "active",
+	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785896019924,
-	"errorAt": null,
 	"availableUserDomains": [
 		"pds.vulpe.systems"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1785896019924,
+	"errorAt": null
 }

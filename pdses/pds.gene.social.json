@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.gene.social/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"availableUserDomains": [
 		".gene.social"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1796241748173,
+	"errorAt": 1796659713018
 }

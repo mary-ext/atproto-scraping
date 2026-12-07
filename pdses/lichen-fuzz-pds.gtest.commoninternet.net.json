@@ -1,12 +1,12 @@
 {
 	"url": "https://lichen-fuzz-pds.gtest.commoninternet.net/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794290117441,
-	"errorAt": null,
 	"availableUserDomains": [
 		".lichen-fuzz-pds.gtest.commoninternet.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794290117441,
+	"errorAt": null
 }

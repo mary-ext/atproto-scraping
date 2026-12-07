@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.mcduck-land.de/",
 	"status": "online",
-	"version": "0.4.5065",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777250187954,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.mcduck-land.de"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1777250187954,
+	"errorAt": null
 }

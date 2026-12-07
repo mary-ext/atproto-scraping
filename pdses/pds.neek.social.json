@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.neek.social/",
 	"status": "online",
-	"version": "v0.15.73",
+	"relayStatus": "active",
+	"version": "v0.15.81",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"availableUserDomains": [
 		".neek.social"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

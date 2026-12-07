@@ -1,12 +1,12 @@
 {
 	"url": "https://migration-bluesky.infra-dev02.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"availableUserDomains": [
 		".migration-bluesky.infra-dev02.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

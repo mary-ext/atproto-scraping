@@ -1,9 +1,9 @@
 {
 	"url": "https://magallan.online/",
 	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.188",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1792379636938,
-	"errorAt": 1796553362877,
-	"relayStatus": "active"
+	"errorAt": 1796659713018
 }

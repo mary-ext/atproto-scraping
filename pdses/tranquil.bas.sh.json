@@ -1,9 +1,15 @@
 {
 	"url": "https://tranquil.bas.sh/",
-	"status": "offline",
+	"status": "online",
+	"relayStatus": "idle",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796537142157,
-	"relayStatus": "idle"
+	"errorAt": null,
+	"availableUserDomains": [
+		".of.bas.sh",
+		".on.bas.sh",
+		".t.bas.sh",
+		".tranquil.bas.sh"
+	]
 }

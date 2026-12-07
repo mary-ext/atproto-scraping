@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.cherishly.date/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795067599992,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.cherishly.date"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1795067599992,
+	"errorAt": null
 }

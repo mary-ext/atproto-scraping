@@ -1,12 +1,12 @@
 {
 	"url": "https://cocoon.hailey.at/",
 	"status": "online",
-	"version": "cocoon 2ccf26e",
+	"relayStatus": "active",
+	"version": "cocoon 505ae7e",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".cocoon.hailey.at"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

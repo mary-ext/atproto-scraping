@@ -1,12 +1,13 @@
 {
 	"url": "https://pds.staging.wrok.in/",
 	"status": "online",
-	"inviteCodeRequired": true,
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
+	"relayStatus": "active",
 	"version": null,
+	"inviteCodeRequired": true,
 	"availableUserDomains": [
+		"dev.wrok.in",
 		"staging.wrok.in"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

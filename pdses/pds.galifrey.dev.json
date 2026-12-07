@@ -1,9 +1,12 @@
 {
 	"url": "https://pds.galifrey.dev/",
-	"status": "offline",
-	"version": "0.4.5065",
+	"status": "online",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1787706480239,
-	"errorAt": 1796537142157,
-	"relayStatus": "active"
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.galifrey.dev"
+	]
 }

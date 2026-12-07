@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.dtth.ch/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787981799706,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.dtth.ch"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1787981799706,
+	"errorAt": null
 }

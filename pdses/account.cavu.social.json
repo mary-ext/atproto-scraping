@@ -1,12 +1,12 @@
 {
 	"url": "https://account.cavu.social/",
 	"status": "online",
-	"version": "1.5.1+eaa3082",
+	"relayStatus": "active",
+	"version": "1.5.1+591c4cc",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1793072474529,
-	"errorAt": null,
 	"availableUserDomains": [
 		".cavu.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793072474529,
+	"errorAt": null
 }

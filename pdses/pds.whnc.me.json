@@ -1,9 +1,9 @@
 {
 	"url": "https://pds.whnc.me/",
 	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796553362877,
-	"relayStatus": "offline"
+	"errorAt": 1796553362877
 }

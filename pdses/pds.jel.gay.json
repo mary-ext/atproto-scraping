@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.jel.gay/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777855213099,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.jel.gay"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1777855213099,
+	"errorAt": null
 }

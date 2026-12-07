@@ -1,12 +1,12 @@
 {
 	"url": "https://mtb.wtf/",
 	"status": "online",
-	"version": "0.4.5065",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".mtb.wtf"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

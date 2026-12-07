@@ -1,12 +1,12 @@
 {
 	"url": "https://seranok.cyou/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792379636938,
-	"errorAt": null,
 	"availableUserDomains": [
 		".seranok.cyou"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1792379636938,
+	"errorAt": 1796659713018
 }

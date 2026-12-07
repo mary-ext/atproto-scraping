@@ -1,12 +1,12 @@
 {
 	"url": "https://shadowmos.es/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"availableUserDomains": [
 		".shadowmos.es"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796341452920,
+	"errorAt": 1796659713018
 }

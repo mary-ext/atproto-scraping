@@ -1,12 +1,12 @@
 {
 	"url": "https://lichen-pds.gtest.commoninternet.net/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787274445808,
-	"errorAt": null,
 	"availableUserDomains": [
 		".lichen-pds.gtest.commoninternet.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1787274445808,
+	"errorAt": null
 }

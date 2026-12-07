@@ -1,12 +1,12 @@
 {
 	"url": "https://nexuspds.org/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"availableUserDomains": [
 		".nexuspds.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

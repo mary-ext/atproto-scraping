@@ -1,7 +1,7 @@
 {
 	"url": "https://bsky.kristofszalay.com/",
 	"status": "unreachable",
+	"relayStatus": "offline",
 	"firstSeenAt": 1796341452920,
-	"errorAt": 1796342736259,
-	"relayStatus": "active"
+	"errorAt": 1796342736259
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.alghul.com/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785377252406,
-	"errorAt": null,
 	"availableUserDomains": [
 		".alghul.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1785377252406,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.areafiftyone.dev/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5044",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.areafiftyone.dev"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

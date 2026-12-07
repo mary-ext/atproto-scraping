@@ -1,12 +1,12 @@
 {
 	"url": "https://bluesky.bvmensvoort.nl/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bluesky.bvmensvoort.nl"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1796659713018
 }

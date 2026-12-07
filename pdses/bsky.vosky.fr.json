@@ -1,9 +1,12 @@
 {
 	"url": "https://bsky.vosky.fr/",
-	"status": "offline",
+	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796537142157,
-	"relayStatus": "offline"
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.vosky.fr"
+	]
 }

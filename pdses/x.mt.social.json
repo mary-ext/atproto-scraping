@@ -1,12 +1,12 @@
 {
 	"url": "https://x.mt.social/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "idle",
 	"version": "0.4.185",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".x.mt.social"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1796659713018
 }

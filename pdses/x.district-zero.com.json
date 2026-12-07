@@ -1,12 +1,12 @@
 {
 	"url": "https://x.district-zero.com/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"availableUserDomains": [
 		".x.district-zero.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1795930558454,
+	"errorAt": 1796659713018
 }

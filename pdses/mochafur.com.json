@@ -1,9 +1,9 @@
 {
 	"url": "https://mochafur.com/",
 	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795508521805,
-	"errorAt": 1796553362877,
-	"relayStatus": "offline"
+	"errorAt": 1796659713018
 }

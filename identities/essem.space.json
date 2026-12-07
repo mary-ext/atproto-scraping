@@ -1,9 +1,9 @@
 {
 	"did": "did:web:essem.space",
-	"status": "online",
+	"status": "offline",
 	"hash": "7zS9Dpx7SAuFEbfPDBHrou26E7bLnXW5vB3hlnfg3Bc",
 	"pds": "https://this-is-epic.space/",
 	"labeler": null,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1796659713018
 }

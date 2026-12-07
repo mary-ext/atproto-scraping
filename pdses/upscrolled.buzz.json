@@ -1,12 +1,12 @@
 {
 	"url": "https://upscrolled.buzz/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": null,
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1786585549452,
-	"errorAt": null,
 	"availableUserDomains": [
 		".upscrolled.buzz"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1786585549452,
+	"errorAt": 1796659713018
 }

@@ -1,9 +1,12 @@
 {
 	"url": "https://bsky.devcomp.xyz/",
-	"status": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796553362877,
-	"relayStatus": "active"
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.devcomp.xyz"
+	]
 }

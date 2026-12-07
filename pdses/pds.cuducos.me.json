@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.cuducos.me/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785033190799,
-	"errorAt": null,
 	"availableUserDomains": [
 		".cuducos.me"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1785033190799,
+	"errorAt": null
 }

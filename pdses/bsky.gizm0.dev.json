@@ -1,9 +1,12 @@
 {
 	"url": "https://bsky.gizm0.dev/",
-	"status": "offline",
-	"version": "0.4.5069",
+	"status": "online",
+	"relayStatus": "offline",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796342736259,
-	"relayStatus": "offline"
+	"errorAt": null,
+	"availableUserDomains": [
+		".bsky.gizm0.dev"
+	]
 }

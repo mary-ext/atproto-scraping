@@ -1,12 +1,12 @@
 {
 	"url": "https://josipantolis.from.hr/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1776645240481,
-	"errorAt": null,
 	"availableUserDomains": [
 		".josipantolis.from.hr"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1776645240481,
+	"errorAt": null
 }

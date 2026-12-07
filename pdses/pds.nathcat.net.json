@@ -1,0 +1,11 @@
+{
+	"url": "https://pds.nathcat.net/",
+	"status": "online",
+	"firstSeenAt": 1796659713018,
+	"errorAt": null,
+	"version": "tranquil 0.9.0",
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		"pds.nathcat.net"
+	]
+}

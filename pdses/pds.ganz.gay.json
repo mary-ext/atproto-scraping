@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.ganz.gay/",
 	"status": "online",
-	"version": "tranquil 0.8.0",
+	"relayStatus": "active",
+	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1780793461882,
-	"errorAt": null,
 	"availableUserDomains": [
-		"ganz.gay",
-		"those.gay"
+		".ganz.gay",
+		".those.gay"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1780793461882,
+	"errorAt": null
 }

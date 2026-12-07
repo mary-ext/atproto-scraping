@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.atbb.space/",
 	"status": "online",
-	"version": "0.4.208",
+	"relayStatus": "offline",
+	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.atbb.space"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

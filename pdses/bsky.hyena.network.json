@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.hyena.network/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.hyena.network"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

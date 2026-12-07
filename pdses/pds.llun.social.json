@@ -1,9 +1,9 @@
 {
 	"url": "https://pds.llun.social/",
 	"status": "online",
-	"version": "1.246.1",
+	"relayStatus": "active",
+	"version": "1.250.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795930558454,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

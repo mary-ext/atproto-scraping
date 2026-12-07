@@ -1,12 +1,12 @@
 {
 	"url": "https://toolwars-pds.195.201.161.187.sslip.io/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787533613154,
-	"errorAt": null,
 	"availableUserDomains": [
 		".toolwars-pds.195.201.161.187.sslip.io"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1787533613154,
+	"errorAt": 1796659713018
 }

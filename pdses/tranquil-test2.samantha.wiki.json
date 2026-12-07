@@ -1,0 +1,12 @@
+{
+	"url": "https://tranquil-test2.samantha.wiki/",
+	"status": "online",
+	"firstSeenAt": 1796659713018,
+	"errorAt": null,
+	"version": "tranquil 0.9.1",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".tranquil-test2.samantha.wiki"
+	],
+	"relayStatus": "active"
+}

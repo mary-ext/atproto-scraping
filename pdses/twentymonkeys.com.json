@@ -1,12 +1,12 @@
 {
 	"url": "https://twentymonkeys.com/",
 	"status": "online",
-	"version": "Shiftwind v0.5.0",
+	"relayStatus": "active",
+	"version": "Shiftwind v0.12.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"availableUserDomains": [
 		".twentymonkeys.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796388954861,
+	"errorAt": null
 }

@@ -1,9 +1,12 @@
 {
 	"url": "https://pegasus.bas.sh/",
-	"status": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "pegasus 95bb2c2",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796537142157,
-	"relayStatus": "active"
+	"errorAt": null,
+	"availableUserDomains": [
+		".pegasus.bas.sh"
+	]
 }

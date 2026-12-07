@@ -1,13 +1,13 @@
 {
 	"url": "https://bsky.aliel.fr/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.138",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".aliel.fr",
 		".bsky.aliel.fr"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

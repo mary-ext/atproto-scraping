@@ -1,0 +1,9 @@
+{
+	"did": "did:web:cirrus.claude.jason-edelman.org",
+	"status": "online",
+	"firstSeenAt": 1796659713018,
+	"errorAt": null,
+	"hash": "dXWjudAEwTTearRzJqpSuLUHZXfQkd8dmkJiUvUE_fk",
+	"pds": "https://cirrus.claude.jason-edelman.org/",
+	"labeler": null
+}

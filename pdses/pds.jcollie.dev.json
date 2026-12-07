@@ -1,13 +1,12 @@
 {
 	"url": "https://pds.jcollie.dev/",
 	"status": "online",
-	"version": "tranquil 0.6.2",
+	"relayStatus": "active",
+	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777682344800,
-	"errorAt": null,
 	"availableUserDomains": [
-		".jcollie.dev",
 		"jcollie.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1777682344800,
+	"errorAt": null
 }

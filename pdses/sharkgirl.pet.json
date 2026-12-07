@@ -1,12 +1,12 @@
 {
 	"url": "https://sharkgirl.pet/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.6.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".sharkgirl.pet"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1796659713018
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://mobheadfireball.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795067599992,
-	"errorAt": null,
 	"availableUserDomains": [
 		".mobheadfireball.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795067599992,
+	"errorAt": null
 }
