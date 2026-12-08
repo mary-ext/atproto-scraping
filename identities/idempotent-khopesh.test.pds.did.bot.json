@@ -1,9 +1,0 @@
-{
-	"did": "did:web:idempotent-khopesh.test.pds.did.bot",
-	"status": "online",
-	"hash": "h2FSVo8rbYcd5YSKN7VncRbVFqIl7AETzkS_Z4-BCec",
-	"pds": "https://pds.did.bot/",
-	"labeler": null,
-	"firstSeenAt": 1795239421687,
-	"errorAt": null
-}

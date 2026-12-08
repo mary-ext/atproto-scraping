@@ -1,9 +1,0 @@
-{
-	"did": "did:web:idempotent-karabela.test.pds.did.bot",
-	"status": "online",
-	"hash": "IWaPKbAsjTg5eRlkvAiFPeRFRIPWmvsPao0BcQo8v3U",
-	"pds": "https://pds.did.bot/",
-	"labeler": null,
-	"firstSeenAt": 1793159859555,
-	"errorAt": null
-}

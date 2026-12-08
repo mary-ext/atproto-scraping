@@ -1,9 +1,0 @@
-{
-	"did": "did:web:idempotent-bichuwa.test.pds.did.bot",
-	"status": "online",
-	"hash": "Mo0BPR2sBnRXWSAYZSHOfcLe8iK0UzNug1aliwvQ-K8",
-	"pds": "https://pds.did.bot/",
-	"labeler": null,
-	"firstSeenAt": 1795930558454,
-	"errorAt": null
-}

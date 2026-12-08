@@ -39,4 +39,5 @@ export const EXCLUSIONS_RE =
 	/^https?:\/\/(?:bsky\.social|bsky\.app|bsky\.network|jetstream\d+\.[a-z-]+\.bsky\.network)\/?$/;
 
 // - eclipse.pub is a nostr bridge
-export const DID_WEB_EXCLUSIONS_RE = /\.(?:eclipse\.pub)$/;
+// - did.bot is a hosted did:web service for AI agents
+export const DID_WEB_EXCLUSIONS_RE = /\.(?:eclipse\.pub|did\.bot)$/;

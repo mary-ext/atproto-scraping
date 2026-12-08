@@ -1,9 +1,0 @@
-{
-	"did": "did:web:idempotent-akinaka.test.pds.did.bot",
-	"status": "online",
-	"hash": "uRmJQQslp0IhlVFkNKGNUBr7WuwpOPBDQFIpBqDxGoE",
-	"pds": "https://pds.did.bot/",
-	"labeler": null,
-	"firstSeenAt": 1795589893495,
-	"errorAt": null
-}

@@ -1,9 +1,0 @@
-{
-	"did": "did:web:idempotent-jambiya.test.pds.did.bot",
-	"status": "online",
-	"hash": "E4v-cS9r9aOtH5SWw4xteFxKRiuiOB01WMBc-N_kR3U",
-	"pds": "https://pds.did.bot/",
-	"labeler": null,
-	"firstSeenAt": 1793941445400,
-	"errorAt": null
-}
