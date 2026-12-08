@@ -1,12 +1,12 @@
 {
 	"url": "https://blusher.us-east.host.bsky.network/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "git-fe4a2fe",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1796745103113
 }

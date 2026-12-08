@@ -1,12 +1,12 @@
 {
 	"url": "https://is.horse/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793855079349,
-	"errorAt": null,
 	"availableUserDomains": [
 		".is.horse"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793855079349,
+	"errorAt": null
 }

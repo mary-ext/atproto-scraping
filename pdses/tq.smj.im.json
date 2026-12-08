@@ -1,9 +1,9 @@
 {
 	"url": "https://tq.smj.im/",
 	"status": "offline",
+	"relayStatus": "active",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795846599821,
-	"errorAt": 1796553362877,
-	"relayStatus": "active"
+	"errorAt": 1796745103113
 }

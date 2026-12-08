@@ -1,12 +1,12 @@
 {
 	"url": "https://bs.sincobertura.net/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791433750932,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bs.sincobertura.net"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1791433750932,
+	"errorAt": 1796745103113
 }

@@ -1,9 +1,9 @@
 {
 	"url": "https://jetbridge.byjp.me/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
+	"version": null,
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795153320933,
-	"errorAt": null,
-	"version": null,
-	"relayStatus": "active"
+	"errorAt": 1796745103113
 }

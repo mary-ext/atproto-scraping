@@ -1,11 +1,11 @@
 {
 	"url": "https://agorasocial.online/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": null,
 	"availableUserDomains": [
 		".agorasocial.online"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1796745103113
 }

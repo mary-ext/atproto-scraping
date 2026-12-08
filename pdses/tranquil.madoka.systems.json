@@ -1,13 +1,13 @@
 {
 	"url": "https://tranquil.madoka.systems/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786238779920,
-	"errorAt": null,
 	"availableUserDomains": [
 		".mdk.moe",
 		".on.madoka.systems"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1786238779920,
+	"errorAt": 1796745103113
 }

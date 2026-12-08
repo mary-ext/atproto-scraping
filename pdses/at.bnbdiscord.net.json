@@ -1,7 +1,7 @@
 {
 	"url": "https://at.bnbdiscord.net/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5044",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

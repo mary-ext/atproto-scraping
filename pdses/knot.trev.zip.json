@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.trev.zip/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1795323737242,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

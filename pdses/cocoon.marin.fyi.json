@@ -1,12 +1,12 @@
 {
 	"url": "https://cocoon.marin.fyi/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "cocoon ec9eb18",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"availableUserDomains": [
 		".cocoon.marin.fyi"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796134463114,
+	"errorAt": 1796745103113
 }

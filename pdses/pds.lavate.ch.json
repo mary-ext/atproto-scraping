@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.lavate.ch/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "active",
+	"version": "tranquil 0.8.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1780534635775,
-	"errorAt": null,
 	"availableUserDomains": [
 		"pds.lavate.ch"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1780534635775,
+	"errorAt": null
 }

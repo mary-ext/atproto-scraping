@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.hivemind-network.com/",
 	"status": "online",
-	"version": "0.0.0-spaces-alpha-20261105160032",
+	"relayStatus": "active",
+	"version": "0.6.4",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796450336844,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.hivemind-network.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796450336844,
+	"errorAt": null
 }

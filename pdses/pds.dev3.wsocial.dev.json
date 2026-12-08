@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.dev3.wsocial.dev/",
 	"status": "online",
-	"version": "0.5.58",
+	"relayStatus": "offline",
+	"version": "0.6.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792033811407,
-	"errorAt": null,
 	"availableUserDomains": [
 		".entryway.dev3.wsocial.dev",
 		".pds.dev3.wsocial.dev"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1792033811407,
+	"errorAt": null
 }

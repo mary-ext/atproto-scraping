@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.hummird.online/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.208",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.hummird.online"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

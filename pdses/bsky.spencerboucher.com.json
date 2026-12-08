@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.spencerboucher.com/",
 	"status": "online",
-	"version": "0.4.5065",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1774056469302,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.spencerboucher.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1774056469302,
+	"errorAt": null
 }

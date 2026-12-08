@@ -1,14 +1,14 @@
 {
 	"url": "https://encrypted.group/",
 	"status": "online",
-	"version": "0.4.5034",
+	"relayStatus": "active",
+	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".encode42.dev",
 		".encrypted.group",
 		".erora.live"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

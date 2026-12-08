@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.cryblue.net/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".cryblue.net"
 	],
 	"firstSeenAt": 1779842807296,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://bluesky.theoldbadger.me/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bluesky.theoldbadger.me"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

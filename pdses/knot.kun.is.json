@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.kun.is/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1795412664974,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

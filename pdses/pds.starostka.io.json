@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.starostka.io/",
+	"status": "online",
+	"firstSeenAt": 1796745103113,
+	"errorAt": null,
+	"version": "0.4.5009",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".starostka.io"
+	],
+	"relayStatus": "active"
+}

@@ -1,11 +1,11 @@
 {
 	"url": "https://seblor.dev/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"availableUserDomains": [
 		".seblor.dev"
-	]
+	],
+	"firstSeenAt": 1795930558454,
+	"errorAt": 1796745103113
 }

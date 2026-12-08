@@ -1,14 +1,16 @@
 {
 	"url": "https://pds.atpota.to/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
+		".anisota.id",
+		".aturi.to",
 		".flush.es",
 		".is.discours.ing",
 		".on.anisota.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

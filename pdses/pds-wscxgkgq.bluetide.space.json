@@ -1,11 +1,11 @@
 {
 	"url": "https://pds-wscxgkgq.bluetide.space/",
-	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "banned",
 	"version": null,
 	"availableUserDomains": [
 		"bluetide.space"
 	],
-	"relayStatus": "banned"
+	"firstSeenAt": 1796241748173,
+	"errorAt": 1796745103113
 }

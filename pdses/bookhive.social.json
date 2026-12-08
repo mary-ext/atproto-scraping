@@ -1,12 +1,12 @@
 {
 	"url": "https://bookhive.social/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bookhive.social"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

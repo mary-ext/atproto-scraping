@@ -1,11 +1,11 @@
 {
 	"url": "https://claros.ar/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".claros.ar"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

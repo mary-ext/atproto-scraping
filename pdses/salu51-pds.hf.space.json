@@ -1,12 +1,12 @@
 {
 	"url": "https://salu51-pds.hf.space/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "banned",
 	"version": "0.4.12",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".salu51-pds.hf.space"
 	],
-	"relayStatus": "banned"
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1796745103113
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.scriptkitty.me/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1776645240481,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.scriptkitty.me"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1776645240481,
+	"errorAt": 1796745103113
 }

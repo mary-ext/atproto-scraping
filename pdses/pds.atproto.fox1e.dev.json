@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.atproto.fox1e.dev/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1790047047211,
-	"errorAt": null,
 	"availableUserDomains": [
 		"pds.atproto.fox1e.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1790047047211,
+	"errorAt": 1796745103113
 }

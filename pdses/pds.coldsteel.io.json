@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.coldsteel.io/",
 	"status": "online",
-	"version": "0.4.5034",
+	"relayStatus": "offline",
+	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.coldsteel.io"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

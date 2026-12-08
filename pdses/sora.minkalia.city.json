@@ -1,12 +1,12 @@
 {
 	"url": "https://sora.minkalia.city/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1779670034628,
-	"errorAt": null,
 	"availableUserDomains": [
 		".sora.minkalia.city"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1779670034628,
+	"errorAt": null
 }

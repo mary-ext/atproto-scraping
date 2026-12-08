@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.eldridge.cam/",
 	"status": "online",
-	"version": "knot 1.20.0",
+	"relayStatus": "active",
+	"version": "knot 1.20.1",
 	"firstSeenAt": 1793506936953,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

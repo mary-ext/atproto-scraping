@@ -1,12 +1,12 @@
 {
 	"url": "https://at.fedisky.it/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785377252406,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.fedisky.it"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1785377252406,
+	"errorAt": null
 }

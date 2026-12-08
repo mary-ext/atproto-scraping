@@ -1,12 +1,12 @@
 {
 	"url": "https://groups.wynne.family/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795846599821,
-	"errorAt": null,
 	"availableUserDomains": [
 		".groups.wynne.family"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795846599821,
+	"errorAt": 1796745103113
 }

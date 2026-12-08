@@ -1,0 +1,9 @@
+{
+	"did": "did:web:webtest.airlock.ltd",
+	"status": "online",
+	"firstSeenAt": 1796745103113,
+	"errorAt": null,
+	"hash": "Aj-1IqxjuuvTvbm8s7-0n3OpmKtFT6qsZS_18y8x8Jc",
+	"pds": "https://vl.airlock.ltd/",
+	"labeler": null
+}

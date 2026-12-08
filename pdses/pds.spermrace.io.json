@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.spermrace.io/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.spermrace.io"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

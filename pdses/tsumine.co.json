@@ -1,7 +1,12 @@
 {
 	"url": "https://tsumine.co/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1796659713018,
-	"errorAt": 1796659713018,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".tsumine.co"
+	]
 }

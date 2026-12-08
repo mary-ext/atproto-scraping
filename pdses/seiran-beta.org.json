@@ -1,12 +1,12 @@
 {
 	"url": "https://seiran-beta.org/",
-	"status": "online",
-	"inviteCodeRequired": false,
-	"firstSeenAt": 1783651728603,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "active",
 	"version": null,
+	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		"seiran-beta.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1783651728603,
+	"errorAt": 1796745103113
 }

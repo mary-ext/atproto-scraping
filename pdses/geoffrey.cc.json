@@ -1,12 +1,12 @@
 {
 	"url": "https://geoffrey.cc/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777855213099,
-	"errorAt": null,
 	"availableUserDomains": [
 		".geoffrey.cc"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1777855213099,
+	"errorAt": null
 }

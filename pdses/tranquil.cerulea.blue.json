@@ -1,12 +1,12 @@
 {
 	"url": "https://tranquil.cerulea.blue/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "active",
+	"version": "tranquil 0.4.7",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1774225746283,
-	"errorAt": null,
 	"availableUserDomains": [
 		"tranquil.cerulea.blue"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1774225746283,
+	"errorAt": null
 }

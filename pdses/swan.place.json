@@ -1,9 +1,9 @@
 {
 	"url": "https://swan.place/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
+	"version": null,
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1786499006861,
-	"errorAt": null,
-	"version": null,
-	"relayStatus": "active"
+	"errorAt": 1796745103113
 }

@@ -2,7 +2,7 @@
 	"url": "https://pds-dev.lenooby09.tech/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "PDS1.1-ACCT.31-ID.18-INV.2-ADM.10-MOD.1-REPO.17-BLOB.7-OPS.24-SYNC.12-OAUTH.29-SP.21-UI.47-MFA.5-PROXY.13-CHAT.4-OBJ.1",
+	"version": "PDS1.1-ACCT.35-ID.18-INV.2-ADM.10-MOD.1-REPO.17-BLOB.7-OPS.26-SYNC.12-OAUTH.33-SP.21-UI.50-MFA.5-PROXY.13-CHAT.4-OBJ.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds-dev.lenooby09.tech"

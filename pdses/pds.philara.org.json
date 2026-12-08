@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.philara.org/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1790740650576,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.philara.org"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1790740650576,
+	"errorAt": null
 }

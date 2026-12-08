@@ -2,5 +2,6 @@
 	"url": "https://knot.leaep.me/",
 	"status": "unreachable",
 	"firstSeenAt": 1796659713018,
-	"errorAt": 1796659713018
+	"errorAt": 1796745103113,
+	"relayStatus": "idle"
 }

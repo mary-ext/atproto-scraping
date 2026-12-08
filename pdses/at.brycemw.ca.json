@@ -1,9 +1,9 @@
 {
 	"url": "https://at.brycemw.ca/",
 	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1795930558454,
-	"errorAt": 1796553362877,
-	"relayStatus": "active"
+	"errorAt": 1796553362877
 }

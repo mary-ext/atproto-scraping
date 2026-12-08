@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.blueish.me/",
 	"status": "online",
-	"version": "tranquil 0.9.0",
+	"relayStatus": "active",
+	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789787194807,
-	"errorAt": null,
 	"availableUserDomains": [
 		"alt.blueish.me"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1789787194807,
+	"errorAt": null
 }

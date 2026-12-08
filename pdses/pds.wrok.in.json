@@ -1,12 +1,15 @@
 {
 	"url": "https://pds.wrok.in/",
 	"status": "online",
-	"inviteCodeRequired": true,
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
+	"relayStatus": "active",
 	"version": null,
+	"inviteCodeRequired": true,
 	"availableUserDomains": [
+		"mrfit.app",
+		"nako.win",
+		"vastu.land",
 		"wrok.in"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

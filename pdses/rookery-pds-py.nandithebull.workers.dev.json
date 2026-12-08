@@ -1,10 +1,10 @@
 {
 	"url": "https://rookery-pds-py.nandithebull.workers.dev/",
-	"status": "online",
+	"status": "offline",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1792466565146,
-	"errorAt": null,
 	"availableUserDomains": [
 		"rookery-pds-py.nandithebull.workers.dev"
-	]
+	],
+	"firstSeenAt": 1792466565146,
+	"errorAt": 1796745103113
 }

@@ -1,0 +1,14 @@
+{
+	"url": "https://pds.rootiest.dev/",
+	"status": "online",
+	"firstSeenAt": 1796745103113,
+	"errorAt": null,
+	"version": "0.4.5069",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".rootiest.com",
+		".rootiest.dev",
+		".rootiest.org"
+	],
+	"relayStatus": "active"
+}

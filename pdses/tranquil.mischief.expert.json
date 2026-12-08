@@ -1,7 +1,12 @@
 {
 	"url": "https://tranquil.mischief.expert/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1796659713018,
-	"errorAt": 1796659713018,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "tranquil 0.9.1",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		"tranquil.mischief.expert"
+	]
 }

@@ -1,11 +1,11 @@
 {
 	"url": "https://groups-t1.dev.openmeet.net/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.14.0",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".groups-t1.dev.openmeet.net"
 	],
 	"firstSeenAt": 1796341452920,
-	"errorAt": null
+	"errorAt": 1796745103113
 }

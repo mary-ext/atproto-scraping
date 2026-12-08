@@ -1,12 +1,12 @@
 {
 	"url": "https://tranquil.rasor.us/",
 	"status": "online",
-	"version": "tranquil 0.7.1",
+	"relayStatus": "idle",
+	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793506936953,
-	"errorAt": null,
 	"availableUserDomains": [
 		"tranquil.rasor.us"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1793506936953,
+	"errorAt": null
 }

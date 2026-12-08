@@ -1,6 +1,7 @@
 {
 	"url": "https://pds.random.sh/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
@@ -8,6 +9,5 @@
 		".id.random.sh"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1796745103113
 }

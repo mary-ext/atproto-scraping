@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.dekker.one/",
 	"status": "online",
-	"version": "knot 1.20.0",
+	"relayStatus": "active",
+	"version": "knot 1.20.1",
 	"firstSeenAt": 1793683195278,
-	"errorAt": null,
-	"relayStatus": "offline"
+	"errorAt": null
 }

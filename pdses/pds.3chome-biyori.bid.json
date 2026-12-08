@@ -1,7 +1,12 @@
 {
 	"url": "https://pds.3chome-biyori.bid/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1796659713018,
-	"errorAt": 1796659713018,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "0.4.5051",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".3chome-biyori.bid"
+	]
 }

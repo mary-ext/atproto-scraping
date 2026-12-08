@@ -1,12 +1,12 @@
 {
 	"url": "https://airlock.ltd/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1776472263391,
-	"errorAt": null,
 	"availableUserDomains": [
 		"airlock.ltd"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1776472263391,
+	"errorAt": 1796745103113
 }

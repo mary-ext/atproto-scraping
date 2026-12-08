@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.drawings-and-code.eu/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "knot 1.20.0",
 	"firstSeenAt": 1794632063543,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1796745103113
 }

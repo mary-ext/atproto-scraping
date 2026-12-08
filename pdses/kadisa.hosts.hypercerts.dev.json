@@ -1,0 +1,11 @@
+{
+	"url": "https://kadisa.hosts.hypercerts.dev/",
+	"status": "online",
+	"firstSeenAt": 1796745103113,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		".users.entry.hypercerts.dev"
+	]
+}

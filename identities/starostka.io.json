@@ -1,0 +1,9 @@
+{
+	"did": "did:web:starostka.io",
+	"status": "online",
+	"firstSeenAt": 1796745103113,
+	"errorAt": null,
+	"hash": "zC_Gnhx1MARu0iEqykO_AvW2GlbdgkaGxpgDBErABN0",
+	"pds": "https://pds.starostka.io/",
+	"labeler": null
+}

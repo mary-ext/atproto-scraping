@@ -3,7 +3,7 @@
 	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5044",
-	"inviteCodeRequired": true,
+	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".pds.notorganic.info"
 	],

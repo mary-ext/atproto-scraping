@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.ryuka-lucas.net/",
 	"status": "online",
-	"version": "0.4.5062",
+	"relayStatus": "offline",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791691092014,
-	"errorAt": null,
 	"availableUserDomains": [
 		".ryuka-lucas.net"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1791691092014,
+	"errorAt": null
 }

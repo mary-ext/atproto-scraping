@@ -1,6 +1,6 @@
 {
 	"url": "https://xlz.ca/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".xlz.ca"
 	],
 	"firstSeenAt": 1777682344800,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

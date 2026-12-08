@@ -1,0 +1,12 @@
+{
+	"url": "https://onlydevs.club/",
+	"status": "online",
+	"version": "0.4.5027",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".onlydevs.club"
+	],
+	"firstSeenAt": 1796745103113,
+	"errorAt": null,
+	"relayStatus": "active"
+}

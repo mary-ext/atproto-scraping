@@ -1,9 +1,9 @@
 {
 	"did": "did:web:nnnn20430.plfgr.eu.org",
-	"status": "online",
+	"status": "offline",
 	"hash": "XH_P2gw_m7ePROh6H6Nh8rn4gPAy_IPWqNlI93s-wcg",
 	"pds": "https://pds.plfgr.eu.org/",
 	"labeler": null,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1796745103113
 }

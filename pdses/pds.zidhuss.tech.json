@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.zidhuss.tech/",
 	"status": "online",
-	"version": "0.4.5034",
+	"relayStatus": "offline",
+	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.zidhuss.tech"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

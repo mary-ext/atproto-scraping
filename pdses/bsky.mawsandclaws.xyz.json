@@ -1,14 +1,14 @@
 {
 	"url": "https://bsky.mawsandclaws.xyz/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.mawsandclaws.xyz",
 		".mawsandclaws.xyz",
 		".xyz"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

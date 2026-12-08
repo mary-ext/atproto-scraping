@@ -1,12 +1,12 @@
 {
 	"url": "https://squi.dev/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		"squi.dev"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

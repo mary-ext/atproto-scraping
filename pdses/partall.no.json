@@ -1,12 +1,12 @@
 {
 	"url": "https://partall.no/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.6.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".partall.no"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

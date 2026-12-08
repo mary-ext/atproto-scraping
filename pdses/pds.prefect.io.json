@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.prefect.io/",
+	"status": "online",
+	"firstSeenAt": 1796745103113,
+	"errorAt": null,
+	"version": "zds v0.26.1",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".test"
+	],
+	"relayStatus": "active"
+}

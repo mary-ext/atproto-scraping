@@ -1,6 +1,6 @@
 {
 	"url": "https://bluesky.bvmensvoort.nl/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bluesky.bvmensvoort.nl"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

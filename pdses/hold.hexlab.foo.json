@@ -1,12 +1,12 @@
 {
 	"url": "https://hold.hexlab.foo/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.999",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792033811407,
-	"errorAt": null,
 	"availableUserDomains": [
 		".hold.hexlab.foo"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1792033811407,
+	"errorAt": 1796745103113
 }

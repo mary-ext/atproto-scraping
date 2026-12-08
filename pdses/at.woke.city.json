@@ -1,0 +1,12 @@
+{
+	"url": "https://at.woke.city/",
+	"status": "online",
+	"firstSeenAt": 1796745103113,
+	"errorAt": null,
+	"version": "cocoon v0.15.3-0-g505ae7e",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".at.woke.city"
+	],
+	"relayStatus": "active"
+}

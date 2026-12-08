@@ -1,12 +1,12 @@
 {
 	"url": "https://at.wafrn.jcm.re/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793855079349,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.wafrn.jcm.re"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793855079349,
+	"errorAt": null
 }

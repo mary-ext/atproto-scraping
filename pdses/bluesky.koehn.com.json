@@ -1,12 +1,12 @@
 {
 	"url": "https://bluesky.koehn.com/",
 	"status": "online",
-	"version": "0.4.5065",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777163773896,
-	"errorAt": null,
 	"availableUserDomains": [
 		".koehn.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1777163773896,
+	"errorAt": null
 }

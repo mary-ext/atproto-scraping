@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.niflheim.social/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1794718032652,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.niflheim.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794718032652,
+	"errorAt": 1796745103113
 }

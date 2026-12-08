@@ -1,9 +1,9 @@
 {
 	"url": "https://cirrus.claude.jason-edelman.org/",
-	"status": "online",
-	"firstSeenAt": 1796659713018,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "cirrus 0.20.2",
 	"inviteCodeRequired": false,
-	"relayStatus": "active"
+	"firstSeenAt": 1796659713018,
+	"errorAt": 1796745103113
 }

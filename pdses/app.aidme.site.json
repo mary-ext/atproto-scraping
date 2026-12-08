@@ -1,12 +1,12 @@
 {
 	"url": "https://app.aidme.site/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "tranquil 0.6.0",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1795508521805,
-	"errorAt": null,
 	"availableUserDomains": [
 		"aidme.site"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795508521805,
+	"errorAt": 1796745103113
 }

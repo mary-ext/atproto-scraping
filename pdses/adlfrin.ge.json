@@ -1,12 +1,12 @@
 {
 	"url": "https://adlfrin.ge/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"availableUserDomains": [
 		".adlfrin.ge"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795930558454,
+	"errorAt": 1796745103113
 }

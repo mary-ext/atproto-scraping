@@ -1,7 +1,7 @@
 {
 	"url": "https://radxa.rocksky.social/",
 	"status": "unreachable",
+	"relayStatus": "active",
 	"firstSeenAt": 1796018886917,
-	"errorAt": 1796019825852,
-	"relayStatus": "offline"
+	"errorAt": 1796019825852
 }

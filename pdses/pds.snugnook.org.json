@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.snugnook.org/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795153320933,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.snugnook.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795153320933,
+	"errorAt": 1796745103113
 }

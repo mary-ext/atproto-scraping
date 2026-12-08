@@ -1,12 +1,12 @@
 {
 	"url": "https://rant.cafe/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "offline",
+	"version": "0.4.138",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".rant.cafe"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://xpds.infodox.net/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".xpds.infodox.net"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

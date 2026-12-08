@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.yote.sh/",
-	"status": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1794897029979,
-	"errorAt": 1795509416089,
-	"relayStatus": "offline"
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.huscker.space/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.208",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787015025689,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.huscker.space"
-	]
+	],
+	"firstSeenAt": 1787015025689,
+	"errorAt": null
 }

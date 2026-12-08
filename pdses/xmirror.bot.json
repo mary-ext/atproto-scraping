@@ -1,6 +1,6 @@
 {
 	"url": "https://xmirror.bot/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
@@ -8,5 +8,5 @@
 		".xmirror.bot"
 	],
 	"firstSeenAt": 1789442549150,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

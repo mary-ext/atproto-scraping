@@ -1,12 +1,12 @@
 {
 	"url": "https://fastani.me/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1779670034628,
-	"errorAt": null,
 	"availableUserDomains": [
 		".fastani.me"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1779670034628,
+	"errorAt": null
 }

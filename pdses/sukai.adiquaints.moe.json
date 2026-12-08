@@ -1,12 +1,12 @@
 {
 	"url": "https://sukai.adiquaints.moe/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791691092014,
-	"errorAt": null,
 	"availableUserDomains": [
 		".sukai.adiquaints.moe"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1791691092014,
+	"errorAt": null
 }

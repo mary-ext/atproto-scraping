@@ -1,0 +1,12 @@
+{
+	"url": "https://pds1.host.atmo.social/",
+	"status": "online",
+	"firstSeenAt": 1796745103113,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".atmo.social"
+	],
+	"relayStatus": "active"
+}

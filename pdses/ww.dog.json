@@ -1,11 +1,11 @@
 {
 	"url": "https://ww.dog/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".ww.dog"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

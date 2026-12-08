@@ -2,7 +2,7 @@
 	"url": "https://twentymonkeys.com/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "Shiftwind v0.12.0",
+	"version": "Shiftwind v0.13.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".twentymonkeys.com"

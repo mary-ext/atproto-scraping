@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.leximolab.com/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": null,
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.leximolab.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

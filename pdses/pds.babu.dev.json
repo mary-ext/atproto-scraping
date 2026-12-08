@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.babu.dev/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "offline",
+	"version": "0.5.32",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.babu.dev"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

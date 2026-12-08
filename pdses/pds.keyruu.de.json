@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.keyruu.de/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795153320933,
-	"errorAt": null,
 	"availableUserDomains": [
 		"keyruu.de"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795153320933,
+	"errorAt": null
 }
