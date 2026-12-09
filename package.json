@@ -7,23 +7,23 @@
 		"lint": "oxlint"
 	},
 	"dependencies": {
-		"@atcute/atproto": "^4.0.5",
-		"@atcute/client": "^5.1.2",
-		"@atcute/identity": "^2.0.2",
-		"@atcute/identity-resolver": "^2.0.3",
-		"@atcute/jetstream": "^2.2.1",
-		"@atcute/lexicons": "^2.1.1",
+		"@atcute/atproto": "^5.0.0",
+		"@atcute/client": "^6.0.0",
+		"@atcute/identity": "^3.0.0",
+		"@atcute/identity-resolver": "^3.0.0",
+		"@atcute/jetstream": "^3.0.0",
+		"@atcute/lexicons": "^3.0.0",
 		"date-fns": "^4.4.0",
 		"dequal": "^2.0.3",
-		"p-map": "^7.1.1",
-		"tldts": "^7.6.4",
+		"p-map": "^7.1.2",
+		"tldts": "^7.6.6",
 		"valibot": "^1.6.0"
 	},
 	"devDependencies": {
 		"@mary-ext/oxlint-rules": "^0.1.2",
 		"@types/node": "^26.6.11",
-		"oxfmt": "^0.81.0",
-		"oxlint": "^1.96.0",
-		"tsrs": "7.1.0-beta.tsrs9"
+		"oxfmt": "^0.82.0",
+		"oxlint": "^1.97.0",
+		"tsrs": "7.1.0-rc.1"
 	}
 }
