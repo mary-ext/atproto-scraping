@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.rn.social/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.208",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.rn.social"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

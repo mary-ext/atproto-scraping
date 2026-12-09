@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.eloquentpeasant.net/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.eloquentpeasant.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

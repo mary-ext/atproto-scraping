@@ -1,12 +1,12 @@
 {
 	"url": "https://randoneering.dev/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782003253067,
-	"errorAt": null,
 	"availableUserDomains": [
 		".randoneering.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1782003253067,
+	"errorAt": null
 }

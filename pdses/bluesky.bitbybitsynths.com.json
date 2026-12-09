@@ -1,9 +1,9 @@
 {
 	"url": "https://bluesky.bitbybitsynths.com/",
 	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796451240223,
-	"relayStatus": "active"
+	"errorAt": 1796451240223
 }

@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.kotodama.ca/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "knot 1.20.0",
 	"firstSeenAt": 1794718032652,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

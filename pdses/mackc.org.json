@@ -1,6 +1,6 @@
 {
 	"url": "https://mackc.org/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.208",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".mackc.org"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

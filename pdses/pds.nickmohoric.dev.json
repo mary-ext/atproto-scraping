@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.nickmohoric.dev/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.nickmohoric.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

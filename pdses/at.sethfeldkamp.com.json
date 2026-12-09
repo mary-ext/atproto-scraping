@@ -1,12 +1,12 @@
 {
 	"url": "https://at.sethfeldkamp.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.208",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.sethfeldkamp.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

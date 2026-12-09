@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.fy5zl.workers.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.fy5zl.workers.dev"
 	],
 	"firstSeenAt": 1776904621212,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

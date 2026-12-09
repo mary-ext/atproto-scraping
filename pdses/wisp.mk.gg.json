@@ -1,9 +1,9 @@
 {
 	"url": "https://wisp.mk.gg/",
 	"status": "online",
-	"version": "cirrus 0.17.1",
+	"relayStatus": "active",
+	"version": "cirrus 0.20.2",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1796553362877,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

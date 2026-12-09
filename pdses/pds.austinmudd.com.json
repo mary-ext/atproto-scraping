@@ -1,7 +1,12 @@
 {
 	"url": "https://pds.austinmudd.com/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1796659713018,
-	"errorAt": 1796659713018,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "0.6.4",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.austinmudd.com"
+	]
 }

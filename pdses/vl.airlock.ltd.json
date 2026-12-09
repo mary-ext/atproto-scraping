@@ -1,6 +1,6 @@
 {
 	"url": "https://vl.airlock.ltd/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "1.5.1+0f57955",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".vl.airlock.ltd"
 	],
 	"firstSeenAt": 1796536066507,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

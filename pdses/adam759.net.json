@@ -1,12 +1,12 @@
 {
 	"url": "https://adam759.net/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".adam759.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://tsky.lol/",
-	"status": "online",
-	"firstSeenAt": 1796745103113,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "idle",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".tsky.lol"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1796745103113,
+	"errorAt": 1796840468983
 }

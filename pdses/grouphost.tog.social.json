@@ -1,9 +1,12 @@
 {
 	"url": "https://grouphost.tog.social/",
-	"status": "offline",
-	"version": "0.10.0",
+	"status": "online",
+	"relayStatus": "idle",
+	"version": "0.15.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796341452920,
-	"errorAt": 1796537142157,
-	"relayStatus": "offline"
+	"errorAt": null,
+	"availableUserDomains": [
+		".tog.social"
+	]
 }

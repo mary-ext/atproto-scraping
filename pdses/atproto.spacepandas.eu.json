@@ -1,6 +1,6 @@
 {
 	"url": "https://atproto.spacepandas.eu/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": null,
 	"inviteCodeRequired": true,
@@ -9,5 +9,5 @@
 		".s.spacepandas.eu"
 	],
 	"firstSeenAt": 1776817899805,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

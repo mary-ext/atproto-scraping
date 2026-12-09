@@ -1,0 +1,12 @@
+{
+	"url": "https://cur.atcat.app/",
+	"status": "online",
+	"version": null,
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		".atcat.app"
+	],
+	"firstSeenAt": 1796840468983,
+	"errorAt": null,
+	"relayStatus": "active"
+}

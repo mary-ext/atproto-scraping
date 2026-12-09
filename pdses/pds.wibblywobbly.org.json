@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.wibblywobbly.org/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794462240177,
-	"errorAt": null,
 	"availableUserDomains": [
 		"wibblywobbly.org"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1794462240177,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://gainforest.id/",
 	"status": "online",
-	"version": "0.4.211",
+	"relayStatus": "active",
+	"version": "0.6.4",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".gainforest.id"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

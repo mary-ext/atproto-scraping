@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.ruby0x1.ca/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.ruby0x1.ca"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.siren-vibes.ts.net/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".siren-vibes.ts.net"
 	],
 	"firstSeenAt": 1786585549452,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

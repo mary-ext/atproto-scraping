@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.devcat.one/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1783132848295,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.devcat.one"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1783132848295,
+	"errorAt": null
 }

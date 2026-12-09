@@ -1,9 +1,9 @@
 {
 	"did": "did:web:yamarten.github.io",
-	"status": "online",
+	"status": "offline",
 	"hash": "aQsupOMheY1Yll4kT6zMwNAOqXasUjq8lgZWrVuB7_o",
 	"pds": "https://porcini.us-east.host.bsky.network/",
 	"labeler": null,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1796840468983
 }

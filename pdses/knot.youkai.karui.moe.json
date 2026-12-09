@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.youkai.karui.moe/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1796341452920,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

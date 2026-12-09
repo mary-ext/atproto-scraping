@@ -2,10 +2,11 @@
 	"url": "https://pds-test.scenereport.app/",
 	"status": "online",
 	"relayStatus": "active",
-	"firstSeenAt": 1796659713018,
-	"errorAt": null,
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds-test.scenereport.app"
-	]
+	],
+	"firstSeenAt": 1796659713018,
+	"errorAt": null,
+	"version": "0.4.6000"
 }

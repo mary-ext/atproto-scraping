@@ -1,0 +1,19 @@
+{
+	"url": "https://pds.tootz.uk/",
+	"status": "online",
+	"version": "0.6.4",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".djhannahtaylor.com",
+		".housebangers.com",
+		".housebangersradio.com",
+		".housebeatsradio.com",
+		".ratemysteam.com",
+		".southportmec.com",
+		".tomtaylor.dj",
+		".tootz.uk"
+	],
+	"firstSeenAt": 1796840468983,
+	"errorAt": null,
+	"relayStatus": "idle"
+}

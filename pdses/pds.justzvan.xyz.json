@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.justzvan.xyz/",
 	"status": "online",
-	"version": "cocoon 0.13.0",
+	"relayStatus": "active",
+	"version": "cocoon 0.15.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1783477742007,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.justzvan.xyz"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1783477742007,
+	"errorAt": null
 }

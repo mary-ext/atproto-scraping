@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.kart.sh/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1776817899805,
-	"errorAt": null,
 	"availableUserDomains": [
 		".kart.sh"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1776817899805,
+	"errorAt": null
 }

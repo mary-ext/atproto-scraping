@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.0xbf.ch/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1790740650576,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.0xbf.ch"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1790740650576,
+	"errorAt": null
 }

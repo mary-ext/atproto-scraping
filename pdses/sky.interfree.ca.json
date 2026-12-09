@@ -1,12 +1,12 @@
 {
 	"url": "https://sky.interfree.ca/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".interfree.ca"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

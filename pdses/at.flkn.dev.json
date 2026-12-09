@@ -1,12 +1,12 @@
 {
 	"url": "https://at.flkn.dev/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1781744035026,
-	"errorAt": null,
 	"availableUserDomains": [
 		"at.flkn.dev"
-	]
+	],
+	"firstSeenAt": 1781744035026,
+	"errorAt": 1796840468983
 }

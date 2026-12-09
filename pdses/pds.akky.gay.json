@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.akky.gay/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1790133481243,
-	"errorAt": null,
 	"availableUserDomains": [
-		"pds.akky.gay"
+		".pds.akky.gay"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1790133481243,
+	"errorAt": null
 }

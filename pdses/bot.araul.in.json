@@ -1,12 +1,12 @@
 {
 	"url": "https://bot.araul.in/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bot.araul.in"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1796840468983
 }

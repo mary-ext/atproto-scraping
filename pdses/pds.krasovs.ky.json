@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.krasovs.ky/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "offline",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
-		"pds.krasovs.ky"
+		".pds.krasovs.ky"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

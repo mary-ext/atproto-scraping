@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.keirn.net/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791948648583,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.keirn.net"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1791948648583,
+	"errorAt": 1796840468983
 }

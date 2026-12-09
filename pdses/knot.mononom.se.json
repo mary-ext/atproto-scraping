@@ -1,6 +1,7 @@
 {
 	"url": "https://knot.mononom.se/",
-	"status": "unreachable",
+	"status": "online",
 	"firstSeenAt": 1796745103113,
-	"errorAt": 1796745103113
+	"errorAt": null,
+	"version": "knot 1.20.1"
 }

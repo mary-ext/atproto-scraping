@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.scrumplex.net/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794546065039,
-	"errorAt": null,
 	"availableUserDomains": [
 		".duckhub.io"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1794546065039,
+	"errorAt": null
 }

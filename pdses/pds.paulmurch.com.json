@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.paulmurch.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.paulmurch.com"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.notsobad.dev/",
+	"status": "online",
+	"firstSeenAt": 1796840468983,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".notsobad.dev"
+	],
+	"relayStatus": "offline"
+}

@@ -1,6 +1,6 @@
 {
 	"url": "https://agents.sense6.io/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".agents.sense6.io"
 	],
 	"firstSeenAt": 1795067599992,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

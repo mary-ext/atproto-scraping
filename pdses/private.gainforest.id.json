@@ -1,12 +1,12 @@
 {
 	"url": "https://private.gainforest.id/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.5.7-permissioned-data-c5962d7",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785809857866,
-	"errorAt": null,
 	"availableUserDomains": [
 		".private.gainforest.id"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1785809857866,
+	"errorAt": 1796840468983
 }

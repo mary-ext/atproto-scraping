@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.snugnook.org/",
 	"status": "offline",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1795412664974,
 	"errorAt": 1796745103113

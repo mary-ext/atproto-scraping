@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.coryd.dev/",
 	"status": "online",
-	"version": "0.4.5046",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1783736822669,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.coryd.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1783736822669,
+	"errorAt": null
 }

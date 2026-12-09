@@ -1,11 +1,11 @@
 {
 	"url": "https://bsky.brumm.family/",
 	"status": "online",
-	"version": null,
+	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.brumm.family"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

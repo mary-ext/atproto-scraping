@@ -2,11 +2,11 @@
 	"url": "https://group.nbaglivo.dev/",
 	"status": "online",
 	"relayStatus": "active",
-	"firstSeenAt": 1796659713018,
-	"errorAt": null,
 	"version": "0.14.0",
-	"inviteCodeRequired": true,
+	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".groups.nbaglivo.dev"
-	]
+	],
+	"firstSeenAt": 1796659713018,
+	"errorAt": null
 }

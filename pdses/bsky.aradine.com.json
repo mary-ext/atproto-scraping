@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.aradine.com/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "active",
+	"version": "0.4.193",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.aradine.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

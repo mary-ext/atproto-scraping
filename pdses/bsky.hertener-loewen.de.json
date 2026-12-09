@@ -1,0 +1,12 @@
+{
+	"url": "https://bsky.hertener-loewen.de/",
+	"status": "online",
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".hertener-loewen.de"
+	],
+	"firstSeenAt": 1796840468983,
+	"errorAt": null,
+	"relayStatus": "active"
+}

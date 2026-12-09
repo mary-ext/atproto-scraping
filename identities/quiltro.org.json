@@ -1,9 +1,9 @@
 {
 	"did": "did:web:quiltro.org",
-	"status": "online",
+	"status": "offline",
 	"hash": "ULMKZgvDpbcjsMaH9v6NDWSrGdKAz6SWFiCwWaW83Lg",
 	"pds": "https://zio.blue/",
 	"labeler": null,
 	"firstSeenAt": 1790306667317,
-	"errorAt": null
+	"errorAt": 1796840468983
 }

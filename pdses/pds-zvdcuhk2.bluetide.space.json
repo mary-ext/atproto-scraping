@@ -1,11 +1,11 @@
 {
 	"url": "https://pds-zvdcuhk2.bluetide.space/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "banned",
 	"version": null,
 	"availableUserDomains": [
 		"bluetide.space"
 	],
 	"firstSeenAt": 1796241748173,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

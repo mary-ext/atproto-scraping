@@ -1,13 +1,13 @@
 {
 	"url": "https://yyj.whims.io/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".vichex.ca",
 		".yyj.whims.io"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

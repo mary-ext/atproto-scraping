@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.air11.social/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.air11.social"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.staging.jib.bot/",
 	"status": "online",
-	"version": "1.5.1+0f57955580-jib-4ad40bb",
+	"relayStatus": "active",
+	"version": "1.5.1+0f57955580-jib-memory-0cd7e6dc4",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795508521805,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.staging.jib.chat",
 		".staging.jib.bot"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795508521805,
+	"errorAt": null
 }

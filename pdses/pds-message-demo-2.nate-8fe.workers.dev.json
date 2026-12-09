@@ -1,11 +1,11 @@
 {
 	"url": "https://pds-message-demo-2.nate-8fe.workers.dev/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.1.0",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".pds-message-demo-2.nate-8fe.workers.dev"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

@@ -1,0 +1,11 @@
+{
+	"url": "https://social.hcpt.fr/",
+	"status": "online",
+	"firstSeenAt": 1796840468983,
+	"errorAt": null,
+	"version": "0.4.5069",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".social.hcpt.fr"
+	]
+}

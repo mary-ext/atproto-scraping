@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.sophie.engineering/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.sophie.engineering"
 	],
 	"firstSeenAt": 1788836507982,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

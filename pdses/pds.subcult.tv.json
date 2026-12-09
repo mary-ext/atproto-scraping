@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.subcult.tv/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1784515455306,
-	"errorAt": null,
 	"availableUserDomains": [
 		".subcult.tv"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1784515455306,
+	"errorAt": null
 }

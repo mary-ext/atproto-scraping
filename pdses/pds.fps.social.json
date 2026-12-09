@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.fps.social/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "v0.17.4",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1788404077006,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.fps.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1788404077006,
+	"errorAt": 1796840468983
 }

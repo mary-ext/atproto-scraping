@@ -1,12 +1,12 @@
 {
 	"url": "https://social.ladas552.me/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "idle",
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		"social.ladas552.me"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1796840468983
 }

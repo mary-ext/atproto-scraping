@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.blair.gg/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786585549452,
-	"errorAt": null,
 	"availableUserDomains": [
 		".blair.gg"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1786585549452,
+	"errorAt": null
 }

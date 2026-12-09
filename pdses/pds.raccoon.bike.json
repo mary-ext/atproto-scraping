@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.raccoon.bike/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1781916554623,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.raccoon.bike"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1781916554623,
+	"errorAt": 1796840468983
 }

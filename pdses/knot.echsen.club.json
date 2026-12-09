@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.echsen.club/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "knot 2.0.0",
 	"firstSeenAt": 1794546065039,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

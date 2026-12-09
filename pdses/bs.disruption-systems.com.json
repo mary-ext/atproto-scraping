@@ -1,12 +1,12 @@
 {
 	"url": "https://bs.disruption-systems.com/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777855213099,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bs.disruption-systems.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1777855213099,
+	"errorAt": 1796840468983
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://ao.oyster.cafe/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1779670034628,
-	"errorAt": null,
 	"availableUserDomains": [
-		"ao.oyster.cafe"
+		".ao.oyster.cafe"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1779670034628,
+	"errorAt": null
 }

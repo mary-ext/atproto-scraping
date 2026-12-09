@@ -1,12 +1,12 @@
 {
 	"url": "https://bs.version30.net/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bs.version30.net"
 	],
 	"firstSeenAt": 1795930558454,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

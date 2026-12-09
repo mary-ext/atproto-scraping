@@ -1,9 +1,9 @@
 {
 	"url": "https://santisbon.me/",
 	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1783132848295,
-	"errorAt": 1796553362877,
-	"relayStatus": "offline"
+	"errorAt": 1796553362877
 }

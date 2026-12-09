@@ -1,13 +1,13 @@
 {
 	"url": "https://at.folk.lol/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786671804529,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.folk.lol",
 		".folk.lol"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1786671804529,
+	"errorAt": 1796840468983
 }

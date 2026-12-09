@@ -1,11 +1,11 @@
 {
 	"url": "https://id.kin.community/",
 	"status": "online",
-	"firstSeenAt": 1796659713018,
-	"errorAt": null,
-	"version": "0.5.66",
+	"version": "0.6.6",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".id.kin.community"
-	]
+	],
+	"firstSeenAt": 1796659713018,
+	"errorAt": null
 }

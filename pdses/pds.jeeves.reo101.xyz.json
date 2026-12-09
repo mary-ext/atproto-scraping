@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.jeeves.reo101.xyz/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792119983106,
-	"errorAt": null,
 	"availableUserDomains": [
-		"pds.jeeves.reo101.xyz"
+		".pds.jeeves.reo101.xyz"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1792119983106,
+	"errorAt": null
 }

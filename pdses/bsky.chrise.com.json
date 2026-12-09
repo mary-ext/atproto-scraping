@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.chrise.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1779928950298,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.chrise.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1779928950298,
+	"errorAt": null
 }

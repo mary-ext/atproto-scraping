@@ -1,12 +1,12 @@
 {
 	"url": "https://136-81-185-128.sslip.io/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.18.4",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".136-81-185-128.sslip.io"
 	],
 	"firstSeenAt": 1795508521805,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1796840468983
 }

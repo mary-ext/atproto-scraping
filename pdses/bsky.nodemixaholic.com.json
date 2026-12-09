@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.nodemixaholic.com/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1779842807296,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.nodemixaholic.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1779842807296,
+	"errorAt": null
 }

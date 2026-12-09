@@ -1,0 +1,16 @@
+{
+	"url": "https://pds.davidking.ch/",
+	"status": "online",
+	"firstSeenAt": 1796840468983,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".davidking.ch",
+		".davki.ch",
+		".gamefan.net",
+		".j2b.net",
+		".neohemp.com"
+	],
+	"relayStatus": "active"
+}

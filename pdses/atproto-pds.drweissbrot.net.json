@@ -1,12 +1,12 @@
 {
 	"url": "https://atproto-pds.drweissbrot.net/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.204",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".atproto-pds.drweissbrot.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://atproto.okaits7534.net/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782434973261,
-	"errorAt": null,
 	"availableUserDomains": [
 		"atproto.okaits7534.net"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1782434973261,
+	"errorAt": null
 }

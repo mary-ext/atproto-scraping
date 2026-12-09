@@ -1,6 +1,6 @@
 {
 	"url": "https://melkor.priv.at.eu.org/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".melkor.priv.at.eu.org"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

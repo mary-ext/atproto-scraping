@@ -2,7 +2,7 @@
 	"url": "https://bsky.leximolab.com/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": null,
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.leximolab.com"

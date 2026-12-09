@@ -1,6 +1,6 @@
 {
 	"url": "https://pds2.rx-sns.net/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.1.0",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".rx-sns.net"
 	],
 	"firstSeenAt": 1784860073638,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

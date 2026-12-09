@@ -1,12 +1,12 @@
 {
 	"url": "https://group-host.com/",
 	"status": "online",
-	"firstSeenAt": 1796745103113,
-	"errorAt": null,
-	"version": "0.14.0",
+	"relayStatus": "active",
+	"version": "0.15.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".group-host.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796745103113,
+	"errorAt": null
 }

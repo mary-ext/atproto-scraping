@@ -1,12 +1,12 @@
 {
 	"url": "https://bluesky.sebbem.se/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bluesky.sebbem.se"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

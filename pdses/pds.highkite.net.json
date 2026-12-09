@@ -1,11 +1,11 @@
 {
 	"url": "https://pds.highkite.net/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".highkite.net"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

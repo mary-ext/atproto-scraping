@@ -1,9 +1,9 @@
 {
 	"url": "https://bsky.faceslog.com/",
 	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796553362877,
-	"relayStatus": "active"
+	"errorAt": 1796553362877
 }

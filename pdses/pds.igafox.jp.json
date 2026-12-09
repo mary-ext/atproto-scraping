@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.igafox.jp/",
+	"status": "online",
+	"version": "0.4.169",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.igafox.jp"
+	],
+	"firstSeenAt": 1796840468983,
+	"errorAt": null,
+	"relayStatus": "active"
+}

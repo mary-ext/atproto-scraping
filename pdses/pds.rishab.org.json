@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.rishab.org/",
+	"status": "online",
+	"firstSeenAt": 1796840468983,
+	"errorAt": null,
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".rishab.org"
+	],
+	"relayStatus": "active"
+}

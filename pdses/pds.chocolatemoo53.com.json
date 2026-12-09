@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.chocolatemoo53.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.chocolatemoo53.com"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

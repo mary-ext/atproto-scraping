@@ -1,12 +1,12 @@
 {
 	"url": "https://enchiridion.gg/",
 	"status": "online",
-	"version": "0.4.5049",
+	"relayStatus": "active",
+	"version": "0.4.5069",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".enchiridion.gg"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

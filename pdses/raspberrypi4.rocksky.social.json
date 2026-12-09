@@ -1,6 +1,6 @@
 {
 	"url": "https://raspberrypi4.rocksky.social/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "idle",
 	"version": null,
 	"inviteCodeRequired": false,
@@ -8,5 +8,5 @@
 		".rocksky.social"
 	],
 	"firstSeenAt": 1790740650576,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

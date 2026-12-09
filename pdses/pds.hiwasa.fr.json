@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.hiwasa.fr/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791433750932,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.hiwasa.fr"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1791433750932,
+	"errorAt": 1796840468983
 }

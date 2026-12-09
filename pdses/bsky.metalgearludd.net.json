@@ -1,7 +1,7 @@
 {
 	"url": "https://bsky.metalgearludd.net/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.188",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

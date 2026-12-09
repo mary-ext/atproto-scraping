@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.zenmaya.xyz/",
 	"status": "online",
-	"version": "0.4.5037",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1778719485853,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.zenmaya.xyz"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1778719485853,
+	"errorAt": null
 }

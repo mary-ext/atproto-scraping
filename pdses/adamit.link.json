@@ -1,11 +1,11 @@
 {
 	"url": "https://adamit.link/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".adamit.link"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

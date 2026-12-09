@@ -1,12 +1,12 @@
 {
 	"url": "https://at.cubcock.net/",
-	"status": "offline",
-	"relayStatus": "active",
+	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".at.cubcock.net"
 	],
 	"firstSeenAt": 1794026282322,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

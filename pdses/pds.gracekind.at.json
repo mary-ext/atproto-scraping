@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.gracekind.at/",
+	"status": "online",
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.gracekind.at"
+	],
+	"firstSeenAt": 1796840468983,
+	"errorAt": null,
+	"relayStatus": "active"
+}

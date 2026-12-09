@@ -1,0 +1,12 @@
+{
+	"url": "https://test.brolly.cc/",
+	"status": "online",
+	"firstSeenAt": 1796840468983,
+	"errorAt": null,
+	"version": "0.1.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".test.brolly.cc"
+	],
+	"relayStatus": "active"
+}

@@ -1,0 +1,12 @@
+{
+	"url": "https://x.one.gb.net/",
+	"status": "online",
+	"firstSeenAt": 1796840468983,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".x.one.gb.net"
+	],
+	"relayStatus": "active"
+}

@@ -1,12 +1,12 @@
 {
 	"url": "https://tranquil.whispers.systems/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789615465465,
-	"errorAt": null,
 	"availableUserDomains": [
-		"tranquil.whispers.systems"
+		".tranquil.whispers.systems"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1789615465465,
+	"errorAt": null
 }

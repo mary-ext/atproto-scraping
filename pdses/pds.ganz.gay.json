@@ -2,7 +2,7 @@
 	"url": "https://pds.ganz.gay/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "tranquil 0.9.1",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".ganz.gay",

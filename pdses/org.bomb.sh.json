@@ -1,0 +1,12 @@
+{
+	"url": "https://org.bomb.sh/",
+	"status": "online",
+	"firstSeenAt": 1796840468983,
+	"errorAt": null,
+	"version": "0.14.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".org.bomb.sh"
+	],
+	"relayStatus": "active"
+}

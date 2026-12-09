@@ -1,8 +1,8 @@
 {
 	"url": "https://bsky.meierhost.com/",
 	"status": "online",
-	"relayStatus": "offline",
-	"version": "0.4.5043",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.meierhost.com"

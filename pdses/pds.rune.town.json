@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.rune.town/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782348487260,
-	"errorAt": null,
 	"availableUserDomains": [
-		"pds.rune.town"
+		".pds.rune.town"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1782348487260,
+	"errorAt": null
 }

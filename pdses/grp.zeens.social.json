@@ -1,12 +1,12 @@
 {
 	"url": "https://grp.zeens.social/",
 	"status": "online",
-	"version": "0.10.0",
+	"relayStatus": "active",
+	"version": "0.15.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796536066507,
-	"errorAt": null,
 	"availableUserDomains": [
 		".atmo.zeens.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796536066507,
+	"errorAt": null
 }

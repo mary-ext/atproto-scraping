@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.drawings-and-code.eu/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.drawings-and-code.eu"
 	],
 	"firstSeenAt": 1794111950378,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://1337-pd5-r3dux.eddmil.es/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1780015776519,
-	"errorAt": null,
 	"availableUserDomains": [
 		".1337-pd5-r3dux.eddmil.es"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1780015776519,
+	"errorAt": null
 }

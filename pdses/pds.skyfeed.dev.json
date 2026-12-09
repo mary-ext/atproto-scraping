@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.skyfeed.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.skyfeed.dev"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796745103113
+	"errorAt": null
 }
