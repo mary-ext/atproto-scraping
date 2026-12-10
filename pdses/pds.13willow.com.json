@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.13willow.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5026",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782780472125,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.13willow.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1782780472125,
+	"errorAt": null
 }

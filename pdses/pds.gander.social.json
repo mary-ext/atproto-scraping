@@ -1,11 +1,11 @@
 {
 	"url": "https://pds.gander.social/",
 	"status": "online",
-	"version": null,
+	"version": "1.1.0",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		"gander.social"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

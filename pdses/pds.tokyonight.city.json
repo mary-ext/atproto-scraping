@@ -5,8 +5,11 @@
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
+		"at.waf.moe",
+		"is.unlabeled.fyi",
 		"is.waff.ing",
-		"pds.tokyonight.city"
+		"pds.tokyonight.city",
+		"was-at-the.didi.party"
 	],
 	"firstSeenAt": 1780793461882,
 	"errorAt": null

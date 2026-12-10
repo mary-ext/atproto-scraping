@@ -2,7 +2,7 @@
 	"url": "https://pds.tessera.at/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.1.64",
+	"version": "0.1.66",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".tessera.at"

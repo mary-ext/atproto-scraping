@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.mstar.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.208",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.mstar.dev"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

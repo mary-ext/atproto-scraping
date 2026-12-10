@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.meisterlala.dev/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1778632998106,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.meisterlala.dev"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1778632998106,
+	"errorAt": 1796933224897
 }

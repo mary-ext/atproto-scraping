@@ -1,12 +1,12 @@
 {
 	"url": "https://breadcrumbs.id/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789268854801,
-	"errorAt": null,
 	"availableUserDomains": [
 		"breadcrumbs.id"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1789268854801,
+	"errorAt": null
 }

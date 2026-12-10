@@ -1,0 +1,12 @@
+{
+	"url": "https://deerhaven.io/",
+	"status": "online",
+	"firstSeenAt": 1796933224897,
+	"errorAt": null,
+	"version": "0.4.5069",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".deerhaven.io"
+	],
+	"relayStatus": "active"
+}

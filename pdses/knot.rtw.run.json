@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.rtw.run/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "knot 1.20.0",
 	"firstSeenAt": 1793506936953,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

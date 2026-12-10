@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.reckless.dev/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5052",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".rows.io"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

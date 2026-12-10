@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.kun.is/",
 	"status": "online",
-	"version": "tranquil 0.8.0",
+	"relayStatus": "offline",
+	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787015025689,
-	"errorAt": null,
 	"availableUserDomains": [
 		"kun.is"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1787015025689,
+	"errorAt": null
 }

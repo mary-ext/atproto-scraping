@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.quokka.wiki/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".quokka.wiki"
 	],
 	"firstSeenAt": 1786499006861,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

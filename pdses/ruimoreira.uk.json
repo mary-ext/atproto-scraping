@@ -1,7 +1,7 @@
 {
 	"url": "https://ruimoreira.uk/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.193",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

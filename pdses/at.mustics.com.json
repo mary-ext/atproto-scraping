@@ -1,6 +1,6 @@
 {
 	"url": "https://at.mustics.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".at.mustics.com"
 	],
 	"firstSeenAt": 1789442549150,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

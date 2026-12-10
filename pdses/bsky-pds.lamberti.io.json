@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky-pds.lamberti.io/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -9,5 +9,5 @@
 		".lamberti.io"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

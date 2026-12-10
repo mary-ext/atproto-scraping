@@ -1,12 +1,12 @@
 {
 	"url": "https://pds3.520212.xyz/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "banned",
 	"version": null,
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds3.520212.xyz"
 	],
 	"firstSeenAt": 1796536066507,
-	"errorAt": null,
-	"relayStatus": "offline"
+	"errorAt": 1796933224897
 }

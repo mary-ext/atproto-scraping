@@ -2,7 +2,7 @@
 	"url": "https://pds.zat.dev/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "zds 0.27.1",
+	"version": "zds 0.28.3",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.zat.dev"

@@ -1,12 +1,12 @@
 {
 	"url": "https://at.anorak01.top/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787981799706,
-	"errorAt": null,
 	"availableUserDomains": [
 		"at.anorak01.top"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1787981799706,
+	"errorAt": 1796933224897
 }

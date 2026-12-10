@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.nh.run/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.nh.run"
 	],
 	"firstSeenAt": 1788147354245,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

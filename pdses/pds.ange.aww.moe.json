@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.ange.aww.moe/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796450336844,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.ange.aww.moe"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796450336844,
+	"errorAt": null
 }

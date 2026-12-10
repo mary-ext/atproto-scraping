@@ -1,12 +1,12 @@
 {
 	"url": "https://social.venari.cloud/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1781830715691,
-	"errorAt": null,
 	"availableUserDomains": [
 		".social.venari.cloud"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1781830715691,
+	"errorAt": 1796933224897
 }

@@ -1,7 +1,7 @@
 {
 	"url": "https://spaces.abnormal.zip/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.5.32",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

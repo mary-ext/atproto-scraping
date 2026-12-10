@@ -1,8 +1,8 @@
 {
 	"url": "https://labeler.nothingeverhappen.com/",
 	"did": "did:plc:4nxw2g5qry6u2t4jxvcu2v3a",
-	"status": "online",
+	"status": "offline",
+	"version": null,
 	"firstSeenAt": 1796241748173,
-	"errorAt": null,
-	"version": null
+	"errorAt": 1796933224897
 }

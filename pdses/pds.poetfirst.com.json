@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.poetfirst.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792638952979,
-	"errorAt": null,
 	"availableUserDomains": [
 		".poetfirst.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1792638952979,
+	"errorAt": null
 }

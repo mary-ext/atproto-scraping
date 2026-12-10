@@ -1,12 +1,12 @@
 {
 	"url": "https://hermespds.org/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.9.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		"hermespds.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1796933224897
 }

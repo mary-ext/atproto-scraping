@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.ryusei.eu/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795239421687,
-	"errorAt": null,
 	"availableUserDomains": [
-		"ryusei.eu"
+		".ryusei.eu"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795239421687,
+	"errorAt": null
 }

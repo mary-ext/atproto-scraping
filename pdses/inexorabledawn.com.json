@@ -1,12 +1,12 @@
 {
 	"url": "https://inexorabledawn.com/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1780706830140,
-	"errorAt": null,
 	"availableUserDomains": [
 		".inexorabledawn.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1780706830140,
+	"errorAt": null
 }

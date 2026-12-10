@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.wisp.place/",
 	"status": "online",
-	"version": "tranquil 0.7.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1791262250476,
-	"errorAt": null,
 	"availableUserDomains": [
-		"fae.mom"
+		".fae.mom"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1791262250476,
+	"errorAt": null
 }

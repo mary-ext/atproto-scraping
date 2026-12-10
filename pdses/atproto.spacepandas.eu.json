@@ -2,7 +2,7 @@
 	"url": "https://atproto.spacepandas.eu/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": null,
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.spacepandas.eu",

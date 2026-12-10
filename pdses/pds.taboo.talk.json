@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.taboo.talk/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794804242058,
-	"errorAt": null,
 	"availableUserDomains": [
 		".taboo.talk"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794804242058,
+	"errorAt": 1796933224897
 }

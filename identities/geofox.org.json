@@ -1,9 +1,9 @@
 {
 	"did": "did:web:geofox.org",
-	"status": "online",
+	"status": "offline",
 	"hash": "xS161WiTQCsX7vP0Jo_lTpFAwjOASczCtf1SVrNtOCI",
 	"pds": "https://geoffrey.cc/",
 	"labeler": null,
 	"firstSeenAt": 1778805740891,
-	"errorAt": null
+	"errorAt": 1796933224897
 }

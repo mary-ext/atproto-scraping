@@ -1,9 +1,9 @@
 {
 	"did": "did:web:pluralistic.net",
-	"status": "online",
+	"status": "offline",
 	"hash": "KVa2JZFucdYSLsxmSCFDK1bNr3EMJ3JvC1DQX2I0g98",
 	"pds": "https://bsky.pluralistic.net/",
 	"labeler": null,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1796933224897
 }

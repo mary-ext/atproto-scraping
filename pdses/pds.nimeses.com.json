@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.nimeses.com/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1793506936953,
-	"errorAt": null,
 	"availableUserDomains": [
 		"nimeses.dev"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1793506936953,
+	"errorAt": null
 }

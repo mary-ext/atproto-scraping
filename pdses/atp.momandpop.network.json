@@ -1,12 +1,12 @@
 {
 	"url": "https://atp.momandpop.network/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1781916554623,
-	"errorAt": null,
 	"availableUserDomains": [
 		".atp.momandpop.network"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1781916554623,
+	"errorAt": 1796933224897
 }

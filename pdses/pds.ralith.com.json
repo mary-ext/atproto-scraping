@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.ralith.com/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1780793461882,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.ralith.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1780793461882,
+	"errorAt": 1796933224897
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://at.social.twistappel.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".at.social.twistappel.com"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

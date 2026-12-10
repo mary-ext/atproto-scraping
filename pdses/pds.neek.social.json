@@ -2,7 +2,7 @@
 	"url": "https://pds.neek.social/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "v0.15.104",
+	"version": "v0.15.108",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".neek.social"

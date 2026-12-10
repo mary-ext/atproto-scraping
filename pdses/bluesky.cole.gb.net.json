@@ -1,12 +1,12 @@
 {
 	"url": "https://bluesky.cole.gb.net/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.208",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bluesky.cole.gb.net"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

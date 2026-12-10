@@ -1,11 +1,11 @@
 {
 	"url": "https://slothbucks.social/",
 	"status": "online",
-	"version": null,
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".slothbucks.social"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

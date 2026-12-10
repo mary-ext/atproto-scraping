@@ -1,11 +1,11 @@
 {
 	"url": "https://group.serendipty01.dev/",
 	"status": "online",
-	"version": "0.14.0",
+	"version": "0.15.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796536066507,
-	"errorAt": null,
 	"availableUserDomains": [
 		".groups.serendipty01.dev"
-	]
+	],
+	"firstSeenAt": 1796536066507,
+	"errorAt": null
 }

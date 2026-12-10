@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.invidirin.de/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.208",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.invidirin.de"
 	],
 	"firstSeenAt": 1775608267966,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

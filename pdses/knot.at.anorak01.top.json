@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.at.anorak01.top/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1793506936953,
-	"errorAt": null
+	"errorAt": 1796933224897
 }

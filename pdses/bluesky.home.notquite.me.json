@@ -1,12 +1,12 @@
 {
 	"url": "https://bluesky.home.notquite.me/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bluesky.home.notquite.me"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://bs.nzcow.com/",
 	"status": "online",
-	"relayStatus": "offline",
-	"version": "0.4.5065",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1779065074214,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bs.nzcow.com"
-	]
+	],
+	"firstSeenAt": 1779065074214,
+	"errorAt": null
 }

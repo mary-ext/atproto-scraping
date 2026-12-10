@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.bsky.ln4.net/",
 	"status": "online",
-	"version": "0.4.5046",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.bsky.ln4.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.nusteling.solutions/",
 	"status": "online",
-	"firstSeenAt": 1796745103113,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.nusteling.solutions"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796745103113,
+	"errorAt": null
 }

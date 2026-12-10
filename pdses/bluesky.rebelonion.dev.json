@@ -1,6 +1,6 @@
 {
 	"url": "https://bluesky.rebelonion.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bluesky.rebelonion.dev"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

@@ -1,0 +1,12 @@
+{
+	"url": "https://garbler.net/",
+	"status": "online",
+	"firstSeenAt": 1796933224897,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".garbler.net"
+	],
+	"relayStatus": "active"
+}

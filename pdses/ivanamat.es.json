@@ -1,12 +1,12 @@
 {
 	"url": "https://ivanamat.es/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.74",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".ivanamat.es"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

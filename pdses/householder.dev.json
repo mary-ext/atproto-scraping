@@ -1,6 +1,6 @@
 {
 	"url": "https://householder.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5009",
 	"inviteCodeRequired": false,
@@ -8,5 +8,5 @@
 		".householder.dev"
 	],
 	"firstSeenAt": 1784860073638,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

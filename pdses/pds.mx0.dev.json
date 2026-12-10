@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.mx0.dev/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782089636367,
-	"errorAt": null,
 	"availableUserDomains": [
 		".mx0.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1782089636367,
+	"errorAt": null
 }

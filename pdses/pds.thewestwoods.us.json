@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.thewestwoods.us/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.6.5",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782261801772,
-	"errorAt": null,
 	"availableUserDomains": [
 		"pds.thewestwoods.us",
 		"thewstwds.us"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1782261801772,
+	"errorAt": null
 }

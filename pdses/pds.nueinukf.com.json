@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.nueinukf.com/",
 	"status": "online",
-	"relayStatus": "offline",
-	"firstSeenAt": 1796659713018,
-	"errorAt": null,
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.nueinukf.com"
-	]
+	],
+	"firstSeenAt": 1796659713018,
+	"errorAt": null
 }

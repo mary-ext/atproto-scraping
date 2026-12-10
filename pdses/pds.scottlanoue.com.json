@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.scottlanoue.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
-	"version": "0.6.4",
+	"version": "0.6.6",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.scottlanoue.com"
 	],
 	"firstSeenAt": 1776299762045,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

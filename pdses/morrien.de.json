@@ -1,6 +1,6 @@
 {
 	"url": "https://morrien.de/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.182",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".morrien.de"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

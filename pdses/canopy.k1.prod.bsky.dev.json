@@ -1,0 +1,12 @@
+{
+	"url": "https://canopy.k1.prod.bsky.dev/",
+	"status": "online",
+	"firstSeenAt": 1796933224897,
+	"errorAt": null,
+	"version": "0.15.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".canopy.k1.prod.bsky.dev"
+	],
+	"relayStatus": "active"
+}

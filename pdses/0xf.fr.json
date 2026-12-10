@@ -1,12 +1,12 @@
 {
 	"url": "https://0xf.fr/",
 	"status": "online",
-	"version": "0.4.5009",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".0xf.fr"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

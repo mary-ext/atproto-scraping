@@ -2,7 +2,7 @@
 	"url": "https://pds06.rustproto.com/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "rustproto 20defa2",
+	"version": "rustproto f7f72ec",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds06.rustproto.com"

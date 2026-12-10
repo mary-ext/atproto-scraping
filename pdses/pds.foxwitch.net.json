@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.foxwitch.net/",
 	"status": "online",
-	"relayStatus": "offline",
-	"version": null,
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.foxwitch.net"

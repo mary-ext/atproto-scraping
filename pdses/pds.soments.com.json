@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.soments.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".soments.com"
 	],
 	"firstSeenAt": 1796536066507,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

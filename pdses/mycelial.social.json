@@ -1,0 +1,12 @@
+{
+	"url": "https://mycelial.social/",
+	"status": "online",
+	"firstSeenAt": 1796933224897,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".mycelial.social"
+	],
+	"relayStatus": "active"
+}

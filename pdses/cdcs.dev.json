@@ -1,6 +1,6 @@
 {
 	"url": "https://cdcs.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".cdcs.dev"
 	],
 	"firstSeenAt": 1786411557426,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

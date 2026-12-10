@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.dev2.wsocial.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.5.21",
 	"inviteCodeRequired": true,
@@ -9,5 +9,5 @@
 		".pds.dev2.wsocial.dev"
 	],
 	"firstSeenAt": 1792033811407,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

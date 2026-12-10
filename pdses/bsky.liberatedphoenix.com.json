@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.liberatedphoenix.com/",
 	"status": "online",
-	"version": "0.4.5027",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1781484874772,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.liberatedphoenix.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1781484874772,
+	"errorAt": null
 }

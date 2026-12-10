@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.ee/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": ":trollface:",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.ee"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

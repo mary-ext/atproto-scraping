@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.keirn.net/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.keirn.net"
 	],
 	"firstSeenAt": 1791948648583,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

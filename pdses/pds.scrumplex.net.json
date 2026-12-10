@@ -2,7 +2,7 @@
 	"url": "https://pds.scrumplex.net/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.5051",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".duckhub.io"

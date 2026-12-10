@@ -1,0 +1,12 @@
+{
+	"url": "https://sillysally.lol/",
+	"status": "online",
+	"firstSeenAt": 1796933224897,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		".sillysally.lol"
+	],
+	"relayStatus": "active"
+}

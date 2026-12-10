@@ -1,14 +1,14 @@
 {
 	"url": "https://pds.den.pm/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "tranquil 0.6.7",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792119983106,
-	"errorAt": null,
 	"availableUserDomains": [
 		"den.pm",
 		"foxden.pm",
 		"fullpamps.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1792119983106,
+	"errorAt": null
 }

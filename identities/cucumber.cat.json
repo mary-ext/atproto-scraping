@@ -1,0 +1,9 @@
+{
+	"did": "did:web:cucumber.cat",
+	"status": "online",
+	"firstSeenAt": 1796933224897,
+	"errorAt": null,
+	"hash": "amdcJ6SDNhcubND37cb3x6Z2bDzsZCXNfmpis5ouHLQ",
+	"pds": "https://pds.vvill.dev/",
+	"labeler": null
+}

@@ -1,12 +1,12 @@
 {
 	"url": "https://b.neutral-human.net/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795846599821,
-	"errorAt": null,
 	"availableUserDomains": [
 		".b.neutral-human.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795846599821,
+	"errorAt": 1796933224897
 }

@@ -1,12 +1,13 @@
 {
 	"url": "https://team.yakimapride.org/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789787194807,
-	"errorAt": null,
 	"availableUserDomains": [
-		".team.yakimapride.org"
+		".team.yakimapride.org",
+		".yakimapride.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1789787194807,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.sapphire-turtle.org/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5065",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795761714754,
-	"errorAt": null,
 	"availableUserDomains": [
 		".sapphire-turtle.org"
-	]
+	],
+	"firstSeenAt": 1795761714754,
+	"errorAt": null
 }

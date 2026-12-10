@@ -1,12 +1,12 @@
 {
 	"url": "https://noted.at/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "offline",
+	"version": "v0.1.16-40052856",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".noted.at"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -2,7 +2,7 @@
 	"url": "https://pds.atforge.org/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "PDS1.1-ACCT.35-ID.18-INV.2-ADM.10-MOD.1-REPO.17-BLOB.7-OPS.26-SYNC.12-OAUTH.35-SP.21-UI.50-MFA.5-PROXY.13-CHAT.4-OBJ.1",
+	"version": "PDS1.1-ACCT.35-ID.18-INV.2-ADM.10-MOD.1-REPO.17-BLOB.7-OPS.26-SYNC.12-OAUTH.36-SP.21-UI.50-MFA.5-PROXY.13-CHAT.4-OBJ.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.atforge.org"

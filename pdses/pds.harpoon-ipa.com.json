@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.harpoon-ipa.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787015025689,
-	"errorAt": null,
 	"availableUserDomains": [
 		".harpoon-ipa.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1787015025689,
+	"errorAt": null
 }

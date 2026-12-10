@@ -1,12 +1,12 @@
 {
 	"url": "https://at.squawk.zone/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785033190799,
-	"errorAt": null,
 	"availableUserDomains": [
 		"at.squawk.zone"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1785033190799,
+	"errorAt": null
 }

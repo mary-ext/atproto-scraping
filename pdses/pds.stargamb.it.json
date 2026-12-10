@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.stargamb.it/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796536066507,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.stargamb.it"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796536066507,
+	"errorAt": null
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://pds1.test.certified.app/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.176",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds1.test.certified.app"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796840468983
+	"errorAt": null
 }
