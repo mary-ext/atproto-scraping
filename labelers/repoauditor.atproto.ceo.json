@@ -1,8 +1,8 @@
 {
 	"url": "https://repoauditor.atproto.ceo/",
 	"did": "did:plc:az5j4vuian7gx22o4zd4cvph",
-	"status": "online",
+	"status": "offline",
 	"version": "0.2.0",
 	"firstSeenAt": 1796241748173,
-	"errorAt": null
+	"errorAt": 1797024083552
 }

@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.subcult.tv/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

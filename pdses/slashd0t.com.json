@@ -1,12 +1,12 @@
 {
 	"url": "https://slashd0t.com/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"availableUserDomains": [
 		".slashd0t.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796388954861,
+	"errorAt": 1797024083552
 }

@@ -2,11 +2,11 @@
 	"url": "https://pds.mononom.se/",
 	"status": "online",
 	"relayStatus": "active",
-	"firstSeenAt": 1796659713018,
-	"errorAt": null,
-	"version": "tranquil 0.9.1",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"pds.mononom.se"
-	]
+		".pds.mononom.se"
+	],
+	"firstSeenAt": 1796659713018,
+	"errorAt": null
 }

@@ -1,0 +1,12 @@
+{
+	"url": "https://bsky.iliop.dev/",
+	"status": "online",
+	"firstSeenAt": 1797024083552,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bsky.iliop.dev"
+	],
+	"relayStatus": "active"
+}

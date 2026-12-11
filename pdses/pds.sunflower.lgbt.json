@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.sunflower.lgbt/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		"sunflower.lgbt"
 	],
 	"firstSeenAt": 1777509625268,
-	"errorAt": 1796933224897
+	"errorAt": null
 }

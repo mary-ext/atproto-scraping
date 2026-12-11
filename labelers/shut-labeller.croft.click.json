@@ -1,8 +1,8 @@
 {
 	"url": "https://shut-labeller.croft.click/",
 	"did": "did:plc:dmzgwtzvtmhsfpermfdxrbhl",
-	"status": "online",
+	"status": "offline",
 	"version": "0.2.0",
 	"firstSeenAt": 1795675784436,
-	"errorAt": null
+	"errorAt": 1797024083552
 }

@@ -1,9 +1,9 @@
 {
 	"url": "https://shutup.jp/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
+	"version": null,
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794981198953,
-	"errorAt": null,
-	"version": null,
-	"relayStatus": "active"
+	"errorAt": 1797024083552
 }

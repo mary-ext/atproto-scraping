@@ -1,0 +1,14 @@
+{
+	"url": "https://pds.idun.org/",
+	"status": "online",
+	"firstSeenAt": 1797024083552,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".idun.org",
+		".indlaeg.dk",
+		".vionio.com"
+	],
+	"relayStatus": "active"
+}

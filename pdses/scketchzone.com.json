@@ -1,12 +1,12 @@
 {
 	"url": "https://scketchzone.com/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1775867322879,
-	"errorAt": null,
 	"availableUserDomains": [
 		".scketchzone.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1775867322879,
+	"errorAt": 1797024083552
 }

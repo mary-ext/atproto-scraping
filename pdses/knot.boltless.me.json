@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.boltless.me/",
 	"status": "online",
-	"version": "knot 1.20.1",
+	"relayStatus": "active",
+	"version": "knot 1.20.2",
 	"firstSeenAt": 1793419223655,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

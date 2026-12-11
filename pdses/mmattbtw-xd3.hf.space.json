@@ -1,11 +1,11 @@
 {
 	"url": "https://mmattbtw-xd3.hf.space/",
-	"status": "online",
+	"status": "offline",
 	"version": null,
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".mmattbtw-xd3.hf.space"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1797024083552
 }

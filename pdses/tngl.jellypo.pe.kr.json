@@ -1,7 +1,7 @@
 {
 	"url": "https://tngl.jellypo.pe.kr/",
-	"status": "online",
+	"status": "offline",
+	"version": "knot 1.20.1",
 	"firstSeenAt": 1796553362877,
-	"errorAt": null,
-	"version": "knot 1.20.1"
+	"errorAt": 1797024083552
 }

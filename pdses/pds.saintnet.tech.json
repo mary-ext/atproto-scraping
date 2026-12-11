@@ -2,10 +2,10 @@
 	"url": "https://pds.saintnet.tech/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "tranquil 0.7.1",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"at.saintnet.tech"
+		".at.saintnet.tech"
 	],
 	"firstSeenAt": 1794111950378,
 	"errorAt": null

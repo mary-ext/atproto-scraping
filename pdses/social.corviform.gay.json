@@ -1,13 +1,13 @@
 {
 	"url": "https://social.corviform.gay/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "tranquil 0.6.7",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1781139050507,
-	"errorAt": null,
 	"availableUserDomains": [
 		"at.corviform.gay",
 		"social.corviform.gay"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1781139050507,
+	"errorAt": null
 }

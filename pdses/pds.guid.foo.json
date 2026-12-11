@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.guid.foo/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.guid.foo"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

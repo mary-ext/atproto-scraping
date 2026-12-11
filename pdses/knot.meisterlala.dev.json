@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.meisterlala.dev/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1792466565146,
-	"errorAt": 1796933224897
+	"errorAt": null
 }

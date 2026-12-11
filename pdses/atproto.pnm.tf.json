@@ -1,11 +1,11 @@
 {
 	"url": "https://atproto.pnm.tf/",
 	"status": "online",
-	"relayStatus": "offline",
-	"version": "tranquil 0.8.0",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"atproto.pnm.tf"
+		".atproto.pnm.tf"
 	],
 	"firstSeenAt": 1789268854801,
 	"errorAt": null

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.marin.fyi/",
-	"status": "online",
-	"firstSeenAt": 1796745103113,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.marin.fyi"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796745103113,
+	"errorAt": 1797024083552
 }

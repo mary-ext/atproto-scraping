@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.lyriste.fr/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "idle",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786928731884,
-	"errorAt": null,
 	"availableUserDomains": [
-		"pds.lyriste.fr"
+		".pds.lyriste.fr"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1786928731884,
+	"errorAt": null
 }

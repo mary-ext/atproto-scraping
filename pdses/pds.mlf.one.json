@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.mlf.one/",
 	"status": "online",
-	"version": "0.4.5069",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.mlf.one"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

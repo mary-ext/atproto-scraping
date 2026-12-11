@@ -1,6 +1,6 @@
 {
 	"url": "https://seiran.org/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": null,
 	"inviteCodeRequired": false,
@@ -8,5 +8,5 @@
 		"seiran.org"
 	],
 	"firstSeenAt": 1795153320933,
-	"errorAt": null
+	"errorAt": 1797024083552
 }

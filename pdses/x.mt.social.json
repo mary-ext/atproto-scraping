@@ -1,6 +1,6 @@
 {
 	"url": "https://x.mt.social/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "idle",
 	"version": "0.4.185",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".x.mt.social"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796659713018
+	"errorAt": null
 }

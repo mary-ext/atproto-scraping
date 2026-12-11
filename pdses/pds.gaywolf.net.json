@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.gaywolf.net/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794372084053,
-	"errorAt": null,
 	"availableUserDomains": [
 		".gaywolf.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794372084053,
+	"errorAt": 1797024083552
 }

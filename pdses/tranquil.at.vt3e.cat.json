@@ -2,10 +2,10 @@
 	"url": "https://tranquil.at.vt3e.cat/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "tranquil 0.9.1",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"tranquil.at.vt3e.cat"
+		".tranquil.at.vt3e.cat"
 	],
 	"firstSeenAt": 1773912872947,
 	"errorAt": null

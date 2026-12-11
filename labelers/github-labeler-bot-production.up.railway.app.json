@@ -1,8 +1,8 @@
 {
 	"url": "https://github-labeler-bot-production.up.railway.app/",
 	"did": "did:plc:xpxsa5aviwecd7cv6bzbmr5n",
-	"status": "online",
+	"status": "offline",
 	"version": "0.2.0",
 	"firstSeenAt": 1796933224897,
-	"errorAt": null
+	"errorAt": 1797024083552
 }

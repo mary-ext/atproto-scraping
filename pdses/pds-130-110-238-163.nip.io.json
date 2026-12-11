@@ -1,11 +1,11 @@
 {
 	"url": "https://pds-130-110-238-163.nip.io/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1788490425346,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds-130-110-238-163.nip.io"
-	]
+	],
+	"firstSeenAt": 1788490425346,
+	"errorAt": 1797024083552
 }

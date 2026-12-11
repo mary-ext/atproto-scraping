@@ -1,15 +1,15 @@
 {
 	"url": "https://vesuvius.pyroclastic.cloud/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "active",
+	"version": "0.16.0-rc.1+547eb7bf20",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785982902417,
-	"errorAt": null,
 	"availableUserDomains": [
 		".atproto.camp",
 		".dads.lol",
 		".dids.lol",
 		".thegem.city"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1785982902417,
+	"errorAt": null
 }

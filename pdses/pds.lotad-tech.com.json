@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.lotad-tech.com/",
 	"status": "unreachable",
+	"relayStatus": "offline",
 	"firstSeenAt": 1796840468983,
-	"errorAt": 1796840468983,
-	"relayStatus": "active"
+	"errorAt": 1796840468983
 }

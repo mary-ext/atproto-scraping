@@ -1,7 +1,7 @@
 {
 	"url": "https://bs.version30.net/",
 	"status": "offline",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

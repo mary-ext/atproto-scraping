@@ -2,10 +2,10 @@
 	"url": "https://pds.blueish.me/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "tranquil 0.9.1",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"alt.blueish.me"
+		".alt.blueish.me"
 	],
 	"firstSeenAt": 1789787194807,
 	"errorAt": null

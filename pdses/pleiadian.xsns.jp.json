@@ -1,12 +1,12 @@
 {
 	"url": "https://pleiadian.xsns.jp/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1775867322879,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pleiadian.xsns.jp"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1775867322879,
+	"errorAt": 1797024083552
 }

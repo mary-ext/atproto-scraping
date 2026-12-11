@@ -1,9 +1,9 @@
 {
 	"did": "did:web:id.cosmeffect.com",
 	"status": "online",
-	"firstSeenAt": 1796933224897,
-	"errorAt": null,
-	"hash": "FyrkWG5A4yyJMyZOpnH6edf99FB1oVF_5l2icRloplE",
+	"hash": "ZFHJvXvmKms-KpdnqZdECLzaKbwHWQ8RIbZnqCPNqYo",
 	"pds": "https://astronomi.ca/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796933224897,
+	"errorAt": null
 }

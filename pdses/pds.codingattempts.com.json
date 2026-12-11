@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.codingattempts.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"availableUserDomains": [
 		".codingattempts.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

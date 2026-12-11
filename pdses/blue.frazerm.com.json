@@ -1,7 +1,7 @@
 {
 	"url": "https://blue.frazerm.com/",
 	"status": "offline",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,

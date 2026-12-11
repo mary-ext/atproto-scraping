@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.ralith.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.ralith.com"
 	],
 	"firstSeenAt": 1780793461882,
-	"errorAt": 1796933224897
+	"errorAt": null
 }

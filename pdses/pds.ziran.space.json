@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.ziran.space/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.5.29",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787706480239,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.ziran.space"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1787706480239,
+	"errorAt": null
 }

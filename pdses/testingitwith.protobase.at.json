@@ -1,12 +1,12 @@
 {
 	"url": "https://testingitwith.protobase.at/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786069900823,
-	"errorAt": null,
 	"availableUserDomains": [
 		".testingitwith.protobase.at"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1786069900823,
+	"errorAt": 1797024083552
 }

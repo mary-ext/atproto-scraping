@@ -1,11 +1,11 @@
 {
 	"url": "https://weeb.jp/",
 	"status": "online",
-	"version": null,
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".weeb.jp"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

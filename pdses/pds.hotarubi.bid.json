@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.hotarubi.bid/",
+	"status": "online",
+	"firstSeenAt": 1797024083552,
+	"errorAt": null,
+	"version": "0.4.5051",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".hotarubi.bid"
+	],
+	"relayStatus": "active"
+}

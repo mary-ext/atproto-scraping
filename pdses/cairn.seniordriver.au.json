@@ -1,12 +1,12 @@
 {
 	"url": "https://cairn.seniordriver.au/",
-	"status": "online",
-	"inviteCodeRequired": false,
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": null,
+	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		"cairn.seniordriver.au"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1796388954861,
+	"errorAt": 1797024083552
 }

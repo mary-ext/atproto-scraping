@@ -1,12 +1,12 @@
 {
 	"url": "https://blue.passwor.de/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777855213099,
-	"errorAt": null,
 	"availableUserDomains": [
 		".blue.passwor.de"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1777855213099,
+	"errorAt": null
 }

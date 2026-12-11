@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.den.pm/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "tranquil 0.6.7",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

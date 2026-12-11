@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.meowy.tech/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796536066507,
-	"errorAt": null,
 	"availableUserDomains": [
-		"pds.meowy.tech"
+		".pds.meowy.tech"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796536066507,
+	"errorAt": null
 }

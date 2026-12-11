@@ -1,8 +1,8 @@
 {
 	"url": "https://knot-dev.anirudh-s-account.workers.dev/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "knot 2.0.0",
 	"firstSeenAt": 1793767746299,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1797024083552
 }

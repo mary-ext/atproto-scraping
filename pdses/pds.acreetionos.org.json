@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.acreetionos.org/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786755866101,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.acreetionos.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1786755866101,
+	"errorAt": null
 }

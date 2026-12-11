@@ -1,11 +1,11 @@
 {
 	"url": "https://paws.nya.pub/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786671804529,
-	"errorAt": null,
 	"availableUserDomains": [
 		".paws.nya.pub"
-	]
+	],
+	"firstSeenAt": 1786671804529,
+	"errorAt": 1797024083552
 }

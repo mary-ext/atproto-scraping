@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.charlws.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.5046",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.charlws.com"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796933224897
+	"errorAt": null
 }

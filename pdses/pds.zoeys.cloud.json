@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.zoeys.cloud/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793159859555,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.zoeys.cloud"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793159859555,
+	"errorAt": null
 }

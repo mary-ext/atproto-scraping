@@ -1,12 +1,12 @@
 {
 	"url": "https://at.hanna.lol/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "cocoon v0.15-0-gec9eb18",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795239421687,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.hanna.lol"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795239421687,
+	"errorAt": 1797024083552
 }

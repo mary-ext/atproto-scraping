@@ -1,12 +1,12 @@
 {
 	"url": "https://minastas.social/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "offline",
+	"version": "tranquil 0.6.7",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789009412454,
-	"errorAt": null,
 	"availableUserDomains": [
 		"minastas.social"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1789009412454,
+	"errorAt": null
 }

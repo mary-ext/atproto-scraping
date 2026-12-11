@@ -1,7 +1,7 @@
 {
 	"url": "https://bsky.spencerboucher.com/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

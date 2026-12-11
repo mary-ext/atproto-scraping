@@ -1,11 +1,11 @@
 {
 	"url": "https://test.dholms.xyz/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.0-beta",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".test.dholms.xyz"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1797024083552
 }

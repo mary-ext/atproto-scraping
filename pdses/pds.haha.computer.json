@@ -1,9 +1,9 @@
 {
 	"url": "https://pds.haha.computer/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "at-ground-up",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793159859555,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1797024083552
 }

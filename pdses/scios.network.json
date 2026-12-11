@@ -1,12 +1,12 @@
 {
 	"url": "https://scios.network/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1780188544584,
-	"errorAt": null,
 	"availableUserDomains": [
 		".scios.network"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1780188544584,
+	"errorAt": 1797024083552
 }

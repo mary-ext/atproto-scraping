@@ -1,0 +1,15 @@
+{
+	"url": "https://etna.pyroclastic.cloud/",
+	"status": "online",
+	"firstSeenAt": 1797024083552,
+	"errorAt": null,
+	"version": null,
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		".atproto.camp",
+		".dads.lol",
+		".dids.lol",
+		".thegem.city"
+	],
+	"relayStatus": "active"
+}

@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.fifo-f.eu/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.fifo-f.eu"
 	],
 	"firstSeenAt": 1783565137684,
-	"errorAt": 1796745103113
+	"errorAt": null
 }

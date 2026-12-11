@@ -1,12 +1,12 @@
 {
 	"url": "https://camsmith.dev/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".camsmith.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

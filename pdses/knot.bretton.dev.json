@@ -1,7 +1,8 @@
 {
 	"url": "https://knot.bretton.dev/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1796933224897,
-	"errorAt": 1796933224897,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "knot 1.20.1"
 }

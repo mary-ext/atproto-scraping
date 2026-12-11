@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.92-6-12-197.sslip.io/",
-	"status": "online",
-	"firstSeenAt": 1796840468983,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.92-6-12-197.sslip.io"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796840468983,
+	"errorAt": 1797024083552
 }

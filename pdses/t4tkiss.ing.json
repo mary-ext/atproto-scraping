@@ -1,10 +1,9 @@
 {
 	"url": "https://t4tkiss.ing/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".frotting.party",
 		".mutt.toys",
@@ -12,5 +11,6 @@
 		".t4tkiss.ing",
 		".tgirlskiss.ing"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -1,7 +1,7 @@
 {
 	"url": "https://yyj.whims.io/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

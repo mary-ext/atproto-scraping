@@ -1,12 +1,12 @@
 {
 	"url": "https://dariusradius.com/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "offline",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1788317438219,
-	"errorAt": null,
 	"availableUserDomains": [
 		".dariusradius.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1788317438219,
+	"errorAt": null
 }

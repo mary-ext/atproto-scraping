@@ -1,11 +1,11 @@
 {
 	"url": "https://pds-gl3tv4i4.bluetide.space/",
-	"status": "online",
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "banned",
 	"version": null,
 	"availableUserDomains": [
 		"bluetide.space"
 	],
-	"relayStatus": "banned"
+	"firstSeenAt": 1796241748173,
+	"errorAt": 1797024083552
 }

@@ -2,10 +2,10 @@
 	"url": "https://atproto.funnydragons.lol/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "tranquil 0.9.1",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"drac.gay"
+		".drac.gay"
 	],
 	"firstSeenAt": 1779410737512,
 	"errorAt": null

@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.92-6-12-197.sslip.io/",
-	"status": "online",
+	"status": "offline",
+	"version": "knot 1.20.1",
 	"firstSeenAt": 1796840468983,
-	"errorAt": null,
-	"version": "knot 1.20.1"
+	"errorAt": 1797024083552
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.tainton.uk/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.tainton.uk"
 	],
 	"firstSeenAt": 1776299762045,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

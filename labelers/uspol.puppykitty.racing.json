@@ -1,8 +1,8 @@
 {
 	"url": "https://uspol.puppykitty.racing/",
 	"did": "did:plc:xwq5acimyyzd5pv4iklkez5a",
-	"status": "online",
+	"status": "offline",
+	"version": null,
 	"firstSeenAt": 1793855079349,
-	"errorAt": null,
-	"version": null
+	"errorAt": 1797024083552
 }

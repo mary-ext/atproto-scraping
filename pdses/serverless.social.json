@@ -1,6 +1,6 @@
 {
 	"url": "https://serverless.social/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": null,
 	"inviteCodeRequired": false,
@@ -8,5 +8,5 @@
 		".serverless.social"
 	],
 	"firstSeenAt": 1779065074214,
-	"errorAt": null
+	"errorAt": 1797024083552
 }

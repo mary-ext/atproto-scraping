@@ -1,11 +1,12 @@
 {
 	"url": "https://y.panzergeist.net/",
 	"status": "online",
+	"relayStatus": "active",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".y.panzergeist.net"
 	],
 	"firstSeenAt": 1796933224897,
 	"errorAt": null,
-	"relayStatus": "active"
+	"version": "0.4.81"
 }

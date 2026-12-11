@@ -1,6 +1,6 @@
 {
 	"url": "https://boletus.us-west.host.bsky.network/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "git-fe4a2fe",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.social"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1797024083552
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.pratikhingorani.com/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792811732742,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pratikhingorani.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1792811732742,
+	"errorAt": null
 }

@@ -2,7 +2,7 @@
 	"url": "https://pds.xylight.dev/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": null,
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.xylight.dev"

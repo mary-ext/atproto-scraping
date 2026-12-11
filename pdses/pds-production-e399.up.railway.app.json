@@ -1,11 +1,11 @@
 {
 	"url": "https://pds-production-e399.up.railway.app/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.5.7",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786152073309,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds-production-e399.up.railway.app"
-	]
+	],
+	"firstSeenAt": 1786152073309,
+	"errorAt": 1797024083552
 }

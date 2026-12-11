@@ -1,9 +1,9 @@
 {
 	"did": "did:web:did-atproto.thebutlah.com",
-	"status": "online",
+	"status": "offline",
 	"hash": "GmnZzt9njrB1UCjbrM4qU0R3KxpLTIFQSQZ90DUqoBk",
 	"pds": "https://bs.oomfie.space/",
 	"labeler": null,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1797024083552
 }

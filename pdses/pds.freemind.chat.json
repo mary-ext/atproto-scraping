@@ -1,11 +1,12 @@
 {
 	"url": "https://pds.freemind.chat/",
 	"status": "online",
-	"firstSeenAt": 1796840468983,
-	"errorAt": null,
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.freemind.chat"
-	]
+	],
+	"firstSeenAt": 1796840468983,
+	"errorAt": null,
+	"relayStatus": "active"
 }

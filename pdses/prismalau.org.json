@@ -1,12 +1,12 @@
 {
 	"url": "https://prismalau.org/",
 	"status": "online",
-	"version": "0.4.193",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".prismalau.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.protoimsg.app/",
 	"status": "online",
-	"version": "0.4.221",
+	"relayStatus": "active",
+	"version": "0.4.6006",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".protoimsg.app"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

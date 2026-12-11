@@ -1,13 +1,13 @@
 {
 	"url": "https://margin.cafe/",
 	"status": "online",
-	"version": "tranquil 0.7.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".margin.cafe",
 		".silly.best"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

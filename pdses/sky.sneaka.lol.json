@@ -1,6 +1,6 @@
 {
 	"url": "https://sky.sneaka.lol/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.5.60",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".sky.sneaka.lol"
 	],
 	"firstSeenAt": 1794897029979,
-	"errorAt": 1796933224897
+	"errorAt": null
 }

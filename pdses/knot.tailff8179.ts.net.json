@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.tailff8179.ts.net/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1795930558454,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1797024083552
 }

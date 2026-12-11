@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.corvidiot.com/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".corvidiot.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

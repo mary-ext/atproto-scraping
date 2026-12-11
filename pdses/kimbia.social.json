@@ -1,12 +1,12 @@
 {
 	"url": "https://kimbia.social/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "active",
+	"version": "0.6.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1778373734747,
-	"errorAt": null,
 	"availableUserDomains": [
 		".kimbia.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1778373734747,
+	"errorAt": null
 }

@@ -2,7 +2,7 @@
 	"url": "https://knot.bas.sh/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": "knot 1.20.1",
+	"version": "knot 1.20.2",
 	"firstSeenAt": 1793334064370,
 	"errorAt": null
 }
