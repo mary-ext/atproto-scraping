@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.vanhouzen.me/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787101476020,
-	"errorAt": null,
 	"availableUserDomains": [
-		"vanhouzen.me"
+		".vanhouzen.me"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1787101476020,
+	"errorAt": null
 }

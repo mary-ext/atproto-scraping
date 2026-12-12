@@ -1,12 +1,12 @@
 {
 	"url": "https://pds-test.keithhacks.cyou/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.169",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds-test.keithhacks.cyou"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

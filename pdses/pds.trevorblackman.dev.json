@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.trevorblackman.dev/",
 	"status": "online",
-	"version": "0.4.5065",
+	"relayStatus": "offline",
+	"version": "0.4.5069",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1784340715391,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.trevorblackman.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1784340715391,
+	"errorAt": null
 }

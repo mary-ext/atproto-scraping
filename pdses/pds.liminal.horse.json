@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.liminal.horse/",
+	"status": "online",
+	"version": "0.5.32",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".liminal.horse"
+	],
+	"firstSeenAt": 1797105738323,
+	"errorAt": null,
+	"relayStatus": "offline"
+}

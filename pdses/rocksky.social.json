@@ -1,6 +1,6 @@
 {
 	"url": "https://rocksky.social/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.1.0",
 	"inviteCodeRequired": false,
@@ -8,5 +8,5 @@
 		".rocksky.social"
 	],
 	"firstSeenAt": 1790566638876,
-	"errorAt": 1797024083552
+	"errorAt": null
 }

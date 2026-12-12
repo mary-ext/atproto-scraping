@@ -1,7 +1,12 @@
 {
 	"url": "https://pds.kinmokusei-florist.bid/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1797024083552,
-	"errorAt": 1797024083552,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "0.4.5051",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".kinmokusei-florist.bid"
+	]
 }

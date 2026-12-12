@@ -1,12 +1,12 @@
 {
 	"url": "https://artificial-ryan.us/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1788060979455,
-	"errorAt": null,
 	"availableUserDomains": [
 		".artificial-ryan.us"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1788060979455,
+	"errorAt": 1797105738323
 }

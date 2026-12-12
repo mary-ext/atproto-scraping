@@ -1,6 +1,8 @@
 {
 	"url": "https://knot.samclemente.me/",
-	"status": "unreachable",
+	"status": "online",
 	"firstSeenAt": 1797024083552,
-	"errorAt": 1797024083552
+	"errorAt": null,
+	"version": "knot 1.20.1",
+	"relayStatus": "active"
 }

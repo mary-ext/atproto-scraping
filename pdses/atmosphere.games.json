@@ -1,12 +1,12 @@
 {
 	"url": "https://atmosphere.games/",
 	"status": "online",
-	"version": "0.4.5046",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1776731696011,
-	"errorAt": null,
 	"availableUserDomains": [
 		".atmosphere.games"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1776731696011,
+	"errorAt": null
 }

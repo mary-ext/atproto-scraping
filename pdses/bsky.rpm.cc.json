@@ -2,11 +2,11 @@
 	"url": "https://bsky.rpm.cc/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.5051",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.rpm.cc"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

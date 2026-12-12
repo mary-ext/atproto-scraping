@@ -1,12 +1,12 @@
 {
 	"url": "https://vicky.rs/",
 	"status": "online",
-	"version": null,
+	"relayStatus": "offline",
+	"version": "0.4.74",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".vicky.rs"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

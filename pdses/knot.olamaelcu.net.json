@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.olamaelcu.net/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1795761714754,
-	"errorAt": null,
-	"relayStatus": "idle"
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://tranquil.anna.lgbt/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791346621701,
-	"errorAt": null,
 	"availableUserDomains": [
 		"tranquil.anna.lgbt"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1791346621701,
+	"errorAt": null
 }

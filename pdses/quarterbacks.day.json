@@ -1,12 +1,12 @@
 {
 	"url": "https://quarterbacks.day/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1781139050507,
-	"errorAt": null,
 	"availableUserDomains": [
 		".quarterbacks.day"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1781139050507,
+	"errorAt": null
 }

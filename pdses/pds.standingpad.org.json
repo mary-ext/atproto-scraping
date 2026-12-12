@@ -1,9 +1,12 @@
 {
 	"url": "https://pds.standingpad.org/",
-	"status": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1784428135598,
-	"errorAt": 1796389564442,
-	"relayStatus": "active"
+	"errorAt": null,
+	"availableUserDomains": [
+		".pds.standingpad.org"
+	]
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.hazeleaf.nya.je/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794199131147,
-	"errorAt": null,
 	"availableUserDomains": [
-		"pds.hazeleaf.nya.je"
+		".pds.hazeleaf.nya.je"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794199131147,
+	"errorAt": null
 }

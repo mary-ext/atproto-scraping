@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.yuki46.net/",
+	"status": "online",
+	"firstSeenAt": 1797105738323,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".yuki46.net"
+	],
+	"relayStatus": "active"
+}

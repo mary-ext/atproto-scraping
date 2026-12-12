@@ -1,12 +1,12 @@
 {
 	"url": "https://at.hackpgh.org/",
-	"status": "offline",
-	"relayStatus": "active",
-	"version": "tranquil 0.7.1",
+	"status": "online",
+	"relayStatus": "offline",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"at.hackpgh.org"
+		".at.hackpgh.org"
 	],
 	"firstSeenAt": 1785896019924,
-	"errorAt": 1797024083552
+	"errorAt": null
 }

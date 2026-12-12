@@ -1,0 +1,11 @@
+{
+	"url": "https://bsky.axigent.net/",
+	"status": "online",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bsky.axigent.net"
+	],
+	"firstSeenAt": 1797105738323,
+	"errorAt": null,
+	"relayStatus": "active"
+}

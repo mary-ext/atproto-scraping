@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.nomath.org/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "knot 1.20.0",
 	"firstSeenAt": 1794199131147,
-	"errorAt": null,
-	"relayStatus": "offline"
+	"errorAt": 1797105738323
 }

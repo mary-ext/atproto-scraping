@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.tatrasky.sk/",
-	"status": "offline",
-	"relayStatus": "active",
+	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.6.6",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".tsky.sk"
 	],
 	"firstSeenAt": 1792984264159,
-	"errorAt": 1797024083552
+	"errorAt": null
 }

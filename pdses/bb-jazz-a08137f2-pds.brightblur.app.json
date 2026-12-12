@@ -1,6 +1,6 @@
 {
 	"url": "https://bb-jazz-a08137f2-pds.brightblur.app/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": null,
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".brightblur.app"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": 1797024083552
+	"errorAt": null
 }

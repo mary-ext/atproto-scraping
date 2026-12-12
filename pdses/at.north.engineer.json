@@ -1,12 +1,12 @@
 {
 	"url": "https://at.north.engineer/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793419223655,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.north.engineer"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793419223655,
+	"errorAt": 1797105738323
 }

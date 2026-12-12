@@ -1,9 +1,9 @@
 {
 	"url": "https://pds.aicensus.co/",
 	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1794199131147,
-	"errorAt": 1795931380145,
-	"relayStatus": "offline"
+	"errorAt": 1797105738323
 }

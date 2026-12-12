@@ -1,10 +1,10 @@
 {
 	"url": "https://staff-pds-staging.up.railway.app/",
-	"status": "offline",
+	"status": "online",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".staff-pds-staging.up.railway.app"
 	],
 	"firstSeenAt": 1789356055434,
-	"errorAt": 1797024083552
+	"errorAt": null
 }

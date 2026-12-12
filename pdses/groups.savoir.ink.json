@@ -1,11 +1,11 @@
 {
 	"url": "https://groups.savoir.ink/",
 	"status": "online",
-	"firstSeenAt": 1797024083552,
-	"errorAt": null,
 	"version": "0.14.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		".team.savoir.ink"
-	]
+		".group.savoir.ink"
+	],
+	"firstSeenAt": 1797024083552,
+	"errorAt": null
 }

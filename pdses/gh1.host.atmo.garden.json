@@ -3,7 +3,7 @@
 	"status": "online",
 	"relayStatus": "active",
 	"version": "0.15.0",
-	"inviteCodeRequired": true,
+	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".atmo.garden"
 	],

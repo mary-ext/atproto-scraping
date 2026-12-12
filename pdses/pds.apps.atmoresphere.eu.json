@@ -1,0 +1,11 @@
+{
+	"url": "https://pds.apps.atmoresphere.eu/",
+	"status": "online",
+	"firstSeenAt": 1797105738323,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".atmoresphere.eu"
+	]
+}

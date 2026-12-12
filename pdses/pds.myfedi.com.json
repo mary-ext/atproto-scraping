@@ -1,10 +1,9 @@
 {
 	"url": "https://pds.myfedi.com/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.5069",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795589893495,
-	"errorAt": null,
 	"availableUserDomains": [
 		".hell.cloud",
 		".myfedi.app",
@@ -18,5 +17,6 @@
 		".myfedi.store",
 		".myfedi.vip"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795589893495,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://tolerance.group/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5046",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1776040409244,
-	"errorAt": null,
 	"availableUserDomains": [
 		".tolerance.group"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1776040409244,
+	"errorAt": null
 }

@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.machimself.eu/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"availableUserDomains": [
 		".machimself.eu",
 		".pds.machimself.eu"
-	]
+	],
+	"firstSeenAt": 1796134463114,
+	"errorAt": 1797105738323
 }

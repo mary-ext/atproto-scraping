@@ -2,7 +2,7 @@
 	"url": "https://babu.dev/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "v0.1.16-40052856",
+	"version": "v0.1.16-f80ec9fc",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".babu.dev"

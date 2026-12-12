@@ -1,12 +1,12 @@
 {
 	"url": "https://omnsft.eu/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "idle",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1788317438219,
-	"errorAt": null,
 	"availableUserDomains": [
-		"omnsft.eu"
+		".omnsft.eu"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1788317438219,
+	"errorAt": null
 }

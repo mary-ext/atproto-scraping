@@ -1,12 +1,12 @@
 {
 	"url": "https://sup39.dev/",
 	"status": "online",
-	"version": "0.4.219",
+	"relayStatus": "active",
+	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".sup39.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

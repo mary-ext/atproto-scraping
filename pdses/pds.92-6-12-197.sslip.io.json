@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.92-6-12-197.sslip.io/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.92-6-12-197.sslip.io"
 	],
 	"firstSeenAt": 1796840468983,
-	"errorAt": 1797024083552
+	"errorAt": null
 }

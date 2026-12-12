@@ -1,6 +1,6 @@
 {
 	"url": "https://75-119-145-29.sslip.io/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".75-119-145-29.sslip.io"
 	],
 	"firstSeenAt": 1784255210476,
-	"errorAt": 1797024083552
+	"errorAt": null
 }

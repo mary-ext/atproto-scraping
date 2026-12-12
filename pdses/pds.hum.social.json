@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.hum.social/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"availableUserDomains": [
 		".hum.social"
-	]
+	],
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

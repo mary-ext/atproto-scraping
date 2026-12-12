@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.boltless.me/",
+	"status": "online",
+	"firstSeenAt": 1797105738323,
+	"errorAt": null,
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.boltless.me"
+	],
+	"relayStatus": "idle"
+}

@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.notsobad.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".notsobad.dev"
 	],
 	"firstSeenAt": 1796840468983,
-	"errorAt": 1797024083552
+	"errorAt": null
 }

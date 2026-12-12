@@ -1,8 +1,8 @@
 {
 	"url": "https://fanworkslabeler.fujocoded.com/",
 	"did": "did:plc:kfs6qq5alv3klxr32zkmxbnv",
-	"status": "offline",
+	"status": "online",
 	"version": null,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797024083552
+	"errorAt": null
 }

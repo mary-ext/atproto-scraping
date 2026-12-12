@@ -1,0 +1,12 @@
+{
+	"url": "https://at.hunter.camera/",
+	"status": "online",
+	"firstSeenAt": 1797105738323,
+	"errorAt": null,
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".at.hunter.camera"
+	],
+	"relayStatus": "active"
+}

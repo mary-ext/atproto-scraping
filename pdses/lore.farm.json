@@ -1,12 +1,12 @@
 {
 	"url": "https://lore.farm/",
 	"status": "online",
-	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": null,
+	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".lore.farm"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

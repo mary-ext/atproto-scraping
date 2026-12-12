@@ -1,12 +1,12 @@
 {
 	"url": "https://weslandia.ca/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791262250476,
-	"errorAt": null,
 	"availableUserDomains": [
 		".weslandia.ca"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1791262250476,
+	"errorAt": null
 }

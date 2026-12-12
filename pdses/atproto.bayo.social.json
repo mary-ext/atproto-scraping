@@ -1,6 +1,6 @@
 {
 	"url": "https://atproto.bayo.social/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".atproto.bayo.social"
 	],
 	"firstSeenAt": 1789268854801,
-	"errorAt": 1797024083552
+	"errorAt": null
 }

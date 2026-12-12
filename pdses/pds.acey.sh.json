@@ -5,7 +5,7 @@
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		".pds.acey.sh"
+		".acey.sh"
 	],
 	"firstSeenAt": 1783995155094,
 	"errorAt": null

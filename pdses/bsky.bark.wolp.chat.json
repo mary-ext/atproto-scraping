@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.bark.wolp.chat/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.5069",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.bark.wolp.chat"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797024083552
+	"errorAt": null
 }
