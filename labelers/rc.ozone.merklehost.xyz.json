@@ -1,8 +1,8 @@
 {
 	"url": "https://rc.ozone.merklehost.xyz/",
 	"did": "did:plc:vfibt4bgozsdx6rnnnpha3x7",
-	"status": "offline",
+	"status": "online",
 	"version": "0.1.167",
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797105738323
+	"errorAt": null
 }

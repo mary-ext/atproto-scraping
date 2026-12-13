@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.tijs.org/",
+	"status": "online",
+	"firstSeenAt": 1797190172270,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.tijs.org"
+	],
+	"relayStatus": "active"
+}

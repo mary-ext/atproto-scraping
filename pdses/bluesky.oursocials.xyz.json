@@ -1,11 +1,11 @@
 {
 	"url": "https://bluesky.oursocials.xyz/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bluesky.oursocials.xyz"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1797190172270
 }

@@ -3,9 +3,10 @@
 	"status": "online",
 	"version": "matrix-appservice-atproto",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796536066507,
-	"errorAt": null,
 	"availableUserDomains": [
 		".haven.software"
-	]
+	],
+	"firstSeenAt": 1796536066507,
+	"errorAt": null,
+	"relayStatus": "active"
 }

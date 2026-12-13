@@ -1,12 +1,13 @@
 {
 	"url": "https://pds.coopsource.network/",
 	"status": "online",
-	"inviteCodeRequired": true,
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"version": null,
+	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".coopsource.network",
 		".pds.coopsource.network"
-	]
+	],
+	"firstSeenAt": 1796241748173,
+	"errorAt": null,
+	"relayStatus": "active"
 }

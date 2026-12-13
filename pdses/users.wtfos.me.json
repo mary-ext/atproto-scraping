@@ -1,0 +1,12 @@
+{
+	"url": "https://users.wtfos.me/",
+	"status": "online",
+	"firstSeenAt": 1797190172270,
+	"errorAt": null,
+	"version": "0.4.5046",
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		".wtfos.me"
+	],
+	"relayStatus": "active"
+}

@@ -1,12 +1,12 @@
 {
 	"url": "https://starpalace.us/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1783046694041,
-	"errorAt": null,
 	"availableUserDomains": [
 		".starpalace.us"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1783046694041,
+	"errorAt": null
 }

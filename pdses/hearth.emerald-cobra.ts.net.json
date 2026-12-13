@@ -1,12 +1,12 @@
 {
 	"url": "https://hearth.emerald-cobra.ts.net/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.15.0-rc.6+3521380bc1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791869242107,
-	"errorAt": null,
 	"availableUserDomains": [
 		".emerald-cobra.ts.net"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1791869242107,
+	"errorAt": 1797190172270
 }

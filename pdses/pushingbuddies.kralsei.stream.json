@@ -1,12 +1,12 @@
 {
 	"url": "https://pushingbuddies.kralsei.stream/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787274445808,
-	"errorAt": null,
 	"availableUserDomains": [
 		".kralsei.stream"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1787274445808,
+	"errorAt": 1797190172270
 }

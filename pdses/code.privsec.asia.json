@@ -1,11 +1,11 @@
 {
 	"url": "https://code.privsec.asia/",
-	"status": "online",
-	"firstSeenAt": 1796933224897,
-	"errorAt": null,
+	"status": "offline",
 	"version": "1.0.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".code.privsec.asia"
-	]
+	],
+	"firstSeenAt": 1796933224897,
+	"errorAt": 1797190172270
 }

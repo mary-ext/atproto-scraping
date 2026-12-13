@@ -1,12 +1,12 @@
 {
 	"url": "https://atprotocratespds.bringyourown.computer/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.15.0-rc.4+ts1789589576",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789615465465,
-	"errorAt": null,
 	"availableUserDomains": [
 		".atprotocratespds.bringyourown.computer"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1789615465465,
+	"errorAt": null
 }

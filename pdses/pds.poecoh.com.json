@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.poecoh.com/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794546065039,
-	"errorAt": null,
 	"availableUserDomains": [
 		"pds.poecoh.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794546065039,
+	"errorAt": 1797190172270
 }

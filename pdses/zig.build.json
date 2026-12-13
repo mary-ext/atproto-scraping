@@ -1,8 +1,8 @@
 {
 	"url": "https://zig.build/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "knot 1.2.0",
 	"firstSeenAt": 1794981198953,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1797190172270
 }

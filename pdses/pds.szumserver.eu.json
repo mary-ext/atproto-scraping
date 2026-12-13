@@ -1,11 +1,12 @@
 {
 	"url": "https://pds.szumserver.eu/",
 	"status": "online",
+	"relayStatus": "active",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.szumserver.eu"
 	],
 	"firstSeenAt": 1797105738323,
 	"errorAt": null,
-	"relayStatus": "active"
+	"version": "0.4.5051"
 }

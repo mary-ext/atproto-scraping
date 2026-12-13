@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.foxnet.systems/",
+	"status": "online",
+	"firstSeenAt": 1797190172270,
+	"errorAt": null,
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".at.foxnet.systems"
+	],
+	"relayStatus": "active"
+}

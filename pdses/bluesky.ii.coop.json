@@ -1,0 +1,12 @@
+{
+	"url": "https://bluesky.ii.coop/",
+	"status": "online",
+	"firstSeenAt": 1797190172270,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bluesky.ii.coop"
+	],
+	"relayStatus": "active"
+}

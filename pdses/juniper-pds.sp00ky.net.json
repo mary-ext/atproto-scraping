@@ -1,11 +1,11 @@
 {
 	"url": "https://juniper-pds.sp00ky.net/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.5.29",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787706480239,
-	"errorAt": null,
 	"availableUserDomains": [
 		".juniper-pds.sp00ky.net"
-	]
+	],
+	"firstSeenAt": 1787706480239,
+	"errorAt": 1797190172270
 }

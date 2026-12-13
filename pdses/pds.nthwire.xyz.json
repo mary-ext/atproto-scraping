@@ -1,11 +1,11 @@
 {
 	"url": "https://pds.nthwire.xyz/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.nthwire.xyz"
 	],
 	"firstSeenAt": 1796134463114,
-	"errorAt": 1796933224897
+	"errorAt": null
 }

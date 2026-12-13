@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.fpl.dev/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1784168643232,
-	"errorAt": null,
 	"availableUserDomains": [
 		".fpl.dev"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1784168643232,
+	"errorAt": 1797190172270
 }

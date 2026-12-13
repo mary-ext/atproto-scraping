@@ -1,8 +1,8 @@
 {
 	"url": "https://fr.knot.random.sh/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
+	"version": "knot 1.20.1",
 	"firstSeenAt": 1796659713018,
-	"errorAt": null,
-	"version": "knot 1.20.1"
+	"errorAt": 1797190172270
 }

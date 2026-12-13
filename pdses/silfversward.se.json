@@ -1,0 +1,12 @@
+{
+	"url": "https://silfversward.se/",
+	"status": "online",
+	"firstSeenAt": 1797190172270,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".silfversward.se"
+	],
+	"relayStatus": "offline"
+}

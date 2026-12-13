@@ -1,12 +1,13 @@
 {
 	"url": "https://pds.graphvision.studio/",
 	"status": "online",
-	"inviteCodeRequired": true,
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"version": null,
+	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".graphvision.studio",
 		".pds.graphvision.studio"
-	]
+	],
+	"firstSeenAt": 1796341452920,
+	"errorAt": null,
+	"relayStatus": "active"
 }

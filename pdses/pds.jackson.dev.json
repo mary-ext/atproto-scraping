@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.jackson.dev/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777682344800,
-	"errorAt": null,
 	"availableUserDomains": [
 		".jackson.dev",
 		".pds.jackson.dev"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1777682344800,
+	"errorAt": null
 }

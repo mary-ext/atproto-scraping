@@ -1,7 +1,12 @@
 {
 	"url": "https://groups.kinspaces.social/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1797105738323,
-	"errorAt": 1797105738323,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "0.15.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".groups.kinspaces.social"
+	]
 }

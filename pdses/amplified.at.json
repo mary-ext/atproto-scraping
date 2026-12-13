@@ -1,12 +1,12 @@
 {
 	"url": "https://amplified.at/",
 	"status": "online",
-	"firstSeenAt": 1797105738323,
-	"errorAt": null,
-	"version": "v0.1.16-f80ec9fc",
+	"relayStatus": "active",
+	"version": "v0.1.16-77662dad",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".amplified.at"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797105738323,
+	"errorAt": null
 }

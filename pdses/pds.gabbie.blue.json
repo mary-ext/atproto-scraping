@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.gabbie.blue/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793855079349,
-	"errorAt": null,
 	"availableUserDomains": [
 		"gabbie.blue"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793855079349,
+	"errorAt": 1797190172270
 }

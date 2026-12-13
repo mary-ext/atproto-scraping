@@ -1,6 +1,6 @@
 {
 	"url": "https://bs.nzcow.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bs.nzcow.com"
 	],
 	"firstSeenAt": 1779065074214,
-	"errorAt": 1797105738323
+	"errorAt": null
 }

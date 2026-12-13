@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.spencergilbert.dev/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787360630711,
-	"errorAt": null,
 	"availableUserDomains": [
 		".spencergilbert.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1787360630711,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.tibor.sh/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5065",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782348487260,
-	"errorAt": null,
 	"availableUserDomains": [
 		".tibor.sh"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1782348487260,
+	"errorAt": null
 }

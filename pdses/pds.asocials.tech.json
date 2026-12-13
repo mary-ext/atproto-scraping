@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.asocials.tech/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5065",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795846599821,
-	"errorAt": null,
 	"availableUserDomains": [
 		".asocials.tech"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795846599821,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://bs.978live.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794199131147,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bs.978live.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794199131147,
+	"errorAt": null
 }

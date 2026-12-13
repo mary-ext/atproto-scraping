@@ -1,12 +1,12 @@
 {
 	"url": "https://tranquil-ab5a88de.eu1.dev.box.unlimited.computer/",
 	"status": "online",
-	"firstSeenAt": 1797105738323,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		"tranquil-ab5a88de.eu1.dev.box.unlimited.computer"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797105738323,
+	"errorAt": null
 }

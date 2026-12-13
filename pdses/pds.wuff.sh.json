@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.wuff.sh/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.wuff.sh"
 	],
 	"firstSeenAt": 1795761714754,
-	"errorAt": 1797024083552
+	"errorAt": null
 }

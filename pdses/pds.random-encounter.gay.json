@@ -1,9 +1,9 @@
 {
 	"url": "https://pds.random-encounter.gay/",
 	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1782003253067,
-	"errorAt": 1796553362877,
-	"relayStatus": "active"
+	"errorAt": 1796553362877
 }

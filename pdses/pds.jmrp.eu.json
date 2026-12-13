@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.jmrp.eu/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793593429618,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.jmrp.eu"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793593429618,
+	"errorAt": 1797190172270
 }
