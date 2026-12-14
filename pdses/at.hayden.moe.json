@@ -1,12 +1,12 @@
 {
 	"url": "https://at.hayden.moe/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1775867322879,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.hayden.moe"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1775867322879,
+	"errorAt": null
 }

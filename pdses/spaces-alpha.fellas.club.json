@@ -1,12 +1,12 @@
 {
 	"url": "https://spaces-alpha.fellas.club/",
 	"status": "online",
-	"version": "0.5.32",
+	"relayStatus": "offline",
+	"version": "0.5.62",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1788317438219,
-	"errorAt": null,
 	"availableUserDomains": [
 		".fellas.club"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1788317438219,
+	"errorAt": null
 }

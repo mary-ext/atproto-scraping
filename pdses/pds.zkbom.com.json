@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.zkbom.com/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.zkbom.com"
 	],
 	"firstSeenAt": 1795930558454,
-	"errorAt": null
+	"errorAt": 1797283844163
 }

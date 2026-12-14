@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.morphism.id/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.morphism.id"
 	],
 	"firstSeenAt": 1785637969082,
-	"errorAt": null
+	"errorAt": 1797283844163
 }

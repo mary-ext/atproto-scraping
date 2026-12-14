@@ -1,11 +1,11 @@
 {
 	"url": "https://torrens.systems/",
-	"status": "online",
-	"inviteCodeRequired": false,
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
+	"status": "offline",
 	"version": null,
+	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		"torrens.systems"
-	]
+	],
+	"firstSeenAt": 1796388954861,
+	"errorAt": 1797283844163
 }

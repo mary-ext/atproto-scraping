@@ -1,12 +1,12 @@
 {
 	"url": "https://sky.agentmarts.com/",
 	"status": "online",
-	"firstSeenAt": 1796933224897,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": null,
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".sky.agentmarts.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796933224897,
+	"errorAt": null
 }

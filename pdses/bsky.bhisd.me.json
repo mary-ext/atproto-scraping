@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.bhisd.me/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785377252406,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bhisd.me"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1785377252406,
+	"errorAt": 1797283844163
 }

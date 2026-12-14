@@ -1,11 +1,11 @@
 {
 	"url": "https://bluesky-pds-mdrt.srv1843209.hstgr.cloud/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.182",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794546065039,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bluesky-pds-mdrt.srv1843209.hstgr.cloud"
-	]
+	],
+	"firstSeenAt": 1794546065039,
+	"errorAt": 1797283844163
 }

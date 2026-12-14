@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.spwrench.ca/",
 	"status": "online",
-	"version": "knot 1.20.0",
+	"relayStatus": "active",
+	"version": "knot 1.20.1",
 	"firstSeenAt": 1794546065039,
-	"errorAt": null,
-	"relayStatus": "offline"
+	"errorAt": null
 }

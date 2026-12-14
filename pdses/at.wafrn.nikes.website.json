@@ -1,12 +1,12 @@
 {
 	"url": "https://at.wafrn.nikes.website/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1783565137684,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.wafrn.nikes.website"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1783565137684,
+	"errorAt": null
 }

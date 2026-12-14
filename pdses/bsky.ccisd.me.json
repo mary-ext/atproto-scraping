@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.ccisd.me/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1784687173853,
-	"errorAt": null,
 	"availableUserDomains": [
 		".ccisd.me"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1784687173853,
+	"errorAt": 1797283844163
 }

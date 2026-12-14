@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.fpl.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".fpl.dev"
 	],
 	"firstSeenAt": 1784168643232,
-	"errorAt": 1797190172270
+	"errorAt": null
 }

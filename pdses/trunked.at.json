@@ -2,7 +2,7 @@
 	"url": "https://trunked.at/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": "v0.1.16-77662dad",
+	"version": "v0.1.16-1ad4d4f7",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".trunked.at"

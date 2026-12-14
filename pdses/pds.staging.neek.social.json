@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.staging.neek.social/",
 	"status": "online",
-	"version": "v0.15.122",
+	"version": "v0.15.128",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".staging.neek.social"

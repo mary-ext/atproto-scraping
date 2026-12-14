@@ -1,6 +1,6 @@
 {
 	"url": "https://deerhaven.io/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".deerhaven.io"
 	],
 	"firstSeenAt": 1796933224897,
-	"errorAt": 1797190172270
+	"errorAt": null
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.poecoh.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		"pds.poecoh.com"
 	],
 	"firstSeenAt": 1794546065039,
-	"errorAt": 1797190172270
+	"errorAt": null
 }

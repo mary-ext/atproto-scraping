@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.var.blue/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794290117441,
-	"errorAt": null,
 	"availableUserDomains": [
-		"smartfridge.solutions",
-		"var.blue"
+		".smartfridge.solutions",
+		".var.blue"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794290117441,
+	"errorAt": null
 }

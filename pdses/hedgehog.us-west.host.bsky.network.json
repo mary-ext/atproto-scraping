@@ -1,12 +1,12 @@
 {
 	"url": "https://hedgehog.us-west.host.bsky.network/",
 	"status": "online",
-	"version": "git-fe4a2fe",
+	"relayStatus": "idle",
+	"version": "git-545fb4d",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.test"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

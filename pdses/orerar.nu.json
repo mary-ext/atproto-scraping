@@ -1,12 +1,12 @@
 {
 	"url": "https://orerar.nu/",
 	"status": "online",
-	"firstSeenAt": 1796933224897,
-	"errorAt": null,
+	"relayStatus": "idle",
 	"version": "iamesh-pds 1.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".orerar.nu"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796933224897,
+	"errorAt": null
 }

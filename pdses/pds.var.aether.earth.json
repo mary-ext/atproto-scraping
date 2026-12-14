@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.var.aether.earth/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.204",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

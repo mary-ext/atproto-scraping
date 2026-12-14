@@ -1,7 +1,7 @@
 {
 	"url": "https://bsky.ozonize.hu/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.5.31",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

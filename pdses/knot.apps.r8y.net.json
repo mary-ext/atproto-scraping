@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.apps.r8y.net/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "knot 1.20.0",
 	"firstSeenAt": 1794199131147,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.quietharbor.bid/",
+	"status": "online",
+	"firstSeenAt": 1797283844163,
+	"errorAt": null,
+	"version": "0.4.5051",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".quietharbor.bid"
+	],
+	"relayStatus": "active"
+}

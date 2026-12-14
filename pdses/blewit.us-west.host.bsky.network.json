@@ -2,7 +2,7 @@
 	"url": "https://blewit.us-west.host.bsky.network/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "git-fe4a2fe",
+	"version": "git-545fb4d",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.social"

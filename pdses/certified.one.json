@@ -1,12 +1,12 @@
 {
 	"url": "https://certified.one/",
 	"status": "online",
-	"version": "0.5.66",
+	"relayStatus": "active",
+	"version": "0.6.6",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".certified.one"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

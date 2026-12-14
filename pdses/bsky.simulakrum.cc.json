@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.simulakrum.cc/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".simulakrum.cc"
 	],
 	"firstSeenAt": 1793855079349,
-	"errorAt": 1797105738323
+	"errorAt": null
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.sharedcomputer.network/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.15.0+4a8b9a4a94",
 	"inviteCodeRequired": true,
@@ -9,5 +9,5 @@
 		".sharedcomputer.network"
 	],
 	"firstSeenAt": 1791346621701,
-	"errorAt": 1797190172270
+	"errorAt": null
 }

@@ -1,7 +1,7 @@
 {
 	"url": "https://abnormalpds.work/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.maxisom.me/",
+	"status": "online",
+	"firstSeenAt": 1797283844163,
+	"errorAt": null,
+	"version": "0.4.5051",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.maxisom.me"
+	],
+	"relayStatus": "active"
+}

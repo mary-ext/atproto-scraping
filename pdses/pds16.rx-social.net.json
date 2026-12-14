@@ -1,0 +1,12 @@
+{
+	"url": "https://pds16.rx-social.net/",
+	"status": "online",
+	"firstSeenAt": 1797283844163,
+	"errorAt": null,
+	"version": "0.1.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".rx-social.net"
+	],
+	"relayStatus": "active"
+}

@@ -1,0 +1,12 @@
+{
+	"url": "https://inklets.art/",
+	"status": "online",
+	"firstSeenAt": 1797283844163,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".inklets.art"
+	],
+	"relayStatus": "active"
+}

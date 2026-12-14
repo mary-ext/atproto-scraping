@@ -1,0 +1,9 @@
+{
+	"did": "did:web:s.dweb.rip",
+	"status": "online",
+	"firstSeenAt": 1797283844163,
+	"errorAt": null,
+	"hash": "L7kaoG76cC4FVHZenwc57oFVEJDHTKOhrDNHlFV2o70",
+	"pds": "https://pds.rip/",
+	"labeler": null
+}

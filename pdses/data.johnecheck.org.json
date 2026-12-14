@@ -1,7 +1,7 @@
 {
 	"url": "https://data.johnecheck.org/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

@@ -1,12 +1,12 @@
 {
 	"url": "https://spaces.jaystevens.me/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.5.62",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794897029979,
-	"errorAt": null,
 	"availableUserDomains": [
 		".spaces.jaystevens.me"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794897029979,
+	"errorAt": 1797283844163
 }

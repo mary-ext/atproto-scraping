@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.agentmarts.com/",
+	"status": "online",
+	"firstSeenAt": 1797283844163,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.agentmarts.com"
+	],
+	"relayStatus": "offline"
+}

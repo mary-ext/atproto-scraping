@@ -1,12 +1,12 @@
 {
 	"url": "https://french.dog/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782175656469,
-	"errorAt": null,
 	"availableUserDomains": [
 		".french.dog"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1782175656469,
+	"errorAt": 1797283844163
 }

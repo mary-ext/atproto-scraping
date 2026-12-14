@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.ziran.space/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.5.29",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

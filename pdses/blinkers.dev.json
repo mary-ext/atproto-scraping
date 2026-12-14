@@ -1,9 +1,9 @@
 {
 	"url": "https://blinkers.dev/",
 	"status": "online",
+	"relayStatus": "offline",
+	"version": null,
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793855079349,
-	"errorAt": null,
-	"version": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

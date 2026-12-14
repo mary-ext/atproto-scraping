@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.nonetype.io/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789960676825,
-	"errorAt": null,
 	"availableUserDomains": [
 		".nonetype.io"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1789960676825,
+	"errorAt": null
 }

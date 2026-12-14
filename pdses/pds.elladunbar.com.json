@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.elladunbar.com/",
 	"status": "online",
-	"firstSeenAt": 1796933224897,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.elladunbar.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796933224897,
+	"errorAt": null
 }

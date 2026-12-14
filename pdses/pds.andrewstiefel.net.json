@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.andrewstiefel.net/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.182",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782003253067,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.andrewstiefel.net"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1782003253067,
+	"errorAt": 1797283844163
 }

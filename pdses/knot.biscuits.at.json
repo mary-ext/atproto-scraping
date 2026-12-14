@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.biscuits.at/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1794290117441,
 	"errorAt": null

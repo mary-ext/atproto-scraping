@@ -2,11 +2,11 @@
 	"url": "https://groups.kinspaces.social/",
 	"status": "online",
 	"relayStatus": "active",
-	"firstSeenAt": 1797105738323,
-	"errorAt": null,
 	"version": "0.15.0",
-	"inviteCodeRequired": true,
+	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".groups.kinspaces.social"
-	]
+	],
+	"firstSeenAt": 1797105738323,
+	"errorAt": null
 }

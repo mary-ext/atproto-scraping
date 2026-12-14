@@ -1,12 +1,12 @@
 {
 	"url": "https://nsky.it/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794981198953,
-	"errorAt": null,
 	"availableUserDomains": [
 		".nsky.it"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794981198953,
+	"errorAt": 1797283844163
 }

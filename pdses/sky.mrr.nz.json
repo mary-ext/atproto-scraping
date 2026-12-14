@@ -1,0 +1,11 @@
+{
+	"url": "https://sky.mrr.nz/",
+	"status": "online",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".sky.mrr.nz"
+	],
+	"firstSeenAt": 1797283844163,
+	"errorAt": null,
+	"relayStatus": "active"
+}

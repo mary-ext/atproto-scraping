@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.echsen.club/",
+	"status": "online",
+	"firstSeenAt": 1797283844163,
+	"errorAt": null,
+	"version": "1.5.1+0f57955",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.echsen.club"
+	],
+	"relayStatus": "active"
+}

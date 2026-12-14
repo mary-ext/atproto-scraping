@@ -1,12 +1,12 @@
 {
 	"url": "https://zerojay.com/",
-	"status": "online",
-	"relayStatus": "active",
-	"firstSeenAt": 1797024083552,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".zerojay.com"
-	]
+	],
+	"firstSeenAt": 1797024083552,
+	"errorAt": 1797283844163
 }

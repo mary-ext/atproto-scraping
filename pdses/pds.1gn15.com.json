@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.1gn15.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.1gn15.com"
 	],
 	"firstSeenAt": 1776213348046,
-	"errorAt": 1797190172270
+	"errorAt": null
 }
