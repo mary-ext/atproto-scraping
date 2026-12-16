@@ -1,9 +1,9 @@
 {
 	"url": "https://pds.mk.gg/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "cirrus 0.20.2",
 	"inviteCodeRequired": false,
 	"firstSeenAt": 1773912872947,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1797435409184
 }

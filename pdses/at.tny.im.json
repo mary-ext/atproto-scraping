@@ -1,6 +1,6 @@
 {
 	"url": "https://at.tny.im/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".at.tny.im"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797381723743
+	"errorAt": null
 }

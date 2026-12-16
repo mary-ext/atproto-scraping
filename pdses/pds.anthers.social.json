@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.anthers.social/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".anthers.social"
 	],
 	"firstSeenAt": 1796241748173,
-	"errorAt": null
+	"errorAt": 1797435409184
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.seekkey.tech/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.seekkey.tech"
 	],
 	"firstSeenAt": 1792379636938,
-	"errorAt": 1797381723743
+	"errorAt": null
 }

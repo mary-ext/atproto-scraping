@@ -1,12 +1,12 @@
 {
 	"url": "https://pds1.lilingyi-awa.top/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1780879933258,
-	"errorAt": null,
 	"availableUserDomains": [
 		".arisnet.top"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1780879933258,
+	"errorAt": null
 }

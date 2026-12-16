@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.auridh.me/",
 	"status": "unreachable",
+	"relayStatus": "offline",
 	"firstSeenAt": 1797381723743,
-	"errorAt": 1797381723743,
-	"relayStatus": "active"
+	"errorAt": 1797381723743
 }

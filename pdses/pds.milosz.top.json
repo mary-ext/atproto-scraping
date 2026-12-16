@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.milosz.top/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.milosz.top"
 	],
 	"firstSeenAt": 1795508521805,
-	"errorAt": 1797381723743
+	"errorAt": null
 }

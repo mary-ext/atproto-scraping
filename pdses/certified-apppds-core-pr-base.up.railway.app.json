@@ -2,7 +2,7 @@
 	"url": "https://certified-apppds-core-pr-base.up.railway.app/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.6.6",
+	"version": "0.7.1",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".certified-apppds-core-pr-base.up.railway.app"

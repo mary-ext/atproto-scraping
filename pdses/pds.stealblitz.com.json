@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.stealblitz.com/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.stealblitz.com"
 	],
 	"firstSeenAt": 1792897845829,
-	"errorAt": 1797283844163
+	"errorAt": null
 }

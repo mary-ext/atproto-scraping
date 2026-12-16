@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.gexiro.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.gexiro.com"
 	],
 	"firstSeenAt": 1795675784436,
-	"errorAt": 1797283844163
+	"errorAt": null
 }

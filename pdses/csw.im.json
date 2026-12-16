@@ -1,12 +1,12 @@
 {
 	"url": "https://csw.im/",
 	"status": "online",
-	"version": "tranquil 0.6.6",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782780472125,
-	"errorAt": null,
 	"availableUserDomains": [
-		"csw.im"
+		".csw.im"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1782780472125,
+	"errorAt": null
 }

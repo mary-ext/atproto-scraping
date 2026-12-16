@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.noadcoco.fr/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1781311990124,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.noadcoco.fr"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1781311990124,
+	"errorAt": null
 }

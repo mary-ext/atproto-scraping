@@ -1,12 +1,12 @@
 {
 	"url": "https://knitting.pdsaas-staging.xyz/",
 	"status": "online",
-	"version": "git-1c032c2",
+	"relayStatus": "active",
+	"version": "git-7df8e84",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".knitting.pdsaas-staging.xyz"
 	],
 	"firstSeenAt": 1797190172270,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

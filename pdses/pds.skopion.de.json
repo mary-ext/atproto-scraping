@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.skopion.de/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.skopion.de"
 	],
 	"firstSeenAt": 1795412664974,
-	"errorAt": 1797283844163
+	"errorAt": null
 }

@@ -5,7 +5,7 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		".dogpark.space"
+		".pack.dogpark.space"
 	],
 	"firstSeenAt": 1796745103113,
 	"errorAt": null

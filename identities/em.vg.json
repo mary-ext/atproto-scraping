@@ -1,9 +1,9 @@
 {
 	"did": "did:web:em.vg",
-	"status": "offline",
-	"hash": "_nWZ_0okvyGrPhNKZ1skyLRxmOQrcc-OWWa6yLvZ9-U",
+	"status": "online",
+	"hash": "5cnNwU8QLriVADviZxDGWPESgZxpHgzEDJq1jlpyWP4",
 	"pds": "https://pds.shreyanjain.net/",
 	"labeler": null,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796840468983
+	"errorAt": null
 }

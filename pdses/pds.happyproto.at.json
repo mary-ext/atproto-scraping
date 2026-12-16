@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.happyproto.at/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "1.5.1+ebc6c7404a9c31d098629af3c092cbdf0fa82dc9",
 	"inviteCodeRequired": true,
@@ -9,5 +9,5 @@
 		".hpy.camp"
 	],
 	"firstSeenAt": 1796933224897,
-	"errorAt": null
+	"errorAt": 1797435409184
 }

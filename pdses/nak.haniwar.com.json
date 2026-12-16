@@ -1,9 +1,9 @@
 {
 	"url": "https://nak.haniwar.com/",
 	"status": "online",
-	"version": "concrnt-atproto-bridge v0.0.4-dev.3+g81c66e3",
+	"relayStatus": "active",
+	"version": "concrnt-atproto-bridge v0.0.5-dev.4+g50e7c67",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792205909018,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

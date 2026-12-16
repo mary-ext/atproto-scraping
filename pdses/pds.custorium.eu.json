@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.custorium.eu/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "custorium v0.9.1-0.20261215211739-2224295b8ba2",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795239421687,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.custorium.eu"
-	]
+	],
+	"firstSeenAt": 1795239421687,
+	"errorAt": 1797435409184
 }

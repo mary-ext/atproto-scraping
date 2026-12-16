@@ -2,7 +2,7 @@
 	"url": "https://pods.farmpod.eu/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "custorium v0.9.0",
+	"version": "custorium v0.9.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pods.farmpod.eu"

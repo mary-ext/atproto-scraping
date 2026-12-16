@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.masoudmim.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785896019924,
-	"errorAt": null,
 	"availableUserDomains": [
 		".masoudmim.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1785896019924,
+	"errorAt": null
 }

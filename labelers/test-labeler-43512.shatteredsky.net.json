@@ -1,8 +1,8 @@
 {
 	"url": "https://test-labeler-43512.shatteredsky.net/",
 	"did": "did:plc:m6adptn62dcahfaq34tce3j5",
-	"status": "online",
+	"status": "offline",
 	"version": null,
 	"firstSeenAt": 1796933224897,
-	"errorAt": null
+	"errorAt": 1797435409184
 }

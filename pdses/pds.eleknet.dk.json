@@ -1,11 +1,11 @@
 {
 	"url": "https://pds.eleknet.dk/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.67",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.eleknet.dk"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797190172270
+	"errorAt": null
 }

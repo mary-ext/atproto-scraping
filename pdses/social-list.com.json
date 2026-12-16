@@ -1,12 +1,12 @@
 {
 	"url": "https://social-list.com/",
-	"status": "offline",
-	"relayStatus": "active",
+	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".social-list.com"
 	],
 	"firstSeenAt": 1796388954861,
-	"errorAt": 1797381723743
+	"errorAt": null
 }

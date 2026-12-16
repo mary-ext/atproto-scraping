@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.gear-hound.com/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1794546065039,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.gear-hound.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794546065039,
+	"errorAt": 1797435409184
 }

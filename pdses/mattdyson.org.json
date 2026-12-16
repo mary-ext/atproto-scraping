@@ -1,9 +1,9 @@
 {
 	"url": "https://mattdyson.org/",
 	"status": "offline",
+	"relayStatus": "offline",
 	"version": null,
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1796553362877,
-	"relayStatus": "active"
+	"errorAt": 1796553362877
 }

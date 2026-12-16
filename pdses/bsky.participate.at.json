@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.participate.at/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.208",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1775349077192,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.participate.at"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1775349077192,
+	"errorAt": null
 }
