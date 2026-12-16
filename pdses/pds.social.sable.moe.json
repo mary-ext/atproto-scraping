@@ -1,11 +1,11 @@
 {
 	"url": "https://pds.social.sable.moe/",
 	"status": "online",
-	"version": "cocoon v0.15.2-0-gf86d791",
+	"version": "cocoon v0.16.0-0-gad90008",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793855079349,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.social.sable.moe"
-	]
+	],
+	"firstSeenAt": 1793855079349,
+	"errorAt": null
 }

@@ -1,0 +1,12 @@
+{
+	"url": "https://bsky.africa/",
+	"status": "online",
+	"firstSeenAt": 1797381723743,
+	"errorAt": null,
+	"version": "blue-nile-pds v1.0.0",
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		"bsky.africa"
+	],
+	"relayStatus": "active"
+}

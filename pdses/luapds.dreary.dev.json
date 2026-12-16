@@ -1,0 +1,12 @@
+{
+	"url": "https://luapds.dreary.dev/",
+	"status": "online",
+	"firstSeenAt": 1797381723743,
+	"errorAt": null,
+	"version": "0.1.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".luapds.dreary.dev"
+	],
+	"relayStatus": "active"
+}

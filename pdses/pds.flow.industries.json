@@ -1,11 +1,11 @@
 {
 	"url": "https://pds.flow.industries/",
 	"status": "online",
-	"version": "0.5.66",
+	"version": "0.7.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791778716341,
-	"errorAt": null,
 	"availableUserDomains": [
 		".flow.talk"
-	]
+	],
+	"firstSeenAt": 1791778716341,
+	"errorAt": null
 }

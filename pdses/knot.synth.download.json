@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.synth.download/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "knot 1.2.0",
 	"firstSeenAt": 1793334064370,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1797381723743
 }

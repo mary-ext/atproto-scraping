@@ -1,11 +1,11 @@
 {
 	"url": "https://pds-spaces-staging.flow.industries/",
 	"status": "online",
-	"version": "0.5.60",
+	"version": "0.7.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795675784436,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds-spaces-staging.flow.industries"
-	]
+	],
+	"firstSeenAt": 1795675784436,
+	"errorAt": null
 }

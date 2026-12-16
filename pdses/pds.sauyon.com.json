@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.sauyon.com/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".sauyon.com"
 	],
 	"firstSeenAt": 1787909412523,
-	"errorAt": null
+	"errorAt": 1797381723743
 }

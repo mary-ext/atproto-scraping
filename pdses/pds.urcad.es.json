@@ -1,6 +1,7 @@
 {
 	"url": "https://pds.urcad.es/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
@@ -8,6 +9,5 @@
 		".urcad.es"
 	],
 	"firstSeenAt": 1796840468983,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

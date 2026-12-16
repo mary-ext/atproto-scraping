@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.igav.ink/",
 	"status": "online",
+	"relayStatus": "idle",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786499006861,
-	"errorAt": null,
 	"availableUserDomains": [
 		"igav.ink"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1786499006861,
+	"errorAt": null
 }

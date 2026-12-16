@@ -1,7 +1,7 @@
 {
 	"url": "https://tranquil-pds.mylogin.space/",
 	"status": "online",
-	"relayStatus": "idle",
+	"relayStatus": "active",
 	"version": "tranquil 0.8.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

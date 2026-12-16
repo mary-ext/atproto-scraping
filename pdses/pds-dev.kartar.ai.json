@@ -1,0 +1,12 @@
+{
+	"url": "https://pds-dev.kartar.ai/",
+	"status": "online",
+	"firstSeenAt": 1797381723743,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds-dev.kartar.ai"
+	],
+	"relayStatus": "active"
+}

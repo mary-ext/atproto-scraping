@@ -1,12 +1,12 @@
 {
 	"url": "https://wenzdaysparty.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".wenzdaysparty.com"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

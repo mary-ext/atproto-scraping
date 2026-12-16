@@ -2,7 +2,7 @@
 	"url": "https://pds.prefect.io/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "zds v0.27.0",
+	"version": "zds v0.29.4",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".test"

@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.morphism.id/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.morphism.id"
 	],
 	"firstSeenAt": 1785637969082,
-	"errorAt": 1797283844163
+	"errorAt": null
 }

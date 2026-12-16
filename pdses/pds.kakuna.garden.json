@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.kakuna.garden/",
+	"status": "online",
+	"firstSeenAt": 1797381723743,
+	"errorAt": null,
+	"version": "cocoon v0.1.1-0-g925ff38",
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		".lvndr.town"
+	],
+	"relayStatus": "active"
+}

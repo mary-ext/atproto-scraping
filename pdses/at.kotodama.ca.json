@@ -1,12 +1,12 @@
 {
 	"url": "https://at.kotodama.ca/",
 	"status": "online",
-	"version": "cocoon v0.15.2-0-gf86d791",
+	"relayStatus": "active",
+	"version": "cocoon v0.16.0-0-gad90008",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1783823538884,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.kotodama.ca"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1783823538884,
+	"errorAt": null
 }

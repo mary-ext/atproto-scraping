@@ -1,11 +1,11 @@
 {
 	"url": "https://apds.echsen.club/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"availableUserDomains": [
 		".apds.echsen.club"
-	]
+	],
+	"firstSeenAt": 1796388954861,
+	"errorAt": 1797381723743
 }

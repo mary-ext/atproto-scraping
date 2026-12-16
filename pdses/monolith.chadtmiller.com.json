@@ -1,12 +1,12 @@
 {
 	"url": "https://monolith.chadtmiller.com/",
 	"status": "online",
-	"version": "0.12.0",
+	"relayStatus": "active",
+	"version": "0.12.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794718032652,
-	"errorAt": null,
 	"availableUserDomains": [
 		".monolith.chadtmiller.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794718032652,
+	"errorAt": null
 }

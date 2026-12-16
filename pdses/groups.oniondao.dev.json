@@ -1,12 +1,12 @@
 {
 	"url": "https://groups.oniondao.dev/",
 	"status": "online",
+	"relayStatus": "idle",
 	"version": "0.15.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".groups.oniondao.dev"
 	],
 	"firstSeenAt": 1797283844163,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

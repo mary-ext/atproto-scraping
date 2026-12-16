@@ -2,10 +2,10 @@
 	"url": "https://blanket.exentio.sexy/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "tranquil 0.9.1",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"blanket.exentio.sexy"
+		".blanket.exentio.sexy"
 	],
 	"firstSeenAt": 1773912872947,
 	"errorAt": null

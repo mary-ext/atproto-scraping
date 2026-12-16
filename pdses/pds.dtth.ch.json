@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.dtth.ch/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "idle",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

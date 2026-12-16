@@ -1,13 +1,13 @@
 {
 	"url": "https://pds-stage.wsocial.dev/",
 	"status": "online",
-	"version": "0.5.21",
+	"relayStatus": "active",
+	"version": "0.6.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".entryway-stage.wsocial.dev",
 		".pds-stage.wsocial.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

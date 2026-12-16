@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.msx.gay/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789095540985,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.msx.gay"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1789095540985,
+	"errorAt": 1797381723743
 }

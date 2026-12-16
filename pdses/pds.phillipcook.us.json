@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.phillipcook.us/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.phillipcook.us"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795930558454,
+	"errorAt": 1797381723743
 }

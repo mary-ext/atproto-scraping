@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.spaghett.ie/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1796450336844,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1797381723743
 }

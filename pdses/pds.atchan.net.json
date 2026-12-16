@@ -2,13 +2,13 @@
 	"url": "https://pds.atchan.net/",
 	"status": "online",
 	"relayStatus": "active",
-	"firstSeenAt": 1794718032652,
-	"errorAt": null,
 	"version": "0.4.6000",
-	"inviteCodeRequired": false,
+	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".denden.at",
 		".denpa.at",
 		".pds.atchan.net"
-	]
+	],
+	"firstSeenAt": 1794718032652,
+	"errorAt": null
 }

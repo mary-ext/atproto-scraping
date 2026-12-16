@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.unravel.fyi/",
 	"status": "online",
-	"version": "0.5.37",
+	"relayStatus": "active",
+	"version": "0.7.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.unravel.fyi"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

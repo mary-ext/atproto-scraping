@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.oniondao.dev/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
-	"inviteCodeRequired": false,
+	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".oniondao.dev"
 	],
 	"firstSeenAt": 1797024083552,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

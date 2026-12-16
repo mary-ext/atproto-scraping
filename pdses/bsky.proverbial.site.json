@@ -1,0 +1,12 @@
+{
+	"url": "https://bsky.proverbial.site/",
+	"status": "online",
+	"firstSeenAt": 1797381723743,
+	"errorAt": null,
+	"version": "0.4.182",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bsky.proverbial.site"
+	],
+	"relayStatus": "active"
+}

@@ -1,11 +1,12 @@
 {
 	"url": "https://satdump.org/",
 	"status": "online",
+	"relayStatus": "active",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".satdump.org"
 	],
 	"firstSeenAt": 1797283844163,
 	"errorAt": null,
-	"relayStatus": "active"
+	"version": "0.4.74"
 }

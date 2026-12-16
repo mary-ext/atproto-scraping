@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.project-hierion.org/",
+	"status": "online",
+	"firstSeenAt": 1797381723743,
+	"errorAt": null,
+	"version": null,
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		".pds.project-hierion.org"
+	],
+	"relayStatus": "offline"
+}

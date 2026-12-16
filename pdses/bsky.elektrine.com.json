@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.elektrine.com/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.elektrine.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -1,8 +1,8 @@
 {
 	"url": "https://ozone-stage.wsocial.cloud/",
 	"did": "did:plc:6jxmrqrwl6k3wpgpezw4owwp",
-	"status": "online",
+	"status": "offline",
+	"version": null,
 	"firstSeenAt": 1788490425346,
-	"errorAt": null,
-	"version": null
+	"errorAt": 1797381723743
 }

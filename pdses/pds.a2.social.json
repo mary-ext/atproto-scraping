@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.a2.social/",
 	"status": "online",
-	"version": "0.12.0",
+	"relayStatus": "active",
+	"version": "0.12.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"availableUserDomains": [
 		".a2.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796241748173,
+	"errorAt": null
 }

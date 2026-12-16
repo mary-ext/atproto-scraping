@@ -1,6 +1,6 @@
 {
 	"url": "https://refpds.oyster.cafe/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".refpds.oyster.cafe"
 	],
 	"firstSeenAt": 1793072474529,
-	"errorAt": null
+	"errorAt": 1797381723743
 }

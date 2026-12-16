@@ -1,12 +1,13 @@
 {
 	"url": "https://atom.new.incorso.xyz/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "blue-nile-pds v1.0.0",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1785982902417,
-	"errorAt": null,
 	"availableUserDomains": [
+		".nomadlife.new.incorso.xyz",
 		"atom.new.incorso.xyz"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1785982902417,
+	"errorAt": null
 }

@@ -1,7 +1,7 @@
 {
 	"url": "https://hold.hexlab.foo/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.999",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

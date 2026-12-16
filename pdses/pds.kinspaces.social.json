@@ -1,7 +1,14 @@
 {
 	"url": "https://pds.kinspaces.social/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1797283844163,
-	"errorAt": 1797283844163,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".kinspaces.social",
+		".pds.gympiepermaculture.com.au",
+		".pds.kinspaces.social"
+	]
 }

@@ -1,7 +1,8 @@
 {
 	"url": "https://pds.tootz.uk/",
 	"status": "online",
-	"version": "0.6.4",
+	"relayStatus": "idle",
+	"version": "0.7.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".djhannahtaylor.com",
@@ -14,6 +15,5 @@
 		".tootz.uk"
 	],
 	"firstSeenAt": 1796840468983,
-	"errorAt": null,
-	"relayStatus": "idle"
+	"errorAt": null
 }

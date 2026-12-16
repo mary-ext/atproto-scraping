@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.patria.social/",
 	"status": "online",
-	"version": "0.4.5027",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1783306696221,
-	"errorAt": null,
 	"availableUserDomains": [
 		".patria.social"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1783306696221,
+	"errorAt": null
 }

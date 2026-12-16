@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.ap2.io/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789095540985,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.ap2.io"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1789095540985,
+	"errorAt": null
 }

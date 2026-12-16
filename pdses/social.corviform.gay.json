@@ -2,11 +2,11 @@
 	"url": "https://social.corviform.gay/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "tranquil 0.6.7",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"at.corviform.gay",
-		"social.corviform.gay"
+		".at.corviform.gay",
+		".social.corviform.gay"
 	],
 	"firstSeenAt": 1781139050507,
 	"errorAt": null

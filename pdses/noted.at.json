@@ -2,7 +2,7 @@
 	"url": "https://noted.at/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": "v0.1.16-1ad4d4f7",
+	"version": "v0.1.16-ded443d7",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".noted.at"

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.choyai.dev/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793767746299,
-	"errorAt": null,
 	"availableUserDomains": [
 		"pds.choyai.dev"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1793767746299,
+	"errorAt": null
 }

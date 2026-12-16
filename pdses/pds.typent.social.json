@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.typent.social/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795323737242,
-	"errorAt": null,
 	"availableUserDomains": [
 		".post.hr",
 		".typent.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795323737242,
+	"errorAt": null
 }

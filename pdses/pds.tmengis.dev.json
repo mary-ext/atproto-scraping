@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.tmengis.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.tmengis.dev"
 	],
 	"firstSeenAt": 1793855079349,
-	"errorAt": 1797283844163
+	"errorAt": null
 }

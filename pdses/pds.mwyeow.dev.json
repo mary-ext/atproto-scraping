@@ -1,0 +1,13 @@
+{
+	"url": "https://pds.mwyeow.dev/",
+	"status": "online",
+	"firstSeenAt": 1797381723743,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".oopsy.lol",
+		".pds.mwyeow.dev"
+	],
+	"relayStatus": "active"
+}

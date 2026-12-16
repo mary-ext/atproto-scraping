@@ -1,6 +1,6 @@
 {
 	"url": "https://bluesky.sopo.me/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bluesky.sopo.me"
 	],
 	"firstSeenAt": 1796134463114,
-	"errorAt": 1797283844163
+	"errorAt": null
 }

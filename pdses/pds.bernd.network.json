@@ -2,7 +2,7 @@
 	"url": "https://pds.bernd.network/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.7.0",
+	"version": "0.7.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.bernd.network"

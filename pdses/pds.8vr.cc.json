@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.8vr.cc/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "offline",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773914454970,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.8vr.cc"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773914454970,
+	"errorAt": null
 }
