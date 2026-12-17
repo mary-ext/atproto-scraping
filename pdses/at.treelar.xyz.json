@@ -1,11 +1,11 @@
 {
 	"url": "https://at.treelar.xyz/",
 	"status": "online",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.treelar.xyz"
-	]
+	],
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

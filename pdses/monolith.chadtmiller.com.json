@@ -2,7 +2,7 @@
 	"url": "https://monolith.chadtmiller.com/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.12.1",
+	"version": "0.12.2",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".monolith.chadtmiller.com"

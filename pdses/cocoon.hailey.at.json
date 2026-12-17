@@ -2,7 +2,7 @@
 	"url": "https://cocoon.hailey.at/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "cocoon v0.17.0-atmos.5-0-g76085ee",
+	"version": "cocoon v0.17.0-atmos.7-0-g288cb49",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".cocoon.hailey.at"

@@ -1,6 +1,7 @@
 {
 	"url": "https://knot.allthingsembedded.online/",
-	"status": "unreachable",
+	"status": "online",
 	"firstSeenAt": 1797190172270,
-	"errorAt": 1797190172270
+	"errorAt": null,
+	"version": "knot 1.20.0"
 }

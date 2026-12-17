@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.screwy.dev/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793855079349,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.screwy.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793855079349,
+	"errorAt": null
 }

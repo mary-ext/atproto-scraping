@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.cozysky.quest/",
 	"status": "unreachable",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"firstSeenAt": 1794804242058,
-	"errorAt": 1797381723743
+	"errorAt": 1797506067370
 }

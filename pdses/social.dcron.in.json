@@ -1,12 +1,12 @@
 {
 	"url": "https://social.dcron.in/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "offline",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1784773885207,
-	"errorAt": null,
 	"availableUserDomains": [
 		".social.dcron.in"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1784773885207,
+	"errorAt": null
 }

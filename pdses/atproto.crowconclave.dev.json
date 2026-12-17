@@ -1,6 +1,6 @@
 {
 	"url": "https://atproto.crowconclave.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".crowconclave.dev"
 	],
 	"firstSeenAt": 1778632998106,
-	"errorAt": 1797283844163
+	"errorAt": null
 }

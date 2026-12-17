@@ -1,12 +1,12 @@
 {
 	"url": "https://hold.finxol.eu/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.999",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792984264159,
-	"errorAt": null,
 	"availableUserDomains": [
 		".hold.finxol.eu"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1792984264159,
+	"errorAt": 1797506067370
 }

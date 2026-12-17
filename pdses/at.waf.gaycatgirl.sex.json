@@ -1,12 +1,12 @@
 {
 	"url": "https://at.waf.gaycatgirl.sex/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1775003559559,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.waf.gaycatgirl.sex"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1775003559559,
+	"errorAt": 1797506067370
 }

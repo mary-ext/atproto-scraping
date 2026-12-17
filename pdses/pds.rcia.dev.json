@@ -2,10 +2,10 @@
 	"url": "https://pds.rcia.dev/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "tranquil 0.8.0",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"pds.rcia.dev"
+		".pds.rcia.dev"
 	],
 	"firstSeenAt": 1793159859555,
 	"errorAt": null

@@ -1,9 +1,9 @@
 {
 	"url": "https://denken.concrnt.net/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "concrnt-atproto-bridge v0.0.5-beta.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1791948648583,
-	"errorAt": 1797435409184
+	"errorAt": null
 }

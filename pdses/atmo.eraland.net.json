@@ -1,12 +1,12 @@
 {
 	"url": "https://atmo.eraland.net/",
 	"status": "online",
-	"version": "0.4.5069",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782521196354,
-	"errorAt": null,
 	"availableUserDomains": [
 		".atmo.eraland.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1782521196354,
+	"errorAt": null
 }

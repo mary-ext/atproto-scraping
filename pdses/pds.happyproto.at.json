@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.happyproto.at/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
-	"version": "1.5.1+ebc6c7404a9c31d098629af3c092cbdf0fa82dc9",
+	"version": "1.5.1+bbb1cc0c85eaa805fc283274d5f2957d0b15b37c",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".groups.hpy.camp",
 		".hpy.camp"
 	],
 	"firstSeenAt": 1796933224897,
-	"errorAt": 1797435409184
+	"errorAt": null
 }

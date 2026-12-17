@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.australian-pharmacognosy.org/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.australian-pharmacognosy.org"
 	],
 	"firstSeenAt": 1790655140612,
-	"errorAt": null
+	"errorAt": 1797506067370
 }

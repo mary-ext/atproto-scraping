@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.bomb.sh/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "offline",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1783392736285,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bomb.sh"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1783392736285,
+	"errorAt": null
 }

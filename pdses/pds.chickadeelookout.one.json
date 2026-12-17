@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.chickadeelookout.one/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1781225637400,
-	"errorAt": null,
 	"availableUserDomains": [
-		"pds.chickadeelookout.one"
+		".pds.chickadeelookout.one"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1781225637400,
+	"errorAt": null
 }

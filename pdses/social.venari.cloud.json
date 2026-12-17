@@ -1,8 +1,8 @@
 {
 	"url": "https://social.venari.cloud/",
 	"status": "online",
-	"relayStatus": "active",
-	"version": "0.4.5069",
+	"relayStatus": "offline",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".social.venari.cloud"

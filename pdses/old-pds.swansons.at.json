@@ -1,12 +1,12 @@
 {
 	"url": "https://old-pds.swansons.at/",
-	"status": "online",
-	"firstSeenAt": 1797381723743,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".old-pds.swansons.at"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797381723743,
+	"errorAt": 1797506067370
 }

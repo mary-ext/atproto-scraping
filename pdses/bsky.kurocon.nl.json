@@ -1,14 +1,14 @@
 {
 	"url": "https://bsky.kurocon.nl/",
 	"status": "online",
-	"version": "0.4.5069",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.kurocon.nl",
 		".kurocon.nl",
 		".sha1.nl"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

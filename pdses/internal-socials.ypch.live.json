@@ -1,11 +1,11 @@
 {
 	"url": "https://internal-socials.ypch.live/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.208",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1775262455079,
-	"errorAt": null,
 	"availableUserDomains": [
 		".internal-socials.ypch.live"
-	]
+	],
+	"firstSeenAt": 1775262455079,
+	"errorAt": 1797506067370
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://at.mint.lgbt/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".at.mint.lgbt"
 	],
 	"firstSeenAt": 1795239421687,
-	"errorAt": null
+	"errorAt": 1797506067370
 }

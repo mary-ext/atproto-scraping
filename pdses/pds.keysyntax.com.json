@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.keysyntax.com/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1781830715691,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.keysyntax.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1781830715691,
+	"errorAt": 1797506067370
 }

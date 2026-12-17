@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.shendai.fr/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "idle",
 	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

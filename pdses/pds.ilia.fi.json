@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.ilia.fi/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1784860073638,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.ilia.fi"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1784860073638,
+	"errorAt": null
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.gear-hound.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": false,
@@ -8,5 +8,5 @@
 		".bsky.gear-hound.com"
 	],
 	"firstSeenAt": 1794546065039,
-	"errorAt": 1797435409184
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://social.eginfracloud.uk/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785465325585,
-	"errorAt": null,
 	"availableUserDomains": [
 		".eginfracloud.uk"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1785465325585,
+	"errorAt": null
 }

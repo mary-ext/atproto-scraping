@@ -1,10 +1,9 @@
 {
 	"url": "https://blacksky.app/",
 	"status": "online",
-	"version": "1.15.3",
+	"relayStatus": "active",
+	"version": "1.16.0",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".acorn.place",
 		".afrolatinsky.app",
@@ -13,5 +12,6 @@
 		".latinsky.app",
 		".myatproto.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

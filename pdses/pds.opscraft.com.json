@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.opscraft.com/",
 	"status": "online",
-	"firstSeenAt": 1797105738323,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bainter.ing",
 		".opscraft.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797105738323,
+	"errorAt": null
 }

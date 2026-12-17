@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.chive.pub/",
+	"status": "online",
+	"firstSeenAt": 1797506067370,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.chive.pub"
+	],
+	"relayStatus": "active"
+}

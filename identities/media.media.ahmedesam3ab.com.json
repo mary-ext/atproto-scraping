@@ -1,9 +1,9 @@
 {
 	"did": "did:web:media.media.ahmedesam3ab.com",
-	"status": "online",
-	"firstSeenAt": 1796840468983,
-	"errorAt": null,
+	"status": "offline",
 	"hash": "iKbfhAfjJoLvSGwjGeJMTbYMg1T1Tay1xPenOct_kUI",
 	"pds": "https://pds2.social.clipsymphony.com/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796840468983,
+	"errorAt": 1797506067370
 }

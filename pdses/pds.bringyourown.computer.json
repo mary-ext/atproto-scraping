@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.bringyourown.computer/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bringyourown.computer"
 	],
 	"firstSeenAt": 1787909412523,
-	"errorAt": 1797435409184
+	"errorAt": null
 }

@@ -1,11 +1,11 @@
 {
 	"url": "https://at.yourdevocean.com/",
 	"status": "online",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1776990996363,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.yourdevocean.com"
-	]
+	],
+	"firstSeenAt": 1776990996363,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://tranquil.8bitsqu.id/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "idle",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786928731884,
-	"errorAt": null,
 	"availableUserDomains": [
-		"tranquil.8bitsqu.id"
+		".tranquil.8bitsqu.id"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1786928731884,
+	"errorAt": null
 }

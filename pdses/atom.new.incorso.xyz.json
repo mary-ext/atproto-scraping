@@ -3,7 +3,7 @@
 	"status": "online",
 	"relayStatus": "active",
 	"version": "blue-nile-pds v1.0.0",
-	"inviteCodeRequired": false,
+	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".nomadlife.new.incorso.xyz",
 		"atom.new.incorso.xyz"

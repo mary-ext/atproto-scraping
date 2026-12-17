@@ -1,7 +1,7 @@
 {
 	"url": "https://beagaydocrim.es/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

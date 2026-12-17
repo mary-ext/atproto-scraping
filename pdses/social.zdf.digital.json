@@ -1,0 +1,12 @@
+{
+	"url": "https://social.zdf.digital/",
+	"status": "online",
+	"firstSeenAt": 1797506067370,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".social.zdf.digital"
+	],
+	"relayStatus": "active"
+}

@@ -2,5 +2,6 @@
 	"url": "https://159-203-77-220.sslip.io/",
 	"status": "unreachable",
 	"firstSeenAt": 1797435409184,
-	"errorAt": 1797435409184
+	"errorAt": 1797435409184,
+	"relayStatus": "offline"
 }

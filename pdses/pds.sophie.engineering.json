@@ -2,7 +2,7 @@
 	"url": "https://pds.sophie.engineering/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.5034",
+	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.sophie.engineering"

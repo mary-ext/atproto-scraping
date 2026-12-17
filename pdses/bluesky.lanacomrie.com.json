@@ -1,11 +1,11 @@
 {
 	"url": "https://bluesky.lanacomrie.com/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bluesky.lanacomrie.com"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1797506067370
 }

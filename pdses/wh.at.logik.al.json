@@ -1,12 +1,12 @@
 {
 	"url": "https://wh.at.logik.al/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.6.7",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1779065074214,
-	"errorAt": null,
 	"availableUserDomains": [
 		"wh.at.logik.al"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1779065074214,
+	"errorAt": null
 }

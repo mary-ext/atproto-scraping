@@ -1,7 +1,8 @@
 {
 	"url": "https://nzfeed.seermoderation.com/",
 	"did": "did:plc:xtkj7rvg2gn46vo3fotbhzt6",
-	"status": "unreachable",
+	"status": "online",
 	"firstSeenAt": 1797283844163,
-	"errorAt": 1797283844163
+	"errorAt": null,
+	"version": null
 }

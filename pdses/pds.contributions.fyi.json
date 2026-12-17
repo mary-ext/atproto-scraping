@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.contributions.fyi/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794804242058,
-	"errorAt": null,
 	"availableUserDomains": [
 		".contributions.fyi"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794804242058,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.kiliantyler.com/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786069900823,
-	"errorAt": null,
 	"availableUserDomains": [
 		".kiliantyler.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1786069900823,
+	"errorAt": null
 }

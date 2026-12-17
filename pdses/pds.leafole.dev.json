@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.leafole.dev/",
+	"status": "online",
+	"firstSeenAt": 1797506067370,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.leafole.dev"
+	],
+	"relayStatus": "active"
+}

@@ -1,7 +1,12 @@
 {
 	"url": "https://pds.tombl.net/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1797435409184,
-	"errorAt": 1797435409184,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.tombl.net"
+	]
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.gknayzeh.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.gknayzeh.com"
 	],
 	"firstSeenAt": 1775349077192,
-	"errorAt": 1797435409184
+	"errorAt": null
 }

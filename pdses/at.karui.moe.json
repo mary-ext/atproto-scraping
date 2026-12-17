@@ -1,12 +1,12 @@
 {
 	"url": "https://at.karui.moe/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".at.karui.moe"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }
