@@ -1,12 +1,12 @@
 {
 	"url": "https://at.coyote.email/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1784428135598,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.coyote.email"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1784428135598,
+	"errorAt": null
 }

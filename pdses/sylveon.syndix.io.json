@@ -1,12 +1,12 @@
 {
 	"url": "https://sylveon.syndix.io/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1784081464014,
-	"errorAt": null,
 	"availableUserDomains": [
 		".sylveon.syndix.io"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1784081464014,
+	"errorAt": null
 }

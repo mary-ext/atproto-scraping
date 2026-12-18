@@ -1,12 +1,12 @@
 {
 	"url": "https://ndako.at/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791087483434,
-	"errorAt": null,
 	"availableUserDomains": [
 		".ndako.at"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1791087483434,
+	"errorAt": null
 }

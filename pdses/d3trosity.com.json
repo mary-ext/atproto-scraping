@@ -1,11 +1,11 @@
 {
 	"url": "https://d3trosity.com/",
 	"status": "online",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"availableUserDomains": [
 		".d3trosity.com"
-	]
+	],
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

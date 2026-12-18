@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.ollie.earth/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793593429618,
-	"errorAt": null,
 	"availableUserDomains": [
-		"pds.ollie.earth"
+		".pds.ollie.earth"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793593429618,
+	"errorAt": null
 }

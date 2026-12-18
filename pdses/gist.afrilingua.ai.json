@@ -1,12 +1,12 @@
 {
 	"url": "https://gist.afrilingua.ai/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".gist.afrilingua.ai"
 	],
 	"firstSeenAt": 1776817899805,
-	"errorAt": 1797506067370
+	"errorAt": null
 }

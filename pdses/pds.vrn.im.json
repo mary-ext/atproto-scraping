@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.vrn.im/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.vrn.im"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797506067370
+	"errorAt": null
 }

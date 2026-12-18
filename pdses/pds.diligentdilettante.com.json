@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.diligentdilettante.com/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786238779920,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.diligentdilettante.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1786238779920,
+	"errorAt": null
 }

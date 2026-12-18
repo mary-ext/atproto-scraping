@@ -1,13 +1,13 @@
 {
 	"url": "https://offprint.social/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "offline",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1784168643232,
-	"errorAt": null,
 	"availableUserDomains": [
 		".offprint-prk0.protobase.at",
 		".offprint.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1784168643232,
+	"errorAt": null
 }

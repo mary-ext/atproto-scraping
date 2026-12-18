@@ -1,12 +1,12 @@
 {
 	"url": "https://oablglas.meynier.bzh/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".oablglas.meynier.bzh"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://dogpark.social/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1774311823079,
-	"errorAt": null,
 	"availableUserDomains": [
 		".dogpark.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1774311823079,
+	"errorAt": null
 }

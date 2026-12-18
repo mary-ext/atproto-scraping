@@ -1,12 +1,12 @@
 {
 	"url": "https://roadl.ing/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787619944731,
-	"errorAt": null,
 	"availableUserDomains": [
 		".roadl.ing"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1787619944731,
+	"errorAt": null
 }

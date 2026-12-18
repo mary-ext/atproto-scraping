@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.herve.bzh/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1780620599850,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.herve.bzh"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1780620599850,
+	"errorAt": null
 }

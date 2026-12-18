@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.tsepa.net/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1783651728603,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.tsepa.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1783651728603,
+	"errorAt": null
 }

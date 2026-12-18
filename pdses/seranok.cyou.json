@@ -2,7 +2,7 @@
 	"url": "https://seranok.cyou/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".seranok.cyou"

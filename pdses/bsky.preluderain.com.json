@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.preluderain.com/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793941445400,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.preluderain.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793941445400,
+	"errorAt": null
 }

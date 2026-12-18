@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.at.tt4.net/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1776558847387,
-	"errorAt": null,
 	"availableUserDomains": [
 		".account.at.tt4.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1776558847387,
+	"errorAt": null
 }

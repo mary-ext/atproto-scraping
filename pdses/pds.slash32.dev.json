@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.slash32.dev/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.slash32.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://at.death.id.au/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786585549452,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.death.id.au"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1786585549452,
+	"errorAt": null
 }

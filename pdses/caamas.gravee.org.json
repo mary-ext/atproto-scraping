@@ -1,7 +1,7 @@
 {
 	"url": "https://caamas.gravee.org/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

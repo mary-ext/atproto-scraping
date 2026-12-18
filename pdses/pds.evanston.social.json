@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.evanston.social/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791520367608,
-	"errorAt": null,
 	"availableUserDomains": [
 		".evanston.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1791520367608,
+	"errorAt": null
 }

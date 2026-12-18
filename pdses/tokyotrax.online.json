@@ -1,12 +1,12 @@
 {
 	"url": "https://tokyotrax.online/",
 	"status": "online",
-	"version": "0.4.5069",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1776299762045,
-	"errorAt": null,
 	"availableUserDomains": [
 		".tokyotrax.online"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1776299762045,
+	"errorAt": null
 }

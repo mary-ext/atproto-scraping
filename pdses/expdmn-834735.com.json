@@ -1,12 +1,12 @@
 {
 	"url": "https://expdmn-834735.com/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785809857866,
-	"errorAt": null,
 	"availableUserDomains": [
 		".expdmn-834735.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1785809857866,
+	"errorAt": null
 }

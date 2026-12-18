@@ -1,12 +1,12 @@
 {
 	"url": "https://caseyjr.micro.plumbing/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786152073309,
-	"errorAt": null,
 	"availableUserDomains": [
 		".micro.blog"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1786152073309,
+	"errorAt": null
 }

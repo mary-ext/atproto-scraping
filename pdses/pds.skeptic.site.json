@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.skeptic.site/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "offline",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782607729398,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.skeptic.site",
 		".skeptic.site"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1782607729398,
+	"errorAt": null
 }

@@ -2,7 +2,7 @@
 	"url": "https://bsky.juje.co/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.juje.co"

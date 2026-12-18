@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.stevenfan.dev/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.stevenfan.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796018886917,
+	"errorAt": null
 }

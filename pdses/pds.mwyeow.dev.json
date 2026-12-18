@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.mwyeow.dev/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -10,5 +10,5 @@
 		".pwo.lol"
 	],
 	"firstSeenAt": 1797381723743,
-	"errorAt": null
+	"errorAt": 1797590786286
 }

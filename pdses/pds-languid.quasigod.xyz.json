@@ -1,11 +1,11 @@
 {
 	"url": "https://pds-languid.quasigod.xyz/",
 	"status": "online",
-	"firstSeenAt": 1797506067370,
-	"errorAt": null,
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds-languid.quasigod.xyz"
-	]
+	],
+	"firstSeenAt": 1797506067370,
+	"errorAt": null
 }

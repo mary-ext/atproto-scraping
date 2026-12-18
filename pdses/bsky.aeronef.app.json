@@ -1,7 +1,7 @@
 {
 	"url": "https://bsky.aeronef.app/",
 	"status": "unreachable",
+	"relayStatus": "offline",
 	"firstSeenAt": 1797190172270,
-	"errorAt": 1797190172270,
-	"relayStatus": "active"
+	"errorAt": 1797190172270
 }

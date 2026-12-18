@@ -1,12 +1,12 @@
 {
 	"url": "https://at.mint.lgbt/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".at.mint.lgbt"
 	],
 	"firstSeenAt": 1795239421687,
-	"errorAt": 1797506067370
+	"errorAt": null
 }

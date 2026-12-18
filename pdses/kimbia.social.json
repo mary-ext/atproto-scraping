@@ -2,7 +2,7 @@
 	"url": "https://kimbia.social/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.6.0",
+	"version": "0.7.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".kimbia.social"

@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.del32.org/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777163773896,
-	"errorAt": null,
 	"availableUserDomains": [
 		".del32.org",
 		".pds.del32.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1777163773896,
+	"errorAt": null
 }

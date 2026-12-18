@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.v7508.eu/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777682344800,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.v7508.eu"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1777682344800,
+	"errorAt": null
 }

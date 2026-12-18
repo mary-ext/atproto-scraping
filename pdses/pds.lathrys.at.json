@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.lathrys.at/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1774744242600,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.lathrys.at"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1774744242600,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://computertouchers.fyi/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".computertouchers.fyi"
 	],
 	"firstSeenAt": 1796241748173,
-	"errorAt": 1797506067370
+	"errorAt": null
 }

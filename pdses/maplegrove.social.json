@@ -1,0 +1,12 @@
+{
+	"url": "https://maplegrove.social/",
+	"status": "online",
+	"firstSeenAt": 1797590786286,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".maplegrove.social"
+	],
+	"relayStatus": "active"
+}

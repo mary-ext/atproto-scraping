@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.ch0.dev/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792466565146,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.ch0.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1792466565146,
+	"errorAt": null
 }

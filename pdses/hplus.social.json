@@ -2,7 +2,7 @@
 	"url": "https://hplus.social/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.5.64",
+	"version": "0.7.2",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".hplus.social"

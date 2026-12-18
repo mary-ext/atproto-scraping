@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.rhyspowell.info/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792984264159,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.rhyspowell.info"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1792984264159,
+	"errorAt": null
 }

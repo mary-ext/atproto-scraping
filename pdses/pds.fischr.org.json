@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.fischr.org/",
 	"status": "online",
-	"version": "0.4.5069",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785205272583,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.fischr.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1785205272583,
+	"errorAt": null
 }

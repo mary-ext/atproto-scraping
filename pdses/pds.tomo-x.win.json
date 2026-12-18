@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.tomo-x.win/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789701025089,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.tomo-x.win"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1789701025089,
+	"errorAt": null
 }

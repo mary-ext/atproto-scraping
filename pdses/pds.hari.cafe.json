@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.hari.cafe/",
+	"status": "online",
+	"firstSeenAt": 1797590786286,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.hari.cafe"
+	],
+	"relayStatus": "offline"
+}

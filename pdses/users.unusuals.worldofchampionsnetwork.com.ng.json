@@ -1,12 +1,12 @@
 {
 	"url": "https://users.unusuals.worldofchampionsnetwork.com.ng/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1794546065039,
-	"errorAt": null,
 	"availableUserDomains": [
 		".users.unusuals.worldofchampionsnetwork.com.ng"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794546065039,
+	"errorAt": null
 }

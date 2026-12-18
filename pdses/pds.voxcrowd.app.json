@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.voxcrowd.app/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1792466565146,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.voxcrowd.app"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1792466565146,
+	"errorAt": null
 }

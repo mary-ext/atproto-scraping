@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.opnmt.net/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.5.32",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787533613154,
-	"errorAt": null,
 	"availableUserDomains": [
 		".group.opnmt.net",
 		".opnmt.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1787533613154,
+	"errorAt": 1797590786286
 }

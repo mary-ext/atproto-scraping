@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.flurry.sh/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1776126924470,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.flurry.sh"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1776126924470,
+	"errorAt": null
 }

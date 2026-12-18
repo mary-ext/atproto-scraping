@@ -1,12 +1,12 @@
 {
 	"url": "https://balasarius.co.uk/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1774571350018,
-	"errorAt": null,
 	"availableUserDomains": [
 		".balasarius.co.uk"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1774571350018,
+	"errorAt": null
 }

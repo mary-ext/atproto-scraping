@@ -1,13 +1,13 @@
 {
 	"url": "https://pdsingletary.protobase.at/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1784946385136,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pdsingletary.protobase.at",
 		".protobase.psingletary.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1784946385136,
+	"errorAt": null
 }

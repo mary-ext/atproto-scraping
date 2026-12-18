@@ -1,12 +1,12 @@
 {
 	"url": "https://bramley-lack.at/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1780448260688,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bramley-lack.at"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1780448260688,
+	"errorAt": null
 }

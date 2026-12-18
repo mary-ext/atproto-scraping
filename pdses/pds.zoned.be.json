@@ -2,11 +2,11 @@
 	"url": "https://pds.zoned.be/",
 	"status": "online",
 	"relayStatus": "active",
-	"firstSeenAt": 1797435409184,
-	"errorAt": null,
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.zoned.be"
-	]
+	],
+	"firstSeenAt": 1797435409184,
+	"errorAt": null
 }

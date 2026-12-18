@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.thewestwoods.us/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "idle",
 	"version": "tranquil 0.6.5",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

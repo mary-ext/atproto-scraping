@@ -1,12 +1,12 @@
 {
 	"url": "https://tech-sky.ca/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "idle",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"availableUserDomains": [
 		".tech-sky.ca"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

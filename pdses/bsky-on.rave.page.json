@@ -2,7 +2,7 @@
 	"url": "https://bsky-on.rave.page/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky-on.rave.page"

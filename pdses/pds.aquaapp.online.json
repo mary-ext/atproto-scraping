@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.aquaapp.online/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1790913723283,
-	"errorAt": null,
 	"availableUserDomains": [
 		".aquaapp.online"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1790913723283,
+	"errorAt": null
 }

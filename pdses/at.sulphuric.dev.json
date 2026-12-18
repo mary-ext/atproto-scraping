@@ -1,12 +1,12 @@
 {
 	"url": "https://at.sulphuric.dev/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792725691104,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.sulphuric.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1792725691104,
+	"errorAt": null
 }

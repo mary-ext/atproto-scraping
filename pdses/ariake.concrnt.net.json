@@ -1,9 +1,9 @@
 {
 	"url": "https://ariake.concrnt.net/",
 	"status": "online",
-	"version": "concrnt-atproto-bridge v0.0.4",
+	"relayStatus": "active",
+	"version": "concrnt-atproto-bridge v0.0.5",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1793072474529,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

@@ -2,7 +2,7 @@
 	"url": "https://selfhosted.social/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": null,
+	"version": "0.4.7001",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".selfhosted.social"

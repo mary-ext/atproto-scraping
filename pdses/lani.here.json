@@ -1,12 +1,12 @@
 {
 	"url": "https://lani.here/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"availableUserDomains": [
 		".lani.here"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

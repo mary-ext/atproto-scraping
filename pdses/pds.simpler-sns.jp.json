@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.simpler-sns.jp/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1788749518435,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.simpler-sns.jp"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1788749518435,
+	"errorAt": null
 }

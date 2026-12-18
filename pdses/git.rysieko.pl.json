@@ -1,7 +1,7 @@
 {
 	"url": "https://git.rysieko.pl/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "knot 1.20.2",
 	"firstSeenAt": 1793683195278,
 	"errorAt": null

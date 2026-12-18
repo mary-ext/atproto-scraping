@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.beyouraego.com/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785724480444,
-	"errorAt": null,
 	"availableUserDomains": [
 		".beyouraego.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1785724480444,
+	"errorAt": null
 }

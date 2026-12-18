@@ -1,12 +1,12 @@
 {
 	"url": "https://atpds.solar1st.xyz/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793767746299,
-	"errorAt": null,
 	"availableUserDomains": [
-		"atpds.solar1st.xyz"
+		".atpds.solar1st.xyz"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793767746299,
+	"errorAt": null
 }

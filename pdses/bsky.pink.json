@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.pink/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1778200803872,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.pink"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1778200803872,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://at.donley.io/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "offline",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.donley.io"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

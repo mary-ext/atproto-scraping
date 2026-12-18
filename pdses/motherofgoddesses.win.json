@@ -1,12 +1,12 @@
 {
 	"url": "https://motherofgoddesses.win/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1795589893495,
-	"errorAt": null,
 	"availableUserDomains": [
 		".motherofgoddesses.win"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795589893495,
+	"errorAt": null
 }

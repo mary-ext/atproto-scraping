@@ -1,12 +1,12 @@
 {
 	"url": "https://kachi.pe.kr/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794981198953,
-	"errorAt": null,
 	"availableUserDomains": [
 		".kachi.pe.kr"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794981198953,
+	"errorAt": null
 }

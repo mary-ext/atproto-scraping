@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky-pds.dextraspace.net/",
-	"status": "online",
-	"relayStatus": "offline",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky-pds.dextraspace.net"
 	],
 	"firstSeenAt": 1784515455306,
-	"errorAt": null
+	"errorAt": 1797590786286
 }

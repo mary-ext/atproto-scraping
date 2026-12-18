@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.joeth.uk/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.joeth.uk"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795930558454,
+	"errorAt": 1797590786286
 }

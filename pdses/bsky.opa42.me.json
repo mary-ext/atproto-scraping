@@ -2,7 +2,7 @@
 	"url": "https://bsky.opa42.me/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.opa42.me"

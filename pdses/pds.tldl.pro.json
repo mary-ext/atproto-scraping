@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.tldl.pro/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "offline",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1783132848295,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.tldl.pro"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1783132848295,
+	"errorAt": null
 }

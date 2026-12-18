@@ -1,11 +1,11 @@
 {
 	"url": "https://bsky.fhta.co.uk/",
 	"status": "online",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.fhta.co.uk"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

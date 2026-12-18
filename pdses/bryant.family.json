@@ -1,11 +1,11 @@
 {
 	"url": "https://bryant.family/",
 	"status": "online",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782953236069,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bryant.family"
-	]
+	],
+	"firstSeenAt": 1782953236069,
+	"errorAt": null
 }

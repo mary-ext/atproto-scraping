@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.authority-one.com/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "offline",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1781225637400,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.authority-one.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1781225637400,
+	"errorAt": null
 }

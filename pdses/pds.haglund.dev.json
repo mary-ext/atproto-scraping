@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.haglund.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
-	"version": "cocoon 505ae7e",
+	"version": "cocoon 2987091",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.haglund.dev"
 	],
 	"firstSeenAt": 1796933224897,
-	"errorAt": 1797381723743
+	"errorAt": null
 }

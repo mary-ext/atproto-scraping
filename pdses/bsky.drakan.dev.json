@@ -2,7 +2,7 @@
 	"url": "https://bsky.drakan.dev/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "cocoon v0.15.3-0-g505ae7e",
+	"version": "cocoon v0.16.0-0-gad90008",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.drakan.dev"

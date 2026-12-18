@@ -1,13 +1,13 @@
 {
 	"url": "https://dev.eu1.pwkl.social/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.5.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".dev.eu1.pwkl.social",
 		".dev.pwkl.social"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1797590786286
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://robottank.one/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "0.5.65",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795761714754,
-	"errorAt": null,
 	"availableUserDomains": [
 		".robottank.one"
-	]
+	],
+	"firstSeenAt": 1795761714754,
+	"errorAt": 1797590786286
 }

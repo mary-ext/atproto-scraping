@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.sill.social/",
 	"status": "online",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792984264159,
-	"errorAt": null,
 	"availableUserDomains": [
 		".sill-pds-vwsb.protobase.at",
 		".sill.social"
-	]
+	],
+	"firstSeenAt": 1792984264159,
+	"errorAt": null
 }

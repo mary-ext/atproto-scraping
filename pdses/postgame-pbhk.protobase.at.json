@@ -1,12 +1,12 @@
 {
 	"url": "https://postgame-pbhk.protobase.at/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793247672259,
-	"errorAt": null,
 	"availableUserDomains": [
 		".postgame.at"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793247672259,
+	"errorAt": null
 }

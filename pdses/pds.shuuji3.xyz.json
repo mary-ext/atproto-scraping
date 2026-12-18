@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.shuuji3.xyz/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

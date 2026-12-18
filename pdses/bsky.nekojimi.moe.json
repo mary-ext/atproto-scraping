@@ -1,7 +1,7 @@
 {
 	"url": "https://bsky.nekojimi.moe/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.74",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

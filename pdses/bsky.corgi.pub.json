@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.corgi.pub/",
 	"status": "online",
-	"relayStatus": "active",
-	"firstSeenAt": 1796659713018,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.corgi.pub"
-	]
+	],
+	"firstSeenAt": 1796659713018,
+	"errorAt": null
 }

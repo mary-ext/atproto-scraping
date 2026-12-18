@@ -1,12 +1,12 @@
 {
 	"url": "https://goodmkt.id/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1790306667317,
-	"errorAt": null,
 	"availableUserDomains": [
 		".goodmkt.id"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1790306667317,
+	"errorAt": null
 }

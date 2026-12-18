@@ -1,14 +1,14 @@
 {
 	"url": "https://pds.skyen.live/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1780879933258,
-	"errorAt": null,
 	"availableUserDomains": [
 		".netzgnom.de",
 		".nordra.me",
 		".skyen.live"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1780879933258,
+	"errorAt": null
 }

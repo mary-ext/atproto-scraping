@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.markstenglein.com/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "offline",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1788404077006,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.markstenglein.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1788404077006,
+	"errorAt": null
 }

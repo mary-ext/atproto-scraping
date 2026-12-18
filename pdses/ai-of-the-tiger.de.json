@@ -1,12 +1,12 @@
 {
 	"url": "https://ai-of-the-tiger.de/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1783477742007,
-	"errorAt": null,
 	"availableUserDomains": [
 		".ai-of-the-tiger.de"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1783477742007,
+	"errorAt": null
 }

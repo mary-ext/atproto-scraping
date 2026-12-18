@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.mgajdo.ch/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.mgajdo.ch"
 	],
 	"firstSeenAt": 1784428135598,
-	"errorAt": 1797506067370
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.watsonlabs.net/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785982902417,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.watsonlabs.net"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1785982902417,
+	"errorAt": null
 }

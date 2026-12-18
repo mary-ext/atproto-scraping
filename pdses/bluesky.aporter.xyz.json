@@ -1,11 +1,11 @@
 {
 	"url": "https://bluesky.aporter.xyz/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bluesky.aporter.xyz"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1797590786286
 }

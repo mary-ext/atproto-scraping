@@ -1,12 +1,12 @@
 {
 	"url": "https://deadair.cloud/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1779583557144,
-	"errorAt": null,
 	"availableUserDomains": [
 		".deadair.cloud"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1779583557144,
+	"errorAt": null
 }

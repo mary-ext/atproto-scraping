@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.techne.app/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789356055434,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.techne.app"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1789356055434,
+	"errorAt": null
 }

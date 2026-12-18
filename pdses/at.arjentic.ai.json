@@ -1,12 +1,12 @@
 {
 	"url": "https://at.arjentic.ai/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1788663288554,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.arjentic.ai"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1788663288554,
+	"errorAt": null
 }

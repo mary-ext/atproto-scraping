@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.auxel.co/",
 	"status": "online",
-	"version": "0.4.182",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1774311823079,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.auxel.co"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1774311823079,
+	"errorAt": null
 }

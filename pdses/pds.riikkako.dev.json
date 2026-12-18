@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.riikkako.dev/",
 	"status": "online",
-	"version": "0.4.5009",
-	"inviteCodeRequired": false,
-	"firstSeenAt": 1782607729398,
-	"errorAt": null,
+	"relayStatus": "active",
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.riikkako.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1782607729398,
+	"errorAt": null
 }

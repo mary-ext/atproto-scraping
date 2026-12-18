@@ -1,11 +1,11 @@
 {
 	"url": "https://at.denpa.cl/",
 	"status": "online",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1779842807296,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.denpa.cl"
-	]
+	],
+	"firstSeenAt": 1779842807296,
+	"errorAt": null
 }

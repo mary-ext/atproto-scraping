@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.christophernixon.de/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794981198953,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.christophernixon.de"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794981198953,
+	"errorAt": null
 }

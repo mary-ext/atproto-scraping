@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.someone.ky/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.someone.ky"
 	],
 	"firstSeenAt": 1777077162909,
-	"errorAt": 1797506067370
+	"errorAt": null
 }

@@ -1,15 +1,15 @@
 {
 	"url": "https://pds.flicknow.xyz/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".flicknow.xyz",
 		".labeler.flicknow.xyz",
 		".labeler.labeler.flicknow.xyz",
 		".pds.flicknow.xyz"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

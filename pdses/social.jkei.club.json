@@ -2,7 +2,7 @@
 	"url": "https://social.jkei.club/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".social.jkei.club"

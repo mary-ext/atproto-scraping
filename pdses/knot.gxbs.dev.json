@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.gxbs.dev/",
-	"status": "online",
+	"status": "offline",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1795153320933,
-	"errorAt": null
+	"errorAt": 1797590786286
 }

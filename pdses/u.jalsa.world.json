@@ -2,11 +2,11 @@
 	"url": "https://u.jalsa.world/",
 	"status": "online",
 	"relayStatus": "active",
-	"firstSeenAt": 1795930558454,
-	"errorAt": null,
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".u.jalsa.world"
-	]
+	],
+	"firstSeenAt": 1795930558454,
+	"errorAt": null
 }

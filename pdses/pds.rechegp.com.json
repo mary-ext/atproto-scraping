@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.rechegp.com/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1784340715391,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.rechegp.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1784340715391,
+	"errorAt": null
 }

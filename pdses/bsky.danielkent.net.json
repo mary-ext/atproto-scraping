@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.danielkent.net/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795846599821,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.danielkent.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795846599821,
+	"errorAt": null
 }

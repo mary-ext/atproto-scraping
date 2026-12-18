@@ -1,12 +1,12 @@
 {
 	"url": "https://narka.xyz/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "offline",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791520367608,
-	"errorAt": null,
 	"availableUserDomains": [
 		".narka.xyz"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1791520367608,
+	"errorAt": null
 }

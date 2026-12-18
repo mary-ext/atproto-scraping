@@ -2,7 +2,7 @@
 	"url": "https://bluesky.xsns.jp/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.5069",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bluesky.xsns.jp"

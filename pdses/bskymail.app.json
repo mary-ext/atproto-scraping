@@ -1,11 +1,11 @@
 {
 	"url": "https://bskymail.app/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bskymail.app"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1797590786286
 }

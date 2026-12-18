@@ -1,11 +1,11 @@
 {
 	"url": "https://agents.shypan.st/",
-	"status": "online",
-	"firstSeenAt": 1796840468983,
-	"errorAt": null,
+	"status": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".agents.shypan.st"
-	]
+	],
+	"firstSeenAt": 1796840468983,
+	"errorAt": 1797590786286
 }

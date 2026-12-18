@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.samuliy.fi/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796241748173,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.samuliy.fi"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1796241748173,
+	"errorAt": 1797590786286
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://proot.uk/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1783565137684,
-	"errorAt": null,
 	"availableUserDomains": [
 		".proot.uk"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1783565137684,
+	"errorAt": null
 }

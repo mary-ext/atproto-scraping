@@ -1,11 +1,11 @@
 {
 	"url": "https://vtubers.place/",
 	"status": "online",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795846599821,
-	"errorAt": null,
 	"availableUserDomains": [
 		".vtubers.place"
-	]
+	],
+	"firstSeenAt": 1795846599821,
+	"errorAt": null
 }

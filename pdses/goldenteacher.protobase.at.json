@@ -1,12 +1,12 @@
 {
 	"url": "https://goldenteacher.protobase.at/",
 	"status": "online",
-	"firstSeenAt": 1797381723743,
-	"errorAt": null,
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".goldenteacher.protobase.at"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797381723743,
+	"errorAt": null
 }

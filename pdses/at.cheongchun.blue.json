@@ -1,11 +1,11 @@
 {
 	"url": "https://at.cheongchun.blue/",
 	"status": "online",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1781398383059,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.cheongchun.blue"
-	]
+	],
+	"firstSeenAt": 1781398383059,
+	"errorAt": null
 }

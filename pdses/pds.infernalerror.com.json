@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.infernalerror.com/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782953236069,
-	"errorAt": null,
 	"availableUserDomains": [
 		".infernalerror.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1782953236069,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.tuttipazzi.cyou/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".tuttipazzi.cyou"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797506067370
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://alphaxiv.social/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789960676825,
-	"errorAt": null,
 	"availableUserDomains": [
 		".alphaxiv.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1789960676825,
+	"errorAt": null
 }

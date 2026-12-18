@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.amosmos.es/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1775608267966,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.amosmos.es"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1775608267966,
+	"errorAt": null
 }
