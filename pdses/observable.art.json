@@ -1,6 +1,6 @@
 {
 	"url": "https://observable.art/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".observable.art"
 	],
 	"firstSeenAt": 1780879933258,
-	"errorAt": 1797590786286
+	"errorAt": null
 }

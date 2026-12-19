@@ -1,8 +1,8 @@
 {
 	"url": "https://community-labeler.dmensionalinfinity.workers.dev/",
 	"did": "did:plc:o756jdfq5mvpez3um4kgjped",
-	"status": "online",
+	"status": "offline",
+	"version": null,
 	"firstSeenAt": 1795846599821,
-	"errorAt": null,
-	"version": null
+	"errorAt": 1797675395862
 }

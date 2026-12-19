@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.atchan.net/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".denden.at",
@@ -10,5 +10,5 @@
 		".pds.atchan.net"
 	],
 	"firstSeenAt": 1794718032652,
-	"errorAt": 1797590786286
+	"errorAt": null
 }

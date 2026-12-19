@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.kulupu.party/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.kulupu.party"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797590786286
+	"errorAt": null
 }

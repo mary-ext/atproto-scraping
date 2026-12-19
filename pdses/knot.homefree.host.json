@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.homefree.host/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1794026282322,
-	"errorAt": 1797590786286
+	"errorAt": null
 }

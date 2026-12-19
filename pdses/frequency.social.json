@@ -1,0 +1,11 @@
+{
+	"url": "https://frequency.social/",
+	"status": "online",
+	"firstSeenAt": 1797675395862,
+	"errorAt": null,
+	"version": "0.5.62",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".frequency.social"
+	]
+}

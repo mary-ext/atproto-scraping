@@ -1,12 +1,12 @@
 {
 	"url": "https://atproto.jad.tl/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1784773885207,
-	"errorAt": null,
 	"availableUserDomains": [
 		".jad.tl"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1784773885207,
+	"errorAt": null
 }

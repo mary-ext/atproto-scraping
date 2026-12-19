@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.secco.dev/",
 	"status": "online",
-	"relayStatus": "active",
-	"version": "0.4.6000",
+	"relayStatus": "offline",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.secco.dev"

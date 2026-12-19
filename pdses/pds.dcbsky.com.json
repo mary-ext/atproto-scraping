@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.dcbsky.com/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792984264159,
-	"errorAt": null,
 	"availableUserDomains": [
 		".dcbsky.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1792984264159,
+	"errorAt": null
 }

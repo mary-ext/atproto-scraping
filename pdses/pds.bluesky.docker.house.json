@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.bluesky.docker.house/",
 	"status": "online",
-	"version": "0.6.1",
+	"relayStatus": "offline",
+	"version": "0.7.2",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.bluesky.docker.house"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.test.atvoto.ch/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
@@ -8,5 +8,5 @@
 		".test.smartvote.social"
 	],
 	"firstSeenAt": 1792897845829,
-	"errorAt": 1797590786286
+	"errorAt": null
 }

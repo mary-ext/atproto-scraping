@@ -1,12 +1,12 @@
 {
 	"url": "https://chilled.chat/",
 	"status": "online",
-	"version": "0.4.5069",
+	"relayStatus": "offline",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792984264159,
-	"errorAt": null,
 	"availableUserDomains": [
 		".chilled.chat"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1792984264159,
+	"errorAt": null
 }

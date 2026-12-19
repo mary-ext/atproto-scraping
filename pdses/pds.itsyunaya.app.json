@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.itsyunaya.app/",
 	"status": "online",
-	"firstSeenAt": 1797506067370,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.itsyunaya.app"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797506067370,
+	"errorAt": null
 }

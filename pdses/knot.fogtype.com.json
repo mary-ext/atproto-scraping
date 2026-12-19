@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.fogtype.com/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "knot 1.20.0",
 	"firstSeenAt": 1793419223655,
-	"errorAt": null
+	"errorAt": 1797675395862
 }

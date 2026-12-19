@@ -2,10 +2,10 @@
 	"url": "https://sequeste.red/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "tranquil 0.7.1",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"sequeste.red"
+		".sequeste.red"
 	],
 	"firstSeenAt": 1784946385136,
 	"errorAt": null

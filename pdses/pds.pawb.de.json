@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.pawb.de/",
 	"status": "online",
-	"version": "0.4.5034",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1790655140612,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.pawb.de"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1790655140612,
+	"errorAt": null
 }

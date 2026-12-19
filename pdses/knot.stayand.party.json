@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.stayand.party/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
+	"version": "knot 1.20.0",
 	"firstSeenAt": 1796659713018,
-	"errorAt": null,
-	"version": "knot 1.20.0"
+	"errorAt": 1797675395862
 }

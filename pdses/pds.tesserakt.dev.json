@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.tesserakt.dev/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791262250476,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.tesserakt.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1791262250476,
+	"errorAt": null
 }

@@ -2,7 +2,7 @@
 	"url": "https://pds.riddims.app/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": "git-ca78500",
+	"version": "git-8a8878b",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		"pds.riddims.app"

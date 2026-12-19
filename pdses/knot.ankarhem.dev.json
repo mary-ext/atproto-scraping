@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.ankarhem.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "knot 1.20.2",
 	"firstSeenAt": 1793419223655,
-	"errorAt": 1797590786286
+	"errorAt": null
 }

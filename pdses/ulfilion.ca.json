@@ -1,12 +1,12 @@
 {
 	"url": "https://ulfilion.ca/",
 	"status": "online",
-	"version": "0.4.5069",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1780706830140,
-	"errorAt": null,
 	"availableUserDomains": [
 		".ulfilion.ca"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1780706830140,
+	"errorAt": null
 }

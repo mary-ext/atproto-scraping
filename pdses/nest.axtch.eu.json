@@ -1,12 +1,12 @@
 {
 	"url": "https://nest.axtch.eu/",
 	"status": "online",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789182348097,
-	"errorAt": null,
 	"availableUserDomains": [
 		".nest.axtch.eu"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1789182348097,
+	"errorAt": null
 }

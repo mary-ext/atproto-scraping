@@ -1,0 +1,11 @@
+{
+	"url": "https://opelly.dev/",
+	"status": "online",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".opelly.dev"
+	],
+	"firstSeenAt": 1797675395862,
+	"errorAt": null,
+	"relayStatus": "active"
+}

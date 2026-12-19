@@ -3,7 +3,7 @@
 	"status": "online",
 	"relayStatus": "active",
 	"version": "tranquil 0.10.0",
-	"inviteCodeRequired": true,
+	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".nagi.nexus"
 	],

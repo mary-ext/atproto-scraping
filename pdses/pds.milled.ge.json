@@ -1,7 +1,12 @@
 {
 	"url": "https://pds.milled.ge/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "offline",
 	"firstSeenAt": 1797590786286,
-	"errorAt": 1797590786286,
-	"relayStatus": "offline"
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.milled.ge"
+	]
 }

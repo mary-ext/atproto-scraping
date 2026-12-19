@@ -1,11 +1,11 @@
 {
 	"url": "https://pds2.december.rsky.dev/",
 	"status": "online",
-	"firstSeenAt": 1797381723743,
-	"errorAt": null,
-	"version": "1.16.0",
+	"version": "1.17.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds2.december.rsky.dev"
-	]
+	],
+	"firstSeenAt": 1797381723743,
+	"errorAt": null
 }

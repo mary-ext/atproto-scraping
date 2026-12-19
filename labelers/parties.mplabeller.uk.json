@@ -1,8 +1,8 @@
 {
 	"url": "https://parties.mplabeller.uk/",
 	"did": "did:plc:msjyuavxk2kuhrzrxl76mxpe",
-	"status": "online",
+	"status": "offline",
 	"version": "0.2.0",
 	"firstSeenAt": 1796553362877,
-	"errorAt": null
+	"errorAt": 1797675395862
 }

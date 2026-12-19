@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.noe-t.dev/",
+	"status": "online",
+	"firstSeenAt": 1797675395862,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.noe-t.dev"
+	],
+	"relayStatus": "active"
+}

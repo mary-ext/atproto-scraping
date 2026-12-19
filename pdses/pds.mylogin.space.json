@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.mylogin.space/",
-	"status": "offline",
-	"relayStatus": "offline",
-	"version": "0.4.5034",
+	"status": "online",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.mylogin.space"
 	],
 	"firstSeenAt": 1789615465465,
-	"errorAt": 1797590786286
+	"errorAt": null
 }

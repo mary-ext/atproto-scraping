@@ -1,0 +1,11 @@
+{
+	"url": "https://pds.moldyholdings.com/",
+	"status": "online",
+	"firstSeenAt": 1797675395862,
+	"errorAt": null,
+	"version": "0.68.2",
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		".pds.moldyholdings.com"
+	]
+}

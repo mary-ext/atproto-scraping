@@ -2,7 +2,7 @@
 	"url": "https://knitting.pdsaas-staging.xyz/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "git-8035084",
+	"version": "git-ec632ec",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".knitting.pdsaas-staging.xyz"

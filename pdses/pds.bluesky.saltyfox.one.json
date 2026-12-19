@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.bluesky.saltyfox.one/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.6.1",
+	"version": "0.7.2",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.bluesky.saltyfox.one"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797590786286
+	"errorAt": null
 }

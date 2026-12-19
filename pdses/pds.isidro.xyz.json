@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.isidro.xyz/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.isidro.xyz"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": 1797590786286
+	"errorAt": null
 }

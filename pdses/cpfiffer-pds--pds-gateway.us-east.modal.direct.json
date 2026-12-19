@@ -1,11 +1,11 @@
 {
 	"url": "https://cpfiffer-pds--pds-gateway.us-east.modal.direct/",
-	"status": "online",
-	"firstSeenAt": 1797283844163,
-	"errorAt": null,
+	"status": "offline",
 	"version": "modal-pds",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds-test.languid.ai"
-	]
+	],
+	"firstSeenAt": 1797283844163,
+	"errorAt": 1797675395862
 }

@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.m4ddy.sh/",
+	"status": "online",
+	"firstSeenAt": 1797675395862,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.m4ddy.sh"
+	],
+	"relayStatus": "active"
+}

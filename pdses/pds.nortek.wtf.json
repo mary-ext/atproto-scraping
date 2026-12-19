@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.nortek.wtf/",
+	"status": "online",
+	"firstSeenAt": 1797675395862,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".nortek.wtf"
+	],
+	"relayStatus": "active"
+}

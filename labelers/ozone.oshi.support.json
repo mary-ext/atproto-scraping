@@ -1,8 +1,8 @@
 {
 	"url": "https://ozone.oshi.support/",
 	"did": "did:plc:znm6hcs2ydm2o3u7zwrspjlu",
-	"status": "online",
+	"status": "offline",
 	"version": "0.1.38",
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1797675395862
 }
