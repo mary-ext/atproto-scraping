@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.74k1.sh/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".74k1.sh"
 	],
 	"firstSeenAt": 1776040409244,
-	"errorAt": 1797675395862
+	"errorAt": null
 }

@@ -1,0 +1,12 @@
+{
+	"url": "https://groups.redth.at/",
+	"status": "online",
+	"firstSeenAt": 1797762175883,
+	"errorAt": null,
+	"version": "0.15.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".redth.at"
+	],
+	"relayStatus": "active"
+}

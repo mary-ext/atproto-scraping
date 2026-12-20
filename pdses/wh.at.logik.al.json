@@ -1,7 +1,7 @@
 {
 	"url": "https://wh.at.logik.al/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "tranquil 0.6.7",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

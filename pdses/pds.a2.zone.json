@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.a2.zone/",
+	"status": "online",
+	"firstSeenAt": 1797762175883,
+	"errorAt": null,
+	"version": "pdskit 0.1.0-dev+6bab7ad",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.a2.zone"
+	],
+	"relayStatus": "active"
+}

@@ -2,10 +2,10 @@
 	"url": "https://tranquil.samantha.wiki/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "tranquil 0.9.1",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"tranquil.samantha.wiki"
+		".tranquil.samantha.wiki"
 	],
 	"firstSeenAt": 1793855079349,
 	"errorAt": null

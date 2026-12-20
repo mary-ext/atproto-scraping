@@ -1,8 +1,8 @@
 {
 	"url": "https://law.justice.weat.media/",
 	"did": "did:plc:u5gp2cev2xdjg54ffwvu3t4s",
-	"status": "offline",
+	"status": "online",
 	"version": null,
 	"firstSeenAt": 1794718032652,
-	"errorAt": 1797675395862
+	"errorAt": null
 }

@@ -1,11 +1,11 @@
 {
 	"url": "https://steelgrim.com/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.74",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".steelgrim.com"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1797762175883
 }

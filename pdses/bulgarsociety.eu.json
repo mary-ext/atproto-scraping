@@ -1,12 +1,12 @@
 {
 	"url": "https://bulgarsociety.eu/",
 	"status": "online",
-	"relayStatus": "offline",
-	"firstSeenAt": 1797435409184,
-	"errorAt": null,
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bulgarsociety.eu"
-	]
+	],
+	"firstSeenAt": 1797435409184,
+	"errorAt": null
 }

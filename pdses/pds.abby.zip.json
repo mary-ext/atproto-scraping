@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.abby.zip/",
 	"status": "online",
-	"version": "0.4.219",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.abby.zip"
 	],
 	"firstSeenAt": 1796840468983,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://devlog.wouterdb.com/",
 	"status": "online",
-	"version": "0.4.5069",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791433750932,
-	"errorAt": null,
 	"availableUserDomains": [
 		".devlog.wouterdb.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1791433750932,
+	"errorAt": null
 }

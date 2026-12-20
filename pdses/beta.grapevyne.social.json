@@ -1,11 +1,11 @@
 {
 	"url": "https://beta.grapevyne.social/",
-	"status": "online",
+	"status": "offline",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"availableUserDomains": [
 		"beta.grapevyne.social"
-	]
+	],
+	"firstSeenAt": 1796134463114,
+	"errorAt": 1797762175883
 }

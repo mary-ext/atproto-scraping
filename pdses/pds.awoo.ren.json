@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.awoo.ren/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "tranquil 0.6.7",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		"awoo.ren"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797675395862
+	"errorAt": null
 }

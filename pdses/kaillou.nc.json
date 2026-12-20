@@ -1,6 +1,6 @@
 {
 	"url": "https://kaillou.nc/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".kaillou.nc"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1797762175883
 }

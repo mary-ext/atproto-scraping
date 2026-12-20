@@ -1,11 +1,12 @@
 {
 	"url": "https://pds.arknet.media/",
 	"status": "online",
-	"version": "0.4.5009",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.arknet.media"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": null,
+	"relayStatus": "active"
 }

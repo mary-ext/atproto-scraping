@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.phasewalk.xyz/",
-	"status": "offline",
-	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"status": "online",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.phasewalk.xyz"
 	],
 	"firstSeenAt": 1777509625268,
-	"errorAt": 1797506067370
+	"errorAt": null
 }

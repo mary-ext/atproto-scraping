@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.sergi0g.dev/",
 	"status": "online",
-	"version": "cocoon v0.15.2-0-gf86d791",
+	"relayStatus": "active",
+	"version": "cocoon v0.16.0-0-gad90008",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.sergi0g.dev"
 	],
 	"firstSeenAt": 1796536066507,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.noz.am/",
+	"status": "online",
+	"firstSeenAt": 1797762175883,
+	"errorAt": null,
+	"version": "cocoon pocket-local",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.noz.am"
+	],
+	"relayStatus": "active"
+}

@@ -1,8 +1,8 @@
 {
 	"url": "https://ozone.shawnhoffman.dev/",
 	"did": "did:plc:3eivfiql4memqxkryeu4tqnk",
-	"status": "online",
+	"status": "offline",
 	"version": "2.0.0",
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1797762175883
 }

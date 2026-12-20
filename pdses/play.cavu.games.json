@@ -1,9 +1,9 @@
 {
 	"url": "https://play.cavu.games/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.0.0",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1796553362877,
-	"errorAt": 1797675395862
+	"errorAt": null
 }

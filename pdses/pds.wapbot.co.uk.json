@@ -1,11 +1,12 @@
 {
 	"url": "https://pds.wapbot.co.uk/",
-	"status": "online",
-	"firstSeenAt": 1797675395862,
-	"errorAt": null,
+	"status": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.wapbot.co.uk"
-	]
+	],
+	"firstSeenAt": 1797675395862,
+	"errorAt": 1797762175883,
+	"relayStatus": "offline"
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.ka.ag/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1774056469302,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.ka.ag"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1774056469302,
+	"errorAt": 1797762175883
 }

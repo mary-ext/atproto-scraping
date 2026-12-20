@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.mocha.thoughtless.eu/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "idle",
 	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		"pds.mocha.thoughtless.eu"
 	],
 	"firstSeenAt": 1786585549452,
-	"errorAt": 1797283844163
+	"errorAt": null
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://atproto.tala.family/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".tala.family"
 	],
 	"firstSeenAt": 1785896019924,
-	"errorAt": 1797675395862
+	"errorAt": null
 }

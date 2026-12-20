@@ -1,12 +1,12 @@
 {
 	"url": "https://fazen.social/",
 	"status": "online",
-	"version": "0.4.208",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1774571350018,
-	"errorAt": null,
 	"availableUserDomains": [
 		".fazen.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1774571350018,
+	"errorAt": null
 }

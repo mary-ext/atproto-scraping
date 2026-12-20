@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.eva.ac/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "idle",
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

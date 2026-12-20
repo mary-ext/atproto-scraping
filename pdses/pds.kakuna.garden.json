@@ -2,10 +2,12 @@
 	"url": "https://pds.kakuna.garden/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "kakuna v0.2.1",
+	"version": "kakuna v0.2.3",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
-		".lvndr.town"
+		".lvndr.town",
+		".pllt.town",
+		".vrdn.city"
 	],
 	"firstSeenAt": 1797381723743,
 	"errorAt": null

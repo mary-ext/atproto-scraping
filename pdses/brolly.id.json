@@ -1,12 +1,12 @@
 {
 	"url": "https://brolly.id/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": null,
-	"inviteCodeRequired": false,
+	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"brolly.id"
+		".brolly.id"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://tranquil-pds.mylogin.space/",
 	"status": "online",
-	"relayStatus": "offline",
-	"version": "tranquil 0.9.0",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"pds.mylogin.social",
-		"tranquil-pds.mylogin.space"
+		".pds.mylogin.social",
+		".tranquil-pds.mylogin.space"
 	],
 	"firstSeenAt": 1789701025089,
 	"errorAt": null

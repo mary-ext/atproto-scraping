@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.skypaw.net/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1778632998106,
-	"errorAt": null,
 	"availableUserDomains": [
 		".skypaw.net"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1778632998106,
+	"errorAt": 1797762175883
 }

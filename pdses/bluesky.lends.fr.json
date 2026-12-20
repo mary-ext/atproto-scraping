@@ -1,12 +1,12 @@
 {
 	"url": "https://bluesky.lends.fr/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bluesky.lends.fr"
 	],
 	"firstSeenAt": 1797381723743,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1797762175883
 }

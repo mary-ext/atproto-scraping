@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.broid.app/",
-	"status": "online",
-	"firstSeenAt": 1797190172270,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".broid.app"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797190172270,
+	"errorAt": 1797762175883
 }

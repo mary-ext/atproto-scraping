@@ -1,12 +1,12 @@
 {
 	"url": "https://fwcr.de/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".fwcr.de"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797590786286
+	"errorAt": null
 }

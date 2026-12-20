@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.hidamari-log.xyz/",
+	"status": "online",
+	"firstSeenAt": 1797762175883,
+	"errorAt": null,
+	"version": "0.4.5051",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".hidamari-log.xyz"
+	],
+	"relayStatus": "active"
+}

@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.asanagi-note.xyz/",
+	"status": "online",
+	"firstSeenAt": 1797762175883,
+	"errorAt": null,
+	"version": "0.4.5051",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".asanagi-note.xyz"
+	],
+	"relayStatus": "active"
+}

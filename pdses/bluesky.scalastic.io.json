@@ -1,12 +1,12 @@
 {
 	"url": "https://bluesky.scalastic.io/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bluesky.scalastic.io"
 	],
 	"firstSeenAt": 1795930558454,
-	"errorAt": null
+	"errorAt": 1797762175883
 }

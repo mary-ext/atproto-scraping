@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.anselm-schumacher.de/",
+	"status": "online",
+	"firstSeenAt": 1797762175883,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.anselm-schumacher.de"
+	],
+	"relayStatus": "active"
+}

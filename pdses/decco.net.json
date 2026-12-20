@@ -1,0 +1,12 @@
+{
+	"url": "https://decco.net/",
+	"status": "online",
+	"firstSeenAt": 1797762175883,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".decco.net"
+	],
+	"relayStatus": "active"
+}

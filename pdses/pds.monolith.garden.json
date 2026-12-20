@@ -1,11 +1,11 @@
 {
 	"url": "https://pds.monolith.garden/",
-	"status": "online",
-	"firstSeenAt": 1797675395862,
-	"errorAt": null,
+	"status": "offline",
 	"version": "0.7.2",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".monolith.garden"
-	]
+	],
+	"firstSeenAt": 1797675395862,
+	"errorAt": 1797762175883
 }

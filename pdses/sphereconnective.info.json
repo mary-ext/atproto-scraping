@@ -1,6 +1,6 @@
 {
 	"url": "https://sphereconnective.info/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".sphereconnective.info"
 	],
 	"firstSeenAt": 1786585549452,
-	"errorAt": null
+	"errorAt": 1797762175883
 }

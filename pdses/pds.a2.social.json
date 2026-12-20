@@ -2,7 +2,7 @@
 	"url": "https://pds.a2.social/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.12.1",
+	"version": "0.12.3",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".a2.social"

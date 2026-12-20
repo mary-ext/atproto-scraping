@@ -2,7 +2,7 @@
 	"url": "https://bluesky.strawhats.cc/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".strawhats.cc"

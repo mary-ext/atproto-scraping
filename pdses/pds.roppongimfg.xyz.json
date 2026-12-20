@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.roppongimfg.xyz/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.roppongimfg.xyz"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797675395862
+	"errorAt": null
 }

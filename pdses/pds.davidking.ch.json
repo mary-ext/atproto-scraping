@@ -1,9 +1,8 @@
 {
 	"url": "https://pds.davidking.ch/",
 	"status": "online",
-	"firstSeenAt": 1796840468983,
-	"errorAt": null,
-	"version": "0.4.6000",
+	"relayStatus": "offline",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".davidking.ch",
@@ -12,5 +11,6 @@
 		".j2b.net",
 		".neohemp.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796840468983,
+	"errorAt": null
 }

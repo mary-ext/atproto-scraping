@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.machimself.eu/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
@@ -9,5 +9,5 @@
 		".pds.machimself.eu"
 	],
 	"firstSeenAt": 1796134463114,
-	"errorAt": 1797675395862
+	"errorAt": null
 }
