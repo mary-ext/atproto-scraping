@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.mrkap.eu/",
+	"status": "online",
+	"firstSeenAt": 1797855410557,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.mrkap.eu"
+	],
+	"relayStatus": "active"
+}

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.bsky.yinzcloud.net/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1794372084053,
-	"errorAt": null,
 	"availableUserDomains": [
 		".yinz.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794372084053,
+	"errorAt": 1797855410557
 }

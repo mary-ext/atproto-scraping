@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.peteroceanmedia.com/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1784946385136,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.peteroceanmedia.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1784946385136,
+	"errorAt": 1797855410557
 }

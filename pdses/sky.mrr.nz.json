@@ -1,7 +1,7 @@
 {
 	"url": "https://sky.mrr.nz/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5065",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

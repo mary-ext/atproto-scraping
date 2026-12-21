@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.poasters.club/",
+	"status": "online",
+	"firstSeenAt": 1797855410557,
+	"errorAt": null,
+	"version": "registry.fly.io/poasters-pds:deployment-01MAAMNMQ5CATGBJGX4V1ZAQZR",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".poasters.club"
+	],
+	"relayStatus": "idle"
+}

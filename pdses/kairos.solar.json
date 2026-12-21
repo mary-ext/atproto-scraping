@@ -1,6 +1,6 @@
 {
 	"url": "https://kairos.solar/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".kairos.solar"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797762175883
+	"errorAt": null
 }

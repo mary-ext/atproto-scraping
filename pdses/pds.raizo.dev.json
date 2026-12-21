@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.raizo.dev/",
+	"status": "online",
+	"firstSeenAt": 1797855410557,
+	"errorAt": null,
+	"version": "0.4.5037",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.raizo.dev"
+	],
+	"relayStatus": "idle"
+}

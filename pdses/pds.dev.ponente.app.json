@@ -1,0 +1,11 @@
+{
+	"url": "https://pds.dev.ponente.app/",
+	"status": "online",
+	"firstSeenAt": 1797855410557,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".dev.ponente.app"
+	]
+}

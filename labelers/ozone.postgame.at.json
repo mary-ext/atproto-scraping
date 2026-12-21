@@ -1,8 +1,8 @@
 {
 	"url": "https://ozone.postgame.at/",
 	"did": "did:plc:dzybgrwbynnumn4aa2nplwdo",
-	"status": "offline",
+	"status": "online",
 	"version": "0.10.9",
 	"firstSeenAt": 1794462240177,
-	"errorAt": 1797762175883
+	"errorAt": null
 }

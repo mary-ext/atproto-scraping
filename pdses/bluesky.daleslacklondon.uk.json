@@ -1,12 +1,12 @@
 {
 	"url": "https://bluesky.daleslacklondon.uk/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
-	"firstSeenAt": 1796659713018,
-	"errorAt": null,
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bluesky.daleslacklondon.uk"
-	]
+	],
+	"firstSeenAt": 1796659713018,
+	"errorAt": 1797855410557
 }

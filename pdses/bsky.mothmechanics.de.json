@@ -1,11 +1,12 @@
 {
 	"url": "https://bsky.mothmechanics.de/",
 	"status": "online",
-	"firstSeenAt": 1797190172270,
-	"errorAt": null,
 	"version": "0.4.208",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.mothmechanics.de"
-	]
+	],
+	"firstSeenAt": 1797190172270,
+	"errorAt": null,
+	"relayStatus": "active"
 }

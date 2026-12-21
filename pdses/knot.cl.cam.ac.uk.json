@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.cl.cam.ac.uk/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "knot 1.20.0",
 	"firstSeenAt": 1792897845829,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1797855410557
 }

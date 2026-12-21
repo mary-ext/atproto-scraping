@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.hello.th3.re/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.hello.th3.re"
 	],
 	"firstSeenAt": 1796134463114,
-	"errorAt": 1797590786286
+	"errorAt": null
 }

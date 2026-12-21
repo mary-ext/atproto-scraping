@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.tale.me/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777768829568,
-	"errorAt": null,
 	"availableUserDomains": [
 		".tale.me"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1777768829568,
+	"errorAt": null
 }

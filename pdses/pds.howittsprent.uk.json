@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.howittsprent.uk/",
 	"status": "offline",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1789268854801,

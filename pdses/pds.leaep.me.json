@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.leaep.me/",
 	"status": "unreachable",
+	"relayStatus": "offline",
 	"firstSeenAt": 1796745103113,
-	"errorAt": 1796745103113,
-	"relayStatus": "active"
+	"errorAt": 1796745103113
 }

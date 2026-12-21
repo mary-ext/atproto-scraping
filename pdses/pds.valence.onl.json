@@ -1,12 +1,13 @@
 {
 	"url": "https://pds.valence.onl/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		".pds.valence.onl"
+		".pds.valence.onl",
+		".valence.social"
 	],
 	"firstSeenAt": 1797590786286,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.bas.sh/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.bas.sh"
 	],
 	"firstSeenAt": 1774830636487,
-	"errorAt": null
+	"errorAt": 1797855410557
 }

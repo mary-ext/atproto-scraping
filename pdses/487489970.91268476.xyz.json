@@ -1,12 +1,12 @@
 {
 	"url": "https://487489970.91268476.xyz/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796388954861,
-	"errorAt": null,
 	"availableUserDomains": [
 		".487489970.91268476.xyz"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796388954861,
+	"errorAt": null
 }

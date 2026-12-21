@@ -1,12 +1,13 @@
 {
 	"url": "https://pds.devolve.gg/",
 	"status": "online",
-	"firstSeenAt": 1797024083552,
-	"errorAt": null,
-	"version": "0.4.6000",
-	"inviteCodeRequired": true,
+	"relayStatus": "active",
+	"version": "0.4.7001",
+	"inviteCodeRequired": false,
 	"availableUserDomains": [
+		".devolve.gg",
 		".pds.devolve.gg"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797024083552,
+	"errorAt": null
 }

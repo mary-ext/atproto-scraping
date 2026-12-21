@@ -1,12 +1,12 @@
 {
 	"url": "https://gabriex.xyz/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".gabriex.xyz"
 	],
 	"firstSeenAt": 1795930558454,
-	"errorAt": 1796933224897
+	"errorAt": null
 }

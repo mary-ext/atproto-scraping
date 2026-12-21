@@ -1,6 +1,6 @@
 {
 	"url": "https://keith.business/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".keith.business"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797762175883
+	"errorAt": null
 }

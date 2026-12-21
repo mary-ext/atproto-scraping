@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.cocoro-plan.com/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795508521805,
-	"errorAt": null,
 	"availableUserDomains": [
 		".cocoro-plan.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795508521805,
+	"errorAt": 1797855410557
 }

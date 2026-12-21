@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.locket.computer/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "cocoon dev-locket",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.locket.computer"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1797855410557
 }

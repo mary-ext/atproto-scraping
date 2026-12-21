@@ -2,14 +2,14 @@
 	"url": "https://pds.tokyonight.city/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "tranquil 0.9.1",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"at.waf.moe",
-		"is.unlabeled.fyi",
-		"is.waff.ing",
-		"pds.tokyonight.city",
-		"was-at-the.didi.party"
+		".at.waf.moe",
+		".is.unlabeled.fyi",
+		".is.waff.ing",
+		".pds.tokyonight.city",
+		".was-at-the.didi.party"
 	],
 	"firstSeenAt": 1780793461882,
 	"errorAt": null

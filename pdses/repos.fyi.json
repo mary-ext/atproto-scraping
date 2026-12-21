@@ -1,11 +1,11 @@
 {
 	"url": "https://repos.fyi/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.107",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".repos.fyi"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1797855410557
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.vidur.dev/",
 	"status": "online",
-	"version": "0.4.5065",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1790219258374,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.vidur.dev"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1790219258374,
+	"errorAt": null
 }

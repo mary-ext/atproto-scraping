@@ -1,12 +1,12 @@
 {
 	"url": "https://ahoy.foulweather.org/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786069900823,
-	"errorAt": null,
 	"availableUserDomains": [
 		".ahoy.foulweather.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1786069900823,
+	"errorAt": 1797855410557
 }

@@ -1,7 +1,12 @@
 {
 	"url": "https://hvac-tf.net/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1797762175883,
-	"errorAt": 1797762175883,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".hvac-tf.net"
+	]
 }

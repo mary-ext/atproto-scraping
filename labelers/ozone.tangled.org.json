@@ -1,8 +1,8 @@
 {
 	"url": "https://ozone.tangled.org/",
 	"did": "did:plc:3t4yxvxwjrl55odxe2rwwhfr",
-	"status": "offline",
+	"status": "online",
 	"version": "0.1.167",
 	"firstSeenAt": 1788404077006,
-	"errorAt": 1797762175883
+	"errorAt": null
 }

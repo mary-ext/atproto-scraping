@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.ship.space/",
 	"status": "offline",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "gsv-pds",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1792897845829,

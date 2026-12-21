@@ -1,8 +1,8 @@
 {
 	"url": "https://git.wrok.in/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "knot 1.20.2",
 	"firstSeenAt": 1797590786286,
-	"errorAt": null
+	"errorAt": 1797855410557
 }

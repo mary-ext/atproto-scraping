@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.shimo21.bid/",
-	"status": "online",
-	"firstSeenAt": 1797283844163,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".shimo21.bid"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797283844163,
+	"errorAt": 1797855410557
 }

@@ -1,15 +1,15 @@
 {
 	"url": "https://home.at.noetic.work/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792119983106,
-	"errorAt": null,
 	"availableUserDomains": [
 		".are.noetic.work",
 		".at.noetic.work",
 		".is.noetic.work",
 		".noetic.work"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1792119983106,
+	"errorAt": 1797855410557
 }

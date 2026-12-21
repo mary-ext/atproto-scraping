@@ -1,12 +1,12 @@
 {
 	"url": "https://bluesky.amaat.be/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bluesky.amaat.be"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797381723743
+	"errorAt": null
 }

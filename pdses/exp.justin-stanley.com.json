@@ -1,12 +1,12 @@
 {
 	"url": "https://exp.justin-stanley.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1783565137684,
-	"errorAt": null,
 	"availableUserDomains": [
 		".tycoon.exp.justin-stanley.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1783565137684,
+	"errorAt": null
 }

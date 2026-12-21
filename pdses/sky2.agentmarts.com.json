@@ -1,7 +1,7 @@
 {
 	"url": "https://sky2.agentmarts.com/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": null,
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

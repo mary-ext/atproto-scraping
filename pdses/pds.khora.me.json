@@ -2,10 +2,10 @@
 	"url": "https://pds.khora.me/",
 	"status": "online",
 	"relayStatus": "idle",
-	"version": "tranquil 0.9.1",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"pds.khora.me"
+		".pds.khora.me"
 	],
 	"firstSeenAt": 1795930558454,
 	"errorAt": null

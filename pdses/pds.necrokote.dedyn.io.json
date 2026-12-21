@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.necrokote.dedyn.io/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.necrokote.dedyn.io"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

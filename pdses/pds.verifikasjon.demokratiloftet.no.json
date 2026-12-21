@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.verifikasjon.demokratiloftet.no/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791948648583,
-	"errorAt": null,
 	"availableUserDomains": [
 		".demokratiloftet.no"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1791948648583,
+	"errorAt": 1797855410557
 }

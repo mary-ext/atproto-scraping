@@ -1,12 +1,12 @@
 {
 	"url": "https://nosey.social/",
 	"status": "online",
-	"firstSeenAt": 1797283844163,
-	"errorAt": null,
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".nosey.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797283844163,
+	"errorAt": null
 }

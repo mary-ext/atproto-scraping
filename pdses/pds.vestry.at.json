@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.vestry.at/",
+	"status": "online",
+	"firstSeenAt": 1797855410557,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.vestry.at"
+	],
+	"relayStatus": "active"
+}

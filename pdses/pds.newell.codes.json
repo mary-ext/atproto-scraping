@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.newell.codes/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
@@ -9,5 +9,5 @@
 		"pds.newell.codes"
 	],
 	"firstSeenAt": 1797381723743,
-	"errorAt": null
+	"errorAt": 1797855410557
 }

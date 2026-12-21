@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.glados.computer/",
 	"status": "online",
-	"version": "cocoon 1667274",
+	"relayStatus": "active",
+	"version": "cocoon v0.16.0-0-gad90008",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.glados.computer"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

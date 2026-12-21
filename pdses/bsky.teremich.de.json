@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.teremich.de/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.208",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.teremich.de"
 	],
 	"firstSeenAt": 1775089652546,
-	"errorAt": 1797590786286
+	"errorAt": null
 }

@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.zeetech.io/",
+	"status": "online",
+	"version": "1.18.1",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		"pds.zeetech.io"
+	],
+	"firstSeenAt": 1797855410557,
+	"errorAt": null,
+	"relayStatus": "active"
+}
