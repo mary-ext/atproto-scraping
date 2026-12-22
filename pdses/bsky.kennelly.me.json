@@ -2,7 +2,7 @@
 	"url": "https://bsky.kennelly.me/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.5069",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.kennelly.me"

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds-at.doesnotexist.club/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782607729398,
-	"errorAt": null,
 	"availableUserDomains": [
 		".doesnotexist.club"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1782607729398,
+	"errorAt": null
 }

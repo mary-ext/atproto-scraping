@@ -1,8 +1,8 @@
 {
 	"url": "https://labeler.colibri.social/",
 	"did": "did:plc:hgxdb52zedcotcvqstj6eob4",
-	"status": "online",
+	"status": "offline",
 	"version": "0.2.0",
 	"firstSeenAt": 1784687173853,
-	"errorAt": null
+	"errorAt": 1797940848466
 }

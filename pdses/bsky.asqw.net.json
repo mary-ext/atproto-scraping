@@ -1,0 +1,12 @@
+{
+	"url": "https://bsky.asqw.net/",
+	"status": "online",
+	"firstSeenAt": 1797940848466,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".asqw.net"
+	],
+	"relayStatus": "active"
+}

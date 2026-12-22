@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.aquaapp.online/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": false,
@@ -8,5 +8,5 @@
 		".aquaapp.online"
 	],
 	"firstSeenAt": 1790913723283,
-	"errorAt": 1797855410557
+	"errorAt": null
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.minot.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.193",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.minot.dev"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": 1797855410557
+	"errorAt": null
 }

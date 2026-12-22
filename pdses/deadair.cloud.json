@@ -1,6 +1,6 @@
 {
 	"url": "https://deadair.cloud/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".deadair.cloud"
 	],
 	"firstSeenAt": 1779583557144,
-	"errorAt": 1797855410557
+	"errorAt": null
 }

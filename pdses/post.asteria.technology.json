@@ -1,12 +1,12 @@
 {
 	"url": "https://post.asteria.technology/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793941445400,
-	"errorAt": null,
 	"availableUserDomains": [
 		".post.asteria.technology"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793941445400,
+	"errorAt": null
 }

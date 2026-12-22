@@ -1,12 +1,13 @@
 {
 	"url": "https://pds.zeetech.io/",
 	"status": "online",
-	"version": "1.18.1",
+	"relayStatus": "active",
+	"version": "1.19.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"pds.zeetech.io"
+		"quintal.blog.br",
+		"zeetech.io"
 	],
 	"firstSeenAt": 1797855410557,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

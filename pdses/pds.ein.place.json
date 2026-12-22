@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.ein.place/",
 	"status": "online",
-	"firstSeenAt": 1797762175883,
-	"errorAt": null,
+	"relayStatus": "active",
 	"version": "0.4.5037",
-	"inviteCodeRequired": true,
+	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".ein.place"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797762175883,
+	"errorAt": null
 }

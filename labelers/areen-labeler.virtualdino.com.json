@@ -1,8 +1,8 @@
 {
 	"url": "https://areen-labeler.virtualdino.com/",
 	"did": "did:plc:ciquc2iqrba7r5tootbmxn42",
-	"status": "offline",
+	"status": "online",
 	"version": null,
 	"firstSeenAt": 1788922976720,
-	"errorAt": 1797855410557
+	"errorAt": null
 }

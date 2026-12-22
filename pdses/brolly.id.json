@@ -1,7 +1,7 @@
 {
 	"url": "https://brolly.id/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "idle",
 	"version": null,
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

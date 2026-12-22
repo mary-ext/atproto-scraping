@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.wecitizens.social/",
 	"status": "online",
-	"firstSeenAt": 1797855410557,
-	"errorAt": null,
-	"version": "904307a58fe7",
+	"relayStatus": "active",
+	"version": "e1ab235dda8e",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".wecitizens.social"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797855410557,
+	"errorAt": null
 }

@@ -1,0 +1,12 @@
+{
+	"url": "https://certified-apppds-core-production-4613e42c.up.railway.app/",
+	"status": "online",
+	"firstSeenAt": 1797940848466,
+	"errorAt": null,
+	"version": "0.5.34",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".certified-apppds-core-production-4613e42c.up.railway.app"
+	],
+	"relayStatus": "active"
+}

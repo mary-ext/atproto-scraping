@@ -1,12 +1,12 @@
 {
 	"url": "https://tranquil.manczak.net/",
 	"status": "online",
-	"version": "tranquil 0.8.0",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793767746299,
-	"errorAt": null,
 	"availableUserDomains": [
-		"tranquil.manczak.net"
+		".tranquil.manczak.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793767746299,
+	"errorAt": null
 }

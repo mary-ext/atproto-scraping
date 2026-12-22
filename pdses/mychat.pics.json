@@ -1,6 +1,6 @@
 {
 	"url": "https://mychat.pics/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "banned",
 	"version": "0.4.5037",
 	"inviteCodeRequired": false,
@@ -8,5 +8,5 @@
 		".mychat.pics"
 	],
 	"firstSeenAt": 1791520367608,
-	"errorAt": 1797855410557
+	"errorAt": null
 }

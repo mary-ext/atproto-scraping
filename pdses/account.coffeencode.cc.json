@@ -1,12 +1,12 @@
 {
 	"url": "https://account.coffeencode.cc/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792811732742,
-	"errorAt": null,
 	"availableUserDomains": [
 		".coffeencode.cc"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1792811732742,
+	"errorAt": null
 }

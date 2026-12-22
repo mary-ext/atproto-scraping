@@ -1,8 +1,8 @@
 {
 	"url": "https://matrix.ft.uam.es/",
-	"status": "offline",
-	"relayStatus": "offline",
-	"version": "knot 1.20.0",
+	"status": "online",
+	"relayStatus": "active",
+	"version": "knot 1.20.1",
 	"firstSeenAt": 1794111950378,
-	"errorAt": 1797590786286
+	"errorAt": null
 }

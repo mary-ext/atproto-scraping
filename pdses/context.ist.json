@@ -1,9 +1,9 @@
 {
 	"url": "https://context.ist/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": null,
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1797855410557,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

@@ -2,7 +2,7 @@
 	"url": "https://spap.cloud/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.74",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".spap.cloud"

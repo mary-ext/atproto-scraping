@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.oikos.exposed/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.oikos.exposed"
 	],
 	"firstSeenAt": 1796553362877,
-	"errorAt": null
+	"errorAt": 1797940848466
 }

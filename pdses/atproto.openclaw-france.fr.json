@@ -1,6 +1,6 @@
 {
 	"url": "https://atproto.openclaw-france.fr/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5034",
 	"inviteCodeRequired": false,
@@ -10,5 +10,5 @@
 		".openclaw-france.fr"
 	],
 	"firstSeenAt": 1790740650576,
-	"errorAt": 1797855410557
+	"errorAt": null
 }

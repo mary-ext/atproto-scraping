@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.chrispaganon.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.chrispaganon.com"
 	],
 	"firstSeenAt": 1783046694041,
-	"errorAt": 1797855410557
+	"errorAt": null
 }

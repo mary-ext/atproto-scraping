@@ -2,7 +2,7 @@
 	"url": "https://group.nbaglivo.dev/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.14.0",
+	"version": "0.15.0",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".groups.nbaglivo.dev"

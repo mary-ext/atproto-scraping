@@ -1,13 +1,14 @@
 {
 	"url": "https://social.costbit.lol/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5065",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795846599821,
-	"errorAt": null,
 	"availableUserDomains": [
 		".costbit.org",
+		".nostr.ink",
 		".social.costbit.lol"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795846599821,
+	"errorAt": null
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.emy.lu/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.emy.lu"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797283844163
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.terhofte.net/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792984264159,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.terhofte.net"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1792984264159,
+	"errorAt": null
 }

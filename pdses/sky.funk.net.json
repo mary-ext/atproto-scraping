@@ -1,12 +1,12 @@
 {
 	"url": "https://sky.funk.net/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1780448260688,
-	"errorAt": null,
 	"availableUserDomains": [
 		".sky.funk.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1780448260688,
+	"errorAt": null
 }

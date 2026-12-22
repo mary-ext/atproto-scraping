@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.krtko.me/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.5.55",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794111950378,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.krtko.me"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1794111950378,
+	"errorAt": null
 }

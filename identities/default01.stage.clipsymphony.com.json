@@ -1,9 +1,9 @@
 {
 	"did": "did:web:default01.stage.clipsymphony.com",
-	"status": "online",
+	"status": "offline",
 	"hash": "T7Y8cgNqmrgGXgT4KXobR6F7A56nvkMO2BAIgbMMAzQ",
 	"pds": "https://pds.social.clipsymphony.com/",
 	"labeler": null,
 	"firstSeenAt": 1795067599992,
-	"errorAt": null
+	"errorAt": 1797940848466
 }

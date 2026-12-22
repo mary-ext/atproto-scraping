@@ -2,7 +2,7 @@
 	"url": "https://pds.glados.computer/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "cocoon v0.16.0-0-gad90008",
+	"version": "cocoon v0.16.0-20-g876800c",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.glados.computer"

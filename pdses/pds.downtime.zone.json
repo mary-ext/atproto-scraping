@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.downtime.zone/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.downtime.zone"
 	],
 	"firstSeenAt": 1795508521805,
-	"errorAt": null
+	"errorAt": 1797940848466
 }

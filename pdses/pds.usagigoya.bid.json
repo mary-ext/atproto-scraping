@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.usagigoya.bid/",
+	"status": "online",
+	"firstSeenAt": 1797940848466,
+	"errorAt": null,
+	"version": "0.4.5051",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".usagigoya.bid"
+	],
+	"relayStatus": "active"
+}

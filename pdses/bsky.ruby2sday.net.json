@@ -1,7 +1,7 @@
 {
 	"url": "https://bsky.ruby2sday.net/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

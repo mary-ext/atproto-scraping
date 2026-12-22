@@ -5,7 +5,8 @@
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		".kitsune.earth"
+		".kitsune.earth",
+		".p2502.net"
 	],
 	"firstSeenAt": 1783823538884,
 	"errorAt": null

@@ -2,7 +2,7 @@
 	"url": "https://raspberrypi4.rocksky.social/",
 	"status": "online",
 	"relayStatus": "idle",
-	"version": null,
+	"version": "scala-pds 0.1.0-SNAPSHOT",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".rocksky.social"

@@ -1,12 +1,12 @@
 {
 	"url": "https://astral.moe/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".astral.moe"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797855410557
+	"errorAt": null
 }

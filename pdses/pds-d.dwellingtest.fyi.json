@@ -1,7 +1,7 @@
 {
 	"url": "https://pds-d.dwellingtest.fyi/",
 	"status": "unreachable",
+	"relayStatus": "offline",
 	"firstSeenAt": 1797855410557,
-	"errorAt": 1797855410557,
-	"relayStatus": "active"
+	"errorAt": 1797855410557
 }

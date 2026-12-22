@@ -1,12 +1,12 @@
 {
 	"url": "https://otium.id/",
 	"status": "online",
-	"firstSeenAt": 1797506067370,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".otium.id"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797506067370,
+	"errorAt": null
 }
