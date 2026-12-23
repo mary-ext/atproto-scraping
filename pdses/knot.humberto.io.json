@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.humberto.io/",
 	"status": "online",
-	"relayStatus": "offline",
-	"version": "knot 1.20.1",
+	"relayStatus": "active",
+	"version": "knot 1.21.0",
 	"firstSeenAt": 1795239421687,
 	"errorAt": null
 }

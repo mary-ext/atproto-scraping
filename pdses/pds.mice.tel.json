@@ -2,7 +2,7 @@
 	"url": "https://pds.mice.tel/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.7000",
+	"version": "0.4.7002",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".mice.tel"

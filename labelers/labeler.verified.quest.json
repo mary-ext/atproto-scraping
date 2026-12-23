@@ -1,8 +1,8 @@
 {
 	"url": "https://labeler.verified.quest/",
-	"did": "did:plc:mfaw2askex2zrfha55na53gz",
+	"did": "did:plc:ufew2qvdqh65a5igost7paqc",
 	"status": "online",
+	"version": "0.1.57",
 	"firstSeenAt": 1797381723743,
-	"errorAt": null,
-	"version": "0.1.57"
+	"errorAt": null
 }

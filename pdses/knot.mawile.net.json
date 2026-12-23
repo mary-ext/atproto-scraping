@@ -1,7 +1,8 @@
 {
 	"url": "https://knot.mawile.net/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1797940848466,
-	"errorAt": 1797940848466,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "knot 1.20.0"
 }

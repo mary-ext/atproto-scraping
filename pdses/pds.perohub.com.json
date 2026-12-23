@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.perohub.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "perohub-mongodb-1",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1784168643232,
-	"errorAt": null,
 	"availableUserDomains": [
 		".perohub.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1784168643232,
+	"errorAt": null
 }

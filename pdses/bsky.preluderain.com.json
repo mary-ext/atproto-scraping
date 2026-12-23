@@ -1,7 +1,7 @@
 {
 	"url": "https://bsky.preluderain.com/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

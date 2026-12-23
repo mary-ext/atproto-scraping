@@ -1,7 +1,7 @@
 {
 	"url": "https://cocas-js.xsns.jp/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

@@ -1,7 +1,7 @@
 {
 	"url": "https://bsky.nicheweb.dev/",
 	"status": "offline",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.fbxl.net/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1786238779920,
-	"errorAt": null,
 	"availableUserDomains": [
 		".social.fbxl.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1786238779920,
+	"errorAt": null
 }

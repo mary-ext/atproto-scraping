@@ -1,6 +1,6 @@
 {
 	"url": "https://hvac-tf.net/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".hvac-tf.net"
 	],
 	"firstSeenAt": 1797762175883,
-	"errorAt": 1797940848466
+	"errorAt": null
 }

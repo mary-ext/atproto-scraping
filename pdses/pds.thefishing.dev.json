@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.thefishing.dev/",
 	"status": "offline",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.193",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.sabiastudios.tech/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.sabiastudios.tech"
 	],
 	"firstSeenAt": 1785982902417,
-	"errorAt": null
+	"errorAt": 1798026458368
 }

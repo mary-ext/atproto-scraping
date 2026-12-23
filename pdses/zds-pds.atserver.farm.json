@@ -1,0 +1,11 @@
+{
+	"url": "https://zds-pds.atserver.farm/",
+	"status": "online",
+	"firstSeenAt": 1798026458368,
+	"errorAt": null,
+	"version": "zds 0.29.6",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".zds-pds.atserver.farm"
+	]
+}

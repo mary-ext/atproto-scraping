@@ -1,0 +1,12 @@
+{
+	"url": "https://pssh.app/",
+	"status": "online",
+	"firstSeenAt": 1798026458368,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pssh.app"
+	],
+	"relayStatus": "active"
+}

@@ -1,12 +1,12 @@
 {
 	"url": "https://bluesky.metalbanana.net/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bluesky.metalbanana.net"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797940848466
+	"errorAt": null
 }

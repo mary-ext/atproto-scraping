@@ -1,8 +1,8 @@
 {
 	"url": "https://ozone-dev.wsocial.cloud/",
 	"did": "did:plc:apttbwjt4ihwe5bcp4wa6fyw",
-	"status": "online",
+	"status": "offline",
+	"version": null,
 	"firstSeenAt": 1775867322879,
-	"errorAt": null,
-	"version": null
+	"errorAt": 1798026458368
 }

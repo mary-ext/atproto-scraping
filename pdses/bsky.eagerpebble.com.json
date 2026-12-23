@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.eagerpebble.com/",
-	"status": "offline",
-	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"status": "online",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.eagerpebble.com"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797675395862
+	"errorAt": null
 }

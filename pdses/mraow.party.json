@@ -1,12 +1,12 @@
 {
 	"url": "https://mraow.party/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".mraow.party"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

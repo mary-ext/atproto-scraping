@@ -1,7 +1,7 @@
 {
 	"url": "https://saturn.pds.bekanntefreunde.de/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

@@ -1,7 +1,12 @@
 {
 	"url": "https://at.hearth.systems/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1797940848466,
-	"errorAt": 1797940848466,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "1.5.1+0f57955",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".at.hearth.systems"
+	]
 }

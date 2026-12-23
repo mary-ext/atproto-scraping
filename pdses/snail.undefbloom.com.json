@@ -1,6 +1,12 @@
 {
 	"url": "https://snail.undefbloom.com/",
-	"status": "unreachable",
+	"status": "online",
 	"firstSeenAt": 1797940848466,
-	"errorAt": 1797940848466
+	"errorAt": null,
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".snail.undefbloom.com"
+	],
+	"relayStatus": "active"
 }

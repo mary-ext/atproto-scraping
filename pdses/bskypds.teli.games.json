@@ -1,12 +1,12 @@
 {
 	"url": "https://bskypds.teli.games/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.182",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787274445808,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bskypds.teli.games"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1787274445808,
+	"errorAt": null
 }

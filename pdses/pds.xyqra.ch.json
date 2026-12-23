@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.xyqra.ch/",
+	"status": "online",
+	"firstSeenAt": 1798026458368,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.xyqra.ch"
+	],
+	"relayStatus": "active"
+}

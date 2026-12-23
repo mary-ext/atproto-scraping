@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.ninjaworld.org/",
+	"status": "online",
+	"firstSeenAt": 1798026458368,
+	"errorAt": null,
+	"version": "0.4.6000",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".ninjaworld.org"
+	],
+	"relayStatus": "active"
+}

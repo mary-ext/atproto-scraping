@@ -1,0 +1,12 @@
+{
+	"url": "https://auth.blitr.net/",
+	"status": "online",
+	"firstSeenAt": 1798026458368,
+	"errorAt": null,
+	"version": "0.4.7003",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".blitr.net"
+	],
+	"relayStatus": "active"
+}

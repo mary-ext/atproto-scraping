@@ -1,0 +1,12 @@
+{
+	"url": "https://bsky.lwehmschulte.de/",
+	"status": "online",
+	"firstSeenAt": 1798026458368,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bsky.lwehmschulte.de"
+	],
+	"relayStatus": "active"
+}

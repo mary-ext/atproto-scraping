@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.ffi.lol/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.219",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.ffi.lol"
 	],
 	"firstSeenAt": 1778373734747,
-	"errorAt": 1797762175883
+	"errorAt": null
 }

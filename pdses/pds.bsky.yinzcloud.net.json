@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.bsky.yinzcloud.net/",
 	"status": "offline",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [

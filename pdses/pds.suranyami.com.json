@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.suranyami.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".suranyami.com"
 	],
 	"firstSeenAt": 1782521196354,
-	"errorAt": 1797940848466
+	"errorAt": null
 }

@@ -2,7 +2,7 @@
 	"url": "https://entoloma.us-west.host.bsky.network/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "git-545fb4d",
+	"version": "git-88817b0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.social"

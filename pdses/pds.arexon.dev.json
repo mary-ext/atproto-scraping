@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.arexon.dev/",
 	"status": "online",
-	"firstSeenAt": 1797940848466,
-	"errorAt": null,
-	"version": "0.4.5069",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.arexon.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797940848466,
+	"errorAt": null
 }

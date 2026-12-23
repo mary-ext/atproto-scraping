@@ -1,7 +1,8 @@
 {
 	"url": "https://seitan.mokkenstorm.dev/",
 	"did": "did:plc:qsg7ruq353aw26k2ou625p4i",
-	"status": "unreachable",
+	"status": "online",
 	"firstSeenAt": 1797855410557,
-	"errorAt": 1797855410557
+	"errorAt": null,
+	"version": null
 }

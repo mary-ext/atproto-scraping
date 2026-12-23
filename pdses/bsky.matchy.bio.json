@@ -1,7 +1,12 @@
 {
 	"url": "https://bsky.matchy.bio/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1797940848466,
-	"errorAt": 1797940848466,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bsky.matchy.bio"
+	]
 }

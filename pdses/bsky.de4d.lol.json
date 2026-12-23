@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.de4d.lol/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1788490425346,
-	"errorAt": null,
 	"availableUserDomains": [
 		".de4d.lol"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1788490425346,
+	"errorAt": 1798026458368
 }

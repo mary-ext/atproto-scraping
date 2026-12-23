@@ -2,7 +2,7 @@
 	"url": "https://pds.sergi0g.dev/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "cocoon v0.16.0-0-gad90008",
+	"version": "cocoon v0.17.1-0-g4427479",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.sergi0g.dev"

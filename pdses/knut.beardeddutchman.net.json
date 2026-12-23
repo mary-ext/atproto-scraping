@@ -1,6 +1,7 @@
 {
 	"url": "https://knut.beardeddutchman.net/",
-	"status": "unreachable",
+	"status": "online",
 	"firstSeenAt": 1797940848466,
-	"errorAt": 1797940848466
+	"errorAt": null,
+	"version": "knot 1.20.2"
 }

@@ -1,11 +1,11 @@
 {
 	"url": "https://silvi-machine.taileeb6f3.ts.net/",
-	"status": "online",
-	"firstSeenAt": 1797675395862,
-	"errorAt": null,
+	"status": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".silvi-machine.taileeb6f3.ts.net"
-	]
+	],
+	"firstSeenAt": 1797675395862,
+	"errorAt": 1798026458368
 }

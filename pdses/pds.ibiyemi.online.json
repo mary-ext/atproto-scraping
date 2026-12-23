@@ -1,15 +1,15 @@
 {
 	"url": "https://pds.ibiyemi.online/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794199131147,
-	"errorAt": null,
 	"availableUserDomains": [
 		".com",
 		".ibiyemi.online",
 		".online",
 		".pds.ibiyemi.online"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1794199131147,
+	"errorAt": null
 }

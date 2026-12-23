@@ -1,0 +1,11 @@
+{
+	"url": "https://pds.stoosh.app/",
+	"status": "online",
+	"firstSeenAt": 1798026458368,
+	"errorAt": null,
+	"version": "0.5.59",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.stoosh.app"
+	]
+}

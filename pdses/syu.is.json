@@ -2,7 +2,7 @@
 	"url": "https://syu.is/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.7.2",
+	"version": "0.7.3",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".syu.is"

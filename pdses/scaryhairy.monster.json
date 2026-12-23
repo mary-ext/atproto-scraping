@@ -1,6 +1,6 @@
 {
 	"url": "https://scaryhairy.monster/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.223",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".scaryhairy.monster"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797940848466
+	"errorAt": null
 }

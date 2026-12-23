@@ -1,11 +1,11 @@
 {
 	"url": "https://pds.fabricacorp.com/",
 	"status": "online",
-	"version": "0.15.0+7b35df9876",
+	"version": "0.16.0-rc.2+b2c3851f90543d14d5577d66ad20d68e915623fd",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795761714754,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.fabricacorp.com"
-	]
+	],
+	"firstSeenAt": 1795761714754,
+	"errorAt": null
 }

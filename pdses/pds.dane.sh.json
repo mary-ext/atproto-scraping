@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.dane.sh/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.dane.sh"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797762175883
+	"errorAt": null
 }

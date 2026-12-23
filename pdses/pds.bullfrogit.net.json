@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.bullfrogit.net/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.bullfrogit.net"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797762175883
+	"errorAt": null
 }

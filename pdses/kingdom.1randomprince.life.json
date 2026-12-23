@@ -1,12 +1,12 @@
 {
 	"url": "https://kingdom.1randomprince.life/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.107",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".kingdom.1randomprince.life"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

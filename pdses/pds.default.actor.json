@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.default.actor/",
 	"status": "offline",
-	"relayStatus": "active",
+	"relayStatus": "idle",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

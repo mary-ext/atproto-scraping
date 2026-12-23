@@ -2,7 +2,7 @@
 	"url": "https://pds.crate.social/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "1.5.1+4bbde2544d0924ff2b8975182647ec7d81d1768a",
+	"version": "1.5.1+67327e8a435219dbe8df4fc791220767d94dfe5d",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".crate.social"

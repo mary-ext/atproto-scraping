@@ -1,6 +1,6 @@
 {
 	"url": "https://kanoah.pl/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".kanoah.pl"
 	],
 	"firstSeenAt": 1783823538884,
-	"errorAt": 1797940848466
+	"errorAt": null
 }

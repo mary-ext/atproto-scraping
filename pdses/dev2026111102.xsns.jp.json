@@ -1,6 +1,6 @@
 {
 	"url": "https://dev2026111102.xsns.jp/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".dev2026111102.xsns.jp"
 	],
 	"firstSeenAt": 1794462240177,
-	"errorAt": null
+	"errorAt": 1798026458368
 }

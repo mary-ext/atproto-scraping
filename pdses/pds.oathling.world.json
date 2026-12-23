@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.oathling.world/",
 	"status": "online",
-	"version": "0.4.5046",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782003253067,
-	"errorAt": null,
 	"availableUserDomains": [
 		".oathling.world"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1782003253067,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.briantajuddin.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.briantajuddin.com"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797675395862
+	"errorAt": null
 }

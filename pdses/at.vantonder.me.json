@@ -1,12 +1,12 @@
 {
 	"url": "https://at.vantonder.me/",
 	"status": "online",
+	"relayStatus": "idle",
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794804242058,
-	"errorAt": null,
 	"availableUserDomains": [
 		"at.vantonder.me"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794804242058,
+	"errorAt": null
 }

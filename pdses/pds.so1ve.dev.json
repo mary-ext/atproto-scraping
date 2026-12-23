@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.so1ve.dev/",
+	"status": "online",
+	"firstSeenAt": 1798026458368,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.so1ve.dev"
+	],
+	"relayStatus": "active"
+}
