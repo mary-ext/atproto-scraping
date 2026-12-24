@@ -2,7 +2,7 @@
 	"url": "https://certified.one/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.6.6",
+	"version": "0.7.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".certified.one"

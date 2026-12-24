@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.ka.ag/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.ka.ag"
 	],
 	"firstSeenAt": 1774056469302,
-	"errorAt": 1797762175883
+	"errorAt": null
 }

@@ -1,7 +1,7 @@
 {
 	"url": "https://dogleg.constrate.dev/",
 	"status": "unreachable",
+	"relayStatus": "offline",
 	"firstSeenAt": 1798026458368,
-	"errorAt": 1798026458368,
-	"relayStatus": "active"
+	"errorAt": 1798026458368
 }

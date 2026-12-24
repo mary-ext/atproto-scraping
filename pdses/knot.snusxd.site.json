@@ -1,7 +1,8 @@
 {
 	"url": "https://knot.snusxd.site/",
 	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798026458368,
 	"errorAt": null,
-	"relayStatus": "active"
+	"version": "knot 1.21.0"
 }

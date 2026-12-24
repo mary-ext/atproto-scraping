@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.thepurdys.online/",
 	"status": "online",
+	"relayStatus": "idle",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794897029979,
-	"errorAt": null,
 	"availableUserDomains": [
 		".thepurdys.online"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794897029979,
+	"errorAt": null
 }

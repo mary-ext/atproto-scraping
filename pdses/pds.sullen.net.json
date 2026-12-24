@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.sullen.net/",
 	"status": "online",
-	"relayStatus": "idle",
+	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

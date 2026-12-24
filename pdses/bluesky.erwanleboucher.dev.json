@@ -1,12 +1,12 @@
 {
 	"url": "https://bluesky.erwanleboucher.dev/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "cocoon v0.17.0-0-gdf14602",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bluesky.erwanleboucher.dev"
 	],
 	"firstSeenAt": 1774398402743,
-	"errorAt": null
+	"errorAt": 1798113279340
 }

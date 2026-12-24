@@ -1,7 +1,12 @@
 {
 	"url": "https://pds.twks.net/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798026458368,
-	"errorAt": 1798026458368,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.twks.net"
+	]
 }

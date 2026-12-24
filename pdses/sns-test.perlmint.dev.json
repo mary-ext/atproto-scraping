@@ -1,0 +1,11 @@
+{
+	"url": "https://sns-test.perlmint.dev/",
+	"status": "online",
+	"firstSeenAt": 1798113279340,
+	"errorAt": null,
+	"version": null,
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		"sns-test.perlmint.dev"
+	]
+}

@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.harrhy.xyz/",
+	"status": "online",
+	"firstSeenAt": 1798113279340,
+	"errorAt": null,
+	"version": "0.7.3",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".harrhy.xyz"
+	],
+	"relayStatus": "active"
+}

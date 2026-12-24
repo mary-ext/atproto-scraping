@@ -1,7 +1,7 @@
 {
 	"url": "https://skeetcentral.com/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "idle",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

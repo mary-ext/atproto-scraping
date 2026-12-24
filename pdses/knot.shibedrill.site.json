@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.shibedrill.site/",
-	"status": "online",
+	"status": "offline",
+	"version": "knot 1.21.0",
 	"firstSeenAt": 1798026458368,
-	"errorAt": null,
-	"version": "knot 1.21.0"
+	"errorAt": 1798113279340
 }

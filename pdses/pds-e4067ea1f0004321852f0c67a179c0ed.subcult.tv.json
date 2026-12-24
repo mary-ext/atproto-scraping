@@ -1,6 +1,6 @@
 {
 	"url": "https://pds-e4067ea1f0004321852f0c67a179c0ed.subcult.tv/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5036",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".subcult.tv"
 	],
 	"firstSeenAt": 1794111950378,
-	"errorAt": 1798026458368
+	"errorAt": null
 }

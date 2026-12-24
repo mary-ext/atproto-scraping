@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.ourhearth.site/",
+	"status": "online",
+	"firstSeenAt": 1798113279340,
+	"errorAt": null,
+	"version": "0.7.3",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.ourhearth.site"
+	],
+	"relayStatus": "active"
+}

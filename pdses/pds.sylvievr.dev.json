@@ -1,11 +1,11 @@
 {
 	"url": "https://pds.sylvievr.dev/",
 	"status": "online",
-	"relayStatus": "idle",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"pds.sylvievr.dev"
+		".pds.sylvievr.dev"
 	],
 	"firstSeenAt": 1789182348097,
 	"errorAt": null

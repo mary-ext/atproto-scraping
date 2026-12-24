@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.arkensys.dedyn.io/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "cocoon v0.17.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

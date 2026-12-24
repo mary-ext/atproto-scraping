@@ -1,6 +1,6 @@
 {
 	"url": "https://bluesky.zergy.net/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bluesky.zergy.net"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798026458368
+	"errorAt": null
 }

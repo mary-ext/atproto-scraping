@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.jarexibackblaze.org/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795589893495,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.jarexibackblaze.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795589893495,
+	"errorAt": 1798113279340
 }

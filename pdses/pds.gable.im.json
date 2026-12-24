@@ -1,0 +1,11 @@
+{
+	"url": "https://pds.gable.im/",
+	"status": "online",
+	"firstSeenAt": 1798113279340,
+	"errorAt": null,
+	"version": "0.7.2",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".gable.im"
+	]
+}

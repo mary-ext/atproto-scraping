@@ -1,0 +1,9 @@
+{
+	"did": "did:web:agent.walkercwhite.com",
+	"status": "online",
+	"firstSeenAt": 1798113279340,
+	"errorAt": null,
+	"hash": "e2HTeIzj85z2e4pReA1XMpVnV1bCF3TlZKNbewVJCcg",
+	"pds": "https://pds.walkercwhite.com/",
+	"labeler": null
+}

@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.ohnomer.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.ohnomer.com"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797940848466
+	"errorAt": null
 }

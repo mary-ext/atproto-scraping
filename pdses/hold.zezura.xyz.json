@@ -1,6 +1,6 @@
 {
 	"url": "https://hold.zezura.xyz/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.999",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".hold.zezura.xyz"
 	],
 	"firstSeenAt": 1786842484663,
-	"errorAt": 1798026458368
+	"errorAt": null
 }

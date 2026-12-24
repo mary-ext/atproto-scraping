@@ -1,0 +1,11 @@
+{
+	"url": "https://pds.motet.at/",
+	"status": "online",
+	"firstSeenAt": 1798113279340,
+	"errorAt": null,
+	"version": "0.15.0+4a8b9a4a94454b4a9816963de74c39266bc26b94",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".player.motet.at"
+	]
+}

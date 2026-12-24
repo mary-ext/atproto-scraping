@@ -1,9 +1,9 @@
 {
 	"url": "https://jesse.news/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "archival",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794290117441,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

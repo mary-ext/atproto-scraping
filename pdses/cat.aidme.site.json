@@ -1,0 +1,12 @@
+{
+	"url": "https://cat.aidme.site/",
+	"status": "online",
+	"firstSeenAt": 1798113279340,
+	"errorAt": null,
+	"version": "tranquil 0.6.0",
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		"aidme.site"
+	],
+	"relayStatus": "active"
+}

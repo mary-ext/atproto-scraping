@@ -1,10 +1,10 @@
 {
 	"url": "https://nattermere.com/",
-	"status": "online",
-	"firstSeenAt": 1796018886917,
-	"errorAt": null,
+	"status": "offline",
 	"version": null,
 	"availableUserDomains": [
 		".nattermere.com"
-	]
+	],
+	"firstSeenAt": 1796018886917,
+	"errorAt": 1798113279340
 }

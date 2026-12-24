@@ -1,12 +1,12 @@
 {
 	"url": "https://groups.bringyourown.computer/",
 	"status": "online",
-	"firstSeenAt": 1797590786286,
-	"errorAt": null,
-	"version": "0.15.0",
+	"relayStatus": "active",
+	"version": "0.16.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".groups.bringyourown.computer"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797590786286,
+	"errorAt": null
 }

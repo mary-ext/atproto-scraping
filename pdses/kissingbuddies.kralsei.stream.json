@@ -1,12 +1,12 @@
 {
 	"url": "https://kissingbuddies.kralsei.stream/",
 	"status": "online",
-	"version": "krisware 0.0.2-deltarune-tomorrow",
+	"relayStatus": "active",
+	"version": "krisware 1.0.0-deltarune-tomorrow",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"availableUserDomains": [
 		".kralsei.stream"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

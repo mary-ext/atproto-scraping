@@ -1,8 +1,8 @@
 {
 	"url": "https://labels.stech-gcp-labels.com/",
 	"did": "did:plc:oubsyca6hhgqhmbbk27lvs7c",
-	"status": "online",
+	"status": "offline",
 	"version": "0.2.0",
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1798113279340
 }

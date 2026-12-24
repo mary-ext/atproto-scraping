@@ -1,0 +1,9 @@
+{
+	"did": "did:web:info.fidesetofficium.fr",
+	"status": "online",
+	"firstSeenAt": 1798113279340,
+	"errorAt": null,
+	"hash": "usjrJhEmbK0M9QfYWd0gOuakrgqBgf5rRz2Bj5xT4xY",
+	"pds": "https://info.fidesetofficium.fr/",
+	"labeler": null
+}

@@ -1,0 +1,13 @@
+{
+	"url": "https://bskypds.hostinfr.com/",
+	"status": "online",
+	"firstSeenAt": 1798113279340,
+	"errorAt": null,
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".cloudoptimizedsmb.com",
+		".mcgurrin.net"
+	],
+	"relayStatus": "active"
+}
