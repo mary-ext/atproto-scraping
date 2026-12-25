@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.rosslab.cloud/",
 	"status": "online",
-	"firstSeenAt": 1797940848466,
-	"errorAt": null,
+	"relayStatus": "active",
 	"version": "0.7.2",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.rosslab.cloud"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1797940848466,
+	"errorAt": null
 }

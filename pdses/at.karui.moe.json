@@ -1,8 +1,8 @@
 {
 	"url": "https://at.karui.moe/",
 	"status": "online",
-	"relayStatus": "offline",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".at.karui.moe"

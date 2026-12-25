@@ -1,6 +1,11 @@
 {
 	"url": "https://pds.uselovelace.com/",
-	"status": "unreachable",
+	"status": "online",
 	"firstSeenAt": 1797190172270,
-	"errorAt": 1797190172270
+	"errorAt": null,
+	"version": "0.7.2",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".uselovelace.com"
+	]
 }

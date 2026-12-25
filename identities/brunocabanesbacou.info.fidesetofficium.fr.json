@@ -1,9 +1,9 @@
 {
 	"did": "did:web:brunocabanesbacou.info.fidesetofficium.fr",
 	"status": "online",
-	"firstSeenAt": 1798113279340,
-	"errorAt": null,
-	"hash": "ahc87DH2uO1w3OLrYb1eirCgJAAGDRmBT72R6CSEv8c",
+	"hash": "YzBvK9-SpIXftcPaJAN6Eyrx-Z7B8r7K3utlJaV1K_A",
 	"pds": "https://info.fidesetofficium.fr/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798113279340,
+	"errorAt": null
 }

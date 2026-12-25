@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.kittens.fyi/",
 	"status": "online",
+	"relayStatus": "idle",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777336761419,
-	"errorAt": null,
 	"availableUserDomains": [
 		"pds.kittens.fyi"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1777336761419,
+	"errorAt": null
 }

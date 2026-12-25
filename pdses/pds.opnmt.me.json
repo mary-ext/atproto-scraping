@@ -2,7 +2,7 @@
 	"url": "https://pds.opnmt.me/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.7001",
+	"version": "0.7.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".opnmt.me"

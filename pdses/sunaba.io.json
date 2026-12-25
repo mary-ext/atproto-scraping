@@ -1,8 +1,8 @@
 {
 	"url": "https://sunaba.io/",
 	"status": "online",
-	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".sunaba.io"

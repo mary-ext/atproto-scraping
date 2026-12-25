@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.mona.cat/",
 	"status": "online",
-	"relayStatus": "idle",
+	"relayStatus": "active",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

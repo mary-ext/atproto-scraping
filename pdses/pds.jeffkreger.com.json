@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.jeffkreger.com/",
+	"status": "online",
+	"firstSeenAt": 1798199155625,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.jeffkreger.com"
+	],
+	"relayStatus": "active"
+}

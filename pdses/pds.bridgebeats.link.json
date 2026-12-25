@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.bridgebeats.link/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.bridgebeats.link"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798113279340
+	"errorAt": null
 }

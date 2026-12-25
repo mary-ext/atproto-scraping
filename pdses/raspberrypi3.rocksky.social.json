@@ -1,12 +1,12 @@
 {
 	"url": "https://raspberrypi3.rocksky.social/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "clojure-pds v0.1.0-dev",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".rocksky.social"
 	],
 	"firstSeenAt": 1792205909018,
-	"errorAt": null
+	"errorAt": 1798199155625
 }

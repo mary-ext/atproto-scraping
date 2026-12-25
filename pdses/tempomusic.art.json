@@ -1,13 +1,13 @@
 {
 	"url": "https://tempomusic.art/",
 	"status": "online",
-	"version": "0.4.5027",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1774056469302,
-	"errorAt": null,
 	"availableUserDomains": [
 		".tempomusic.art",
 		".tempomusic.band"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1774056469302,
+	"errorAt": null
 }

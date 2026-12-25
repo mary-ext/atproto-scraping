@@ -1,7 +1,7 @@
 {
 	"url": "https://bsky.3615.computer/",
 	"status": "unreachable",
+	"relayStatus": "active",
 	"firstSeenAt": 1798026458368,
-	"errorAt": 1798026458368,
-	"relayStatus": "active"
+	"errorAt": 1798199155625
 }

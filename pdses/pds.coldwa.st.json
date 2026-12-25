@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.coldwa.st/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.6.6",
 	"inviteCodeRequired": false,
@@ -8,5 +8,5 @@
 		".pds.coldwa.st"
 	],
 	"firstSeenAt": 1796933224897,
-	"errorAt": 1798113279340
+	"errorAt": null
 }

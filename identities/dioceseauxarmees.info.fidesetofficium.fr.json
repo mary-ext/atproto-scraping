@@ -1,9 +1,9 @@
 {
 	"did": "did:web:dioceseauxarmees.info.fidesetofficium.fr",
 	"status": "online",
-	"firstSeenAt": 1798113279340,
-	"errorAt": null,
-	"hash": "6Hpid68Yy_i-lrS4utj9ClZdPmVuKJmTVS8YzRnLbmE",
+	"hash": "gwJJ9ZVC54FHRtSFrsHGUsnCytT6jGa0gfAiz7rto2A",
 	"pds": "https://info.fidesetofficium.fr/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798113279340,
+	"errorAt": null
 }

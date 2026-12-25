@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.heni.lol/",
+	"status": "online",
+	"firstSeenAt": 1798199155625,
+	"errorAt": null,
+	"version": "cocoon v0.17.1-0-g4427479",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.heni.lol"
+	],
+	"relayStatus": "active"
+}

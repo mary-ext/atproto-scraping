@@ -1,0 +1,12 @@
+{
+	"url": "https://agnos.is/",
+	"status": "online",
+	"firstSeenAt": 1798199155625,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".agnos.is"
+	],
+	"relayStatus": "active"
+}

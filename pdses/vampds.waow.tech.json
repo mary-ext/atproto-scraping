@@ -2,7 +2,7 @@
 	"url": "https://vampds.waow.tech/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.1.3",
+	"version": "0.2.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".vampds.waow.tech"

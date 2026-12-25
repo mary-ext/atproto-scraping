@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.louisvillebsky.social/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -9,5 +9,5 @@
 		".pds.louisvillebsky.app"
 	],
 	"firstSeenAt": 1797855410557,
-	"errorAt": 1798113279340
+	"errorAt": null
 }

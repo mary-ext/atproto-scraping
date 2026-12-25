@@ -1,6 +1,6 @@
 {
 	"url": "https://oddtech.now/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.208",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".oddtech.now"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1797855410557
+	"errorAt": null
 }

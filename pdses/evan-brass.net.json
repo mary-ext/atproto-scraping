@@ -1,12 +1,12 @@
 {
 	"url": "https://evan-brass.net/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "cocoon v0.15.3",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".evan-brass.net"
 	],
 	"firstSeenAt": 1791691092014,
-	"errorAt": null
+	"errorAt": 1798199155625
 }

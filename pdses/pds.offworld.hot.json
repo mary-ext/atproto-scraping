@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.offworld.hot/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796536066507,
-	"errorAt": null,
 	"availableUserDomains": [
 		".offworld.hot"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796536066507,
+	"errorAt": 1798199155625
 }

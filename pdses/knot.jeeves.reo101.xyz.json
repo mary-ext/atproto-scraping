@@ -2,7 +2,7 @@
 	"url": "https://knot.jeeves.reo101.xyz/",
 	"status": "online",
 	"relayStatus": "active",
+	"version": "knot 1.21.0",
 	"firstSeenAt": 1797024083552,
-	"errorAt": null,
-	"version": "knot 1.20.2"
+	"errorAt": null
 }

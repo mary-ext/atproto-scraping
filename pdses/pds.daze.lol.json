@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.daze.lol/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "idle",
 	"version": "tranquil 0.6.7",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785809857866,
-	"errorAt": null,
 	"availableUserDomains": [
 		"daze.lol"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1785809857866,
+	"errorAt": 1798199155625
 }

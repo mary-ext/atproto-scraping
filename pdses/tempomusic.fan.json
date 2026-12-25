@@ -1,12 +1,12 @@
 {
 	"url": "https://tempomusic.fan/",
 	"status": "online",
-	"version": "0.4.5027",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1787533613154,
-	"errorAt": null,
 	"availableUserDomains": [
 		".tempomusic.fan"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1787533613154,
+	"errorAt": null
 }

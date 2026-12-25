@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.rcape.org/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5046",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1780188544584,
-	"errorAt": null,
 	"availableUserDomains": [
 		".rcape.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1780188544584,
+	"errorAt": 1798199155625
 }

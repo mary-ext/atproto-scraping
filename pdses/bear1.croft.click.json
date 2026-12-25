@@ -1,12 +1,12 @@
 {
 	"url": "https://bear1.croft.click/",
-	"status": "offline",
-	"relayStatus": "active",
+	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.68.2",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bear1.croft.click"
 	],
 	"firstSeenAt": 1785120066926,
-	"errorAt": 1798113279340
+	"errorAt": null
 }

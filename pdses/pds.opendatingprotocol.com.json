@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.opendatingprotocol.com/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794897029979,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.opendatingprotocol.com"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1794897029979,
+	"errorAt": null
 }

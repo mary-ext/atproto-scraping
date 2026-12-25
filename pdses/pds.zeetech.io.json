@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.zeetech.io/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "1.21.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

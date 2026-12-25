@@ -1,12 +1,12 @@
 {
 	"url": "https://at.afoch.net/",
 	"status": "online",
-	"version": "0.4.5069",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782175656469,
-	"errorAt": null,
 	"availableUserDomains": [
 		".afoch.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1782175656469,
+	"errorAt": null
 }

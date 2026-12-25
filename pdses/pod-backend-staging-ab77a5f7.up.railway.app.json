@@ -1,7 +1,11 @@
 {
 	"url": "https://pod-backend-staging-ab77a5f7.up.railway.app/",
-	"status": "unreachable",
+	"status": "online",
 	"relayStatus": "active",
 	"firstSeenAt": 1797105738323,
-	"errorAt": 1798026458368
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".staging.memorysns.social"
+	]
 }

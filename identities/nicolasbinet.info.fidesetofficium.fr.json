@@ -1,9 +1,9 @@
 {
 	"did": "did:web:nicolasbinet.info.fidesetofficium.fr",
 	"status": "online",
-	"firstSeenAt": 1798113279340,
-	"errorAt": null,
-	"hash": "upgC4IQwHm398YYtMp9Dp_TSLih0uLsX5QMRN7lKSkE",
+	"hash": "mfXL8X1XDRwy5J9jjNSx4vmweJWXmXJf_Khgw9QBIok",
 	"pds": "https://info.fidesetofficium.fr/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798113279340,
+	"errorAt": null
 }

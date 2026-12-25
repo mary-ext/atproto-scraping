@@ -1,12 +1,12 @@
 {
 	"url": "https://normies.live/",
 	"status": "online",
-	"relayStatus": "active",
-	"firstSeenAt": 1797940848466,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".normies.live"
-	]
+	],
+	"firstSeenAt": 1797940848466,
+	"errorAt": null
 }

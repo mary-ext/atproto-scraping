@@ -1,12 +1,12 @@
 {
 	"url": "https://groups.gscheiterl.at/",
 	"status": "online",
-	"firstSeenAt": 1798113279340,
-	"errorAt": null,
-	"version": "0.15.0",
+	"relayStatus": "active",
+	"version": "0.16.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".gscheiterl.at"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1798113279340,
+	"errorAt": null
 }

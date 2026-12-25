@@ -1,11 +1,12 @@
 {
 	"url": "https://sns-test.perlmint.dev/",
-	"status": "online",
-	"firstSeenAt": 1798113279340,
-	"errorAt": null,
+	"status": "offline",
 	"version": null,
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		"sns-test.perlmint.dev"
-	]
+	],
+	"firstSeenAt": 1798113279340,
+	"errorAt": 1798199155625,
+	"relayStatus": "offline"
 }

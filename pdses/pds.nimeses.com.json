@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.nimeses.com/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "idle",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [

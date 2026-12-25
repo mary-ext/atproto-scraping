@@ -1,12 +1,12 @@
 {
 	"url": "https://at.fabio.sh/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1784946385136,
-	"errorAt": null,
 	"availableUserDomains": [
 		".at.fabio.sh"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1784946385136,
+	"errorAt": 1798199155625
 }
