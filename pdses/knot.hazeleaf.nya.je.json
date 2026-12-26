@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.hazeleaf.nya.je/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1798026458368,
-	"errorAt": 1798199155625
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://at.horlo.net/",
 	"status": "online",
+	"relayStatus": "idle",
 	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		"at.horlo.net"
 	],
 	"firstSeenAt": 1796840468983,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

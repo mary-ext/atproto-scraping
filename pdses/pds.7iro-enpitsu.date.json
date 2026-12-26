@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.7iro-enpitsu.date/",
+	"status": "online",
+	"firstSeenAt": 1798283674067,
+	"errorAt": null,
+	"version": "0.4.5051",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".7iro-enpitsu.date"
+	],
+	"relayStatus": "active"
+}

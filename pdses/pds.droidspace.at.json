@@ -1,6 +1,11 @@
 {
 	"url": "https://pds.droidspace.at/",
-	"status": "unreachable",
+	"status": "online",
 	"firstSeenAt": 1798199155625,
-	"errorAt": 1798199155625
+	"errorAt": null,
+	"version": "0.7.1",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.droidspace.at"
+	]
 }

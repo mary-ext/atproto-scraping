@@ -1,12 +1,12 @@
 {
 	"url": "https://loves.brussels/",
-	"status": "online",
-	"firstSeenAt": 1797762175883,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".loves.brussels"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797762175883,
+	"errorAt": 1798283674067
 }

@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.yukiscorner.de/",
+	"status": "online",
+	"firstSeenAt": 1798283674067,
+	"errorAt": null,
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".yukiscorner.de"
+	],
+	"relayStatus": "idle"
+}

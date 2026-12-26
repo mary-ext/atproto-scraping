@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.tiefenmoser.net/",
+	"status": "online",
+	"firstSeenAt": 1798283674067,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.tiefenmoser.net"
+	],
+	"relayStatus": "active"
+}

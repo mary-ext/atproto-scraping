@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.wouldcop.com/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".wouldcop.com"
 	],
 	"firstSeenAt": 1784773885207,
-	"errorAt": 1798199155625
+	"errorAt": null
 }

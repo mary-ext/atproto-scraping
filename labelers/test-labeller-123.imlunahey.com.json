@@ -1,8 +1,8 @@
 {
 	"url": "https://test-labeller-123.imlunahey.com/",
 	"did": "did:plc:gclep67kb2bifr3praijwoun",
-	"status": "online",
+	"status": "offline",
+	"version": null,
 	"firstSeenAt": 1796933224897,
-	"errorAt": null,
-	"version": null
+	"errorAt": 1798283674067
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.reverb256.ca/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.reverb256.ca"
 	],
 	"firstSeenAt": 1793247672259,
-	"errorAt": 1797762175883
+	"errorAt": null
 }

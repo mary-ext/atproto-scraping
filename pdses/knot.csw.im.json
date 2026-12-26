@@ -2,7 +2,7 @@
 	"url": "https://knot.csw.im/",
 	"status": "online",
 	"relayStatus": "active",
+	"version": "knot 1.21.0",
 	"firstSeenAt": 1797435409184,
-	"errorAt": null,
-	"version": "knot 1.20.1"
+	"errorAt": null
 }

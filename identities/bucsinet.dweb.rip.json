@@ -1,0 +1,9 @@
+{
+	"did": "did:web:bucsinet.dweb.rip",
+	"status": "online",
+	"firstSeenAt": 1798283674067,
+	"errorAt": null,
+	"hash": "05UHFwtzfrNFFDXCoOcpx0IIocEV34Za9_lBB5lTWIw",
+	"pds": "https://pds.rip/",
+	"labeler": null
+}

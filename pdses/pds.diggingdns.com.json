@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.diggingdns.com/",
+	"status": "online",
+	"firstSeenAt": 1798283674067,
+	"errorAt": null,
+	"version": "0.7.3",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".diggingdns.com"
+	],
+	"relayStatus": "active"
+}

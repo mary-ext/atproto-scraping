@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.tetote-garden.bid/",
-	"status": "online",
-	"firstSeenAt": 1797855410557,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".tetote-garden.bid"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797855410557,
+	"errorAt": 1798283674067
 }

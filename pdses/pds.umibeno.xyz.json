@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.umibeno.xyz/",
-	"status": "online",
-	"relayStatus": "active",
-	"firstSeenAt": 1796659713018,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".umibeno.xyz"
-	]
+	],
+	"firstSeenAt": 1796659713018,
+	"errorAt": 1798283674067
 }

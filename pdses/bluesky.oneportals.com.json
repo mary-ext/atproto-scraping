@@ -1,11 +1,11 @@
 {
 	"url": "https://bluesky.oneportals.com/",
-	"status": "online",
-	"firstSeenAt": 1797283844163,
-	"errorAt": null,
+	"status": "offline",
 	"version": "0.4.182",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bluesky.oneportals.com"
-	]
+	],
+	"firstSeenAt": 1797283844163,
+	"errorAt": 1798283674067
 }

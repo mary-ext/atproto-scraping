@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.dcbsky.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".dcbsky.com"
 	],
 	"firstSeenAt": 1792984264159,
-	"errorAt": 1798199155625
+	"errorAt": null
 }

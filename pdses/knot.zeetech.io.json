@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.zeetech.io/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1793334064370,
 	"errorAt": null

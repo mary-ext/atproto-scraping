@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.musgo.dev/",
+	"status": "online",
+	"firstSeenAt": 1798283674067,
+	"errorAt": null,
+	"version": "cocoon 0.17.1",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".musgo.dev"
+	],
+	"relayStatus": "active"
+}

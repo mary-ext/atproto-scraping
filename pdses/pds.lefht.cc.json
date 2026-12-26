@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.lefht.cc/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791691092014,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.lefht.cc"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1791691092014,
+	"errorAt": null
 }

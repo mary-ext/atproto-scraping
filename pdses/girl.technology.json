@@ -1,12 +1,12 @@
 {
 	"url": "https://girl.technology/",
-	"status": "offline",
-	"relayStatus": "offline",
-	"version": "0.4.5069",
+	"status": "online",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".girl.technology"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798199155625
+	"errorAt": null
 }

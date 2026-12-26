@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.xyqra.ch/",
 	"status": "online",
+	"relayStatus": "offline",
+	"version": "knot 1.21.0",
 	"firstSeenAt": 1798026458368,
-	"errorAt": null,
-	"version": "knot 1.20.0",
-	"relayStatus": "offline"
+	"errorAt": null
 }

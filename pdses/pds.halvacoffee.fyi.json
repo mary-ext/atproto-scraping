@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.halvacoffee.fyi/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782348487260,
-	"errorAt": null,
 	"availableUserDomains": [
-		"pds.halvacoffee.fyi"
+		".pds.halvacoffee.fyi"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1782348487260,
+	"errorAt": null
 }

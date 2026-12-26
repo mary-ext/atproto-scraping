@@ -1,8 +1,8 @@
 {
 	"url": "https://pronounsinb.io/",
 	"did": "did:plc:vud7oo5sc7k256jjplfxlnhm",
-	"status": "online",
+	"status": "offline",
 	"version": "0.2.0",
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1798283674067
 }

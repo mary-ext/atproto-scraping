@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.mendoheritage.com/",
+	"status": "online",
+	"firstSeenAt": 1798283674067,
+	"errorAt": null,
+	"version": "0.4.5051",
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		".mendoheritage.com"
+	],
+	"relayStatus": "active"
+}

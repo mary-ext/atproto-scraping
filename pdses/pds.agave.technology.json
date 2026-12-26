@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.agave.technology/",
 	"status": "online",
+	"relayStatus": "idle",
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792897845829,
-	"errorAt": null,
 	"availableUserDomains": [
 		"agave.technology"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1792897845829,
+	"errorAt": null
 }

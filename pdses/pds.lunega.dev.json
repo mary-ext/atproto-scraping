@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.lunega.dev/",
-	"status": "online",
-	"firstSeenAt": 1797855410557,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.lunega.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797855410557,
+	"errorAt": 1798283674067
 }

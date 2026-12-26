@@ -2,11 +2,11 @@
 	"url": "https://pds.cowrus.com/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.5069",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1781311990124,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.cowrus.com"
-	]
+	],
+	"firstSeenAt": 1781311990124,
+	"errorAt": null
 }

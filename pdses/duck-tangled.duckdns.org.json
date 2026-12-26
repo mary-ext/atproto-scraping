@@ -1,7 +1,8 @@
 {
 	"url": "https://duck-tangled.duckdns.org/",
 	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798199155625,
 	"errorAt": null,
-	"relayStatus": "active"
+	"version": "knot 1.21.0"
 }

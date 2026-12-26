@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.thcyron.de/",
-	"status": "online",
-	"firstSeenAt": 1797675395862,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.thcyron.de"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797675395862,
+	"errorAt": 1798283674067
 }

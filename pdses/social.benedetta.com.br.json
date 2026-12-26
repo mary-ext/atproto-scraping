@@ -1,6 +1,6 @@
 {
 	"url": "https://social.benedetta.com.br/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".social.benedetta.com.br"
 	],
 	"firstSeenAt": 1795846599821,
-	"errorAt": 1798113279340
+	"errorAt": null
 }

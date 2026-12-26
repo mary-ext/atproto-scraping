@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.akatombo.click/",
-	"status": "online",
-	"firstSeenAt": 1798026458368,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".akatombo.click"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1798026458368,
+	"errorAt": 1798283674067
 }

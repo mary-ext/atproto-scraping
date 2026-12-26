@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.cutie.zone/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1785465325585,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.cutie.zone"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1785465325585,
+	"errorAt": null
 }

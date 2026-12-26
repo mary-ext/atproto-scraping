@@ -2,10 +2,10 @@
 	"url": "https://data.johnecheck.org/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": "tranquil 0.9.1",
+	"version": "1.5.1+0f57955",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"johnecheck.org"
+		".johnecheck.org"
 	],
 	"firstSeenAt": 1796134463114,
 	"errorAt": null

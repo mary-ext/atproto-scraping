@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.bytestall.info/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.bytestall.info"
 	],
 	"firstSeenAt": 1797855410557,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

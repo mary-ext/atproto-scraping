@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.based.zone/",
 	"status": "online",
-	"version": "0.4.5034",
+	"relayStatus": "offline",
+	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.based.zone"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -1,8 +1,8 @@
 {
 	"url": "https://shinies.atawoo.com/",
 	"did": "did:plc:lr5smbne6sydt7gjymthx3ld",
-	"status": "online",
+	"status": "offline",
 	"version": null,
 	"firstSeenAt": 1796745103113,
-	"errorAt": null
+	"errorAt": 1798283674067
 }

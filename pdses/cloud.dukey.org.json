@@ -2,5 +2,6 @@
 	"url": "https://cloud.dukey.org/",
 	"status": "unreachable",
 	"firstSeenAt": 1798199155625,
-	"errorAt": 1798199155625
+	"errorAt": 1798199155625,
+	"relayStatus": "offline"
 }

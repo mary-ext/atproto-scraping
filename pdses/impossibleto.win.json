@@ -1,12 +1,12 @@
 {
 	"url": "https://impossibleto.win/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1793593429618,
-	"errorAt": null,
 	"availableUserDomains": [
 		".impossibleto.win"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793593429618,
+	"errorAt": null
 }

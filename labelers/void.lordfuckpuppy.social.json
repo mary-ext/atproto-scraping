@@ -1,8 +1,8 @@
 {
 	"url": "https://void.lordfuckpuppy.social/",
 	"did": "did:plc:lbbrb5arllpvepzxckxvyu7g",
-	"status": "online",
+	"status": "offline",
+	"version": "0.2.0",
 	"firstSeenAt": 1796933224897,
-	"errorAt": null,
-	"version": "0.2.0"
+	"errorAt": 1798283674067
 }

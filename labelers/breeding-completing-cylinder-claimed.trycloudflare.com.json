@@ -1,8 +1,8 @@
 {
 	"url": "https://breeding-completing-cylinder-claimed.trycloudflare.com/",
 	"did": "did:plc:hdz4r4wprb67x2rjzdx2jybj",
-	"status": "online",
+	"status": "offline",
+	"version": "0.2.0",
 	"firstSeenAt": 1798113279340,
-	"errorAt": null,
-	"version": "0.2.0"
+	"errorAt": 1798283674067
 }

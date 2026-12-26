@@ -1,7 +1,8 @@
 {
 	"url": "https://knot.alexander-reiter.at/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798199155625,
-	"errorAt": 1798199155625,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "knot 1.21.0"
 }

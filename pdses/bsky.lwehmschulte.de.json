@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.lwehmschulte.de/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.lwehmschulte.de"
 	],
 	"firstSeenAt": 1798026458368,
-	"errorAt": null
+	"errorAt": 1798283674067
 }

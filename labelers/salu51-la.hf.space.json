@@ -1,8 +1,8 @@
 {
 	"url": "https://salu51-la.hf.space/",
 	"did": "did:plc:ffabi27ixnp2mnmpyu6hv465",
-	"status": "online",
+	"status": "offline",
 	"version": "0.1.159",
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1798283674067
 }

@@ -1,11 +1,11 @@
 {
 	"url": "https://bluesky.5i.fi/",
 	"status": "online",
-	"version": "0.4.5051",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bluesky.5i.fi"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.140041.xyz/",
+	"status": "online",
+	"firstSeenAt": 1798283674067,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".140041.xyz"
+	],
+	"relayStatus": "active"
+}

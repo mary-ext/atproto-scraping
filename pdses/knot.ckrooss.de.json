@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.ckrooss.de/",
 	"status": "online",
-	"firstSeenAt": 1798026458368,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "knot 1.21.0",
-	"relayStatus": "active"
+	"firstSeenAt": 1798026458368,
+	"errorAt": null
 }

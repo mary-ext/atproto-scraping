@@ -1,6 +1,6 @@
 {
 	"url": "https://at.fabio.sh/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".at.fabio.sh"
 	],
 	"firstSeenAt": 1784946385136,
-	"errorAt": 1798199155625
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.hazne.de/",
 	"status": "online",
-	"firstSeenAt": 1798026458368,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.hazne.de"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1798026458368,
+	"errorAt": null
 }

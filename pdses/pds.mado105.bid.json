@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.mado105.bid/",
-	"status": "online",
-	"firstSeenAt": 1797105738323,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".mado105.bid"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797105738323,
+	"errorAt": 1798283674067
 }

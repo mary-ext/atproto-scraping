@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.beep.moe/",
-	"status": "online",
-	"firstSeenAt": 1798026458368,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".beep.moe"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1798026458368,
+	"errorAt": 1798283674067
 }

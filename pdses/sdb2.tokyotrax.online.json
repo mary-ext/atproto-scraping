@@ -1,0 +1,12 @@
+{
+	"url": "https://sdb2.tokyotrax.online/",
+	"status": "online",
+	"firstSeenAt": 1798283674067,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".sdb2.tokyotrax.online"
+	],
+	"relayStatus": "active"
+}

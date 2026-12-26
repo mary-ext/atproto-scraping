@@ -1,6 +1,7 @@
 {
 	"url": "https://git.lortane.com/",
-	"status": "unreachable",
+	"status": "online",
 	"firstSeenAt": 1798199155625,
-	"errorAt": 1798199155625
+	"errorAt": null,
+	"version": "knot 1.21.0"
 }
