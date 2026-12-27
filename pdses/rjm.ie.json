@@ -1,12 +1,12 @@
 {
 	"url": "https://rjm.ie/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1781744035026,
-	"errorAt": null,
 	"availableUserDomains": [
 		".rjm.ie"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1781744035026,
+	"errorAt": 1798370665814
 }

@@ -1,11 +1,11 @@
 {
 	"url": "https://pds.hylift.org/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.hylift.org"
 	],
 	"firstSeenAt": 1795323737242,
-	"errorAt": 1798283674067
+	"errorAt": null
 }

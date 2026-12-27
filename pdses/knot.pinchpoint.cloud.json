@@ -1,7 +1,8 @@
 {
 	"url": "https://knot.pinchpoint.cloud/",
 	"status": "online",
+	"version": "knot 1.21.0",
 	"firstSeenAt": 1798199155625,
 	"errorAt": null,
-	"version": "knot 1.21.0"
+	"relayStatus": "active"
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.corkboard.at/",
 	"status": "online",
-	"relayStatus": "active",
-	"firstSeenAt": 1796659713018,
-	"errorAt": null,
+	"relayStatus": "idle",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.corkboard.at"
-	]
+	],
+	"firstSeenAt": 1796659713018,
+	"errorAt": null
 }

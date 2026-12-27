@@ -2,7 +2,7 @@
 	"url": "https://pds.kakuna.garden/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "kakuna v0.2.3",
+	"version": "kakuna v0.3.2",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".lvndr.town",

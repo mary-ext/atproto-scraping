@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.radial.fan/",
 	"status": "online",
-	"version": "0.4.5043",
+	"relayStatus": "active",
+	"version": "0.4.5065",
 	"inviteCodeRequired": false,
-	"firstSeenAt": 1779151571026,
-	"errorAt": null,
 	"availableUserDomains": [
 		".radial.fan"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1779151571026,
+	"errorAt": null
 }

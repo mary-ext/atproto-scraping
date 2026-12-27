@@ -1,7 +1,12 @@
 {
 	"url": "https://pds.hrk.my.id/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798199155625,
-	"errorAt": 1798199155625,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.hrk.my.id"
+	]
 }

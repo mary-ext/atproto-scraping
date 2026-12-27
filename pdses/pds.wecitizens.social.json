@@ -2,7 +2,7 @@
 	"url": "https://pds.wecitizens.social/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "4d4ec14be9f7",
+	"version": "fe16efb2ebcc",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".wecitizens.social"

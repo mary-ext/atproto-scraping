@@ -1,12 +1,12 @@
 {
 	"url": "https://pds-one.modelo.social/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.7.0",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".modelo.social"
 	],
 	"firstSeenAt": 1797283844163,
-	"errorAt": null
+	"errorAt": 1798370665814
 }

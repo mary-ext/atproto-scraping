@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.ip-logger.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.ip-logger.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

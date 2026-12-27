@@ -1,8 +1,8 @@
 {
 	"url": "https://spoilers.professorbutts.com/",
 	"did": "did:plc:fmnlag6dlehqu4734z3npiuv",
-	"status": "offline",
+	"status": "online",
 	"version": "0.2.0",
 	"firstSeenAt": 1796134463114,
-	"errorAt": 1798283674067
+	"errorAt": null
 }

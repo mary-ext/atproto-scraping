@@ -3,9 +3,10 @@
 	"status": "online",
 	"version": "0.4.5044",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bluesky.ekgld.com"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": null,
+	"relayStatus": "active"
 }

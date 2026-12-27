@@ -2,7 +2,7 @@
 	"url": "https://bsky.krtko.me/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.5.55",
+	"version": "0.7.3",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.krtko.me"

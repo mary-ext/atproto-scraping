@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.elt.lat/",
-	"status": "online",
-	"firstSeenAt": 1797105738323,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.elt.lat"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797105738323,
+	"errorAt": 1798370665814
 }

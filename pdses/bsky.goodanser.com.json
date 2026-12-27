@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.goodanser.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.goodanser.com"
 	],
 	"firstSeenAt": 1778200803872,
-	"errorAt": 1798283674067
+	"errorAt": null
 }

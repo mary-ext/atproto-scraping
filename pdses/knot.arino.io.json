@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.arino.io/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1798026458368,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

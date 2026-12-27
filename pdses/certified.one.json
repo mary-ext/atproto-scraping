@@ -1,6 +1,6 @@
 {
 	"url": "https://certified.one/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.7.1",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".certified.one"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798283674067
+	"errorAt": null
 }

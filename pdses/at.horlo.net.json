@@ -1,7 +1,7 @@
 {
 	"url": "https://at.horlo.net/",
 	"status": "online",
-	"relayStatus": "idle",
+	"relayStatus": "active",
 	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.grungus.cat/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1798113279340,
 	"errorAt": null

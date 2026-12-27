@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.martials.no/",
-	"status": "online",
-	"firstSeenAt": 1798283674067,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "knot 1.21.0",
-	"relayStatus": "active"
+	"firstSeenAt": 1798283674067,
+	"errorAt": 1798370665814
 }

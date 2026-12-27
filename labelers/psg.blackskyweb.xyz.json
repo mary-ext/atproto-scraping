@@ -1,8 +1,8 @@
 {
 	"url": "https://psg.blackskyweb.xyz/",
 	"did": "did:plc:hyxvvmbvp55svzo32ibcixhe",
-	"status": "offline",
+	"status": "online",
 	"version": null,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798283674067
+	"errorAt": null
 }

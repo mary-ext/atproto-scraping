@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.moffat.io/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.5034",
+	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.moffat.io"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798283674067
+	"errorAt": null
 }

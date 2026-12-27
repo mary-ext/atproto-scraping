@@ -1,12 +1,12 @@
 {
 	"url": "https://zds.gillao.net/",
-	"status": "offline",
-	"relayStatus": "offline",
-	"version": "zds v0.29.4",
+	"status": "online",
+	"relayStatus": "active",
+	"version": "zds 0.31.10",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".zds.gillao.net"
 	],
 	"firstSeenAt": 1792119983106,
-	"errorAt": 1798113279340
+	"errorAt": null
 }

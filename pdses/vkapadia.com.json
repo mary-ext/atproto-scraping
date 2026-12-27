@@ -1,11 +1,11 @@
 {
 	"url": "https://vkapadia.com/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.67",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".vkapadia.com"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798283674067
+	"errorAt": null
 }

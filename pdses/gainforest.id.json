@@ -1,7 +1,7 @@
 {
 	"url": "https://gainforest.id/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.6.4",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

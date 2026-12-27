@@ -1,13 +1,13 @@
 {
 	"url": "https://pds.girlies.moe/",
 	"status": "online",
-	"version": "tranquil 0.8.0",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777855213099,
-	"errorAt": null,
 	"availableUserDomains": [
-		"girlies.moe",
-		"pds.girlies.moe"
+		".girlies.moe",
+		".pds.girlies.moe"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1777855213099,
+	"errorAt": null
 }

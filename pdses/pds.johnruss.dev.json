@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.johnruss.dev/",
 	"status": "online",
-	"firstSeenAt": 1798283674067,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.johnruss.dev"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1798283674067,
+	"errorAt": null
 }
