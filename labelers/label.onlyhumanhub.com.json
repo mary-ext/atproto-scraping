@@ -1,8 +1,8 @@
 {
 	"url": "https://label.onlyhumanhub.com/",
 	"did": "did:plc:6awpdvr4kfiwd467of4nlkac",
-	"status": "online",
+	"status": "offline",
+	"version": null,
 	"firstSeenAt": 1796341452920,
-	"errorAt": null,
-	"version": null
+	"errorAt": 1798465129619
 }

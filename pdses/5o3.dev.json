@@ -1,6 +1,6 @@
 {
 	"url": "https://5o3.dev/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".5o3.dev"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1798465129619
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.theblueai.org/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5034",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".pds.theblueai.org"
 	],
 	"firstSeenAt": 1782953236069,
-	"errorAt": null
+	"errorAt": 1798465129619
 }

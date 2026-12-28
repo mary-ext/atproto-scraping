@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.wickd.xyz/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.wickd.xyz"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1798465129619
 }

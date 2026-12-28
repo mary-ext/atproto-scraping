@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.lunna.dev/",
+	"status": "online",
+	"firstSeenAt": 1798465129619,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.lunna.dev"
+	],
+	"relayStatus": "offline"
+}

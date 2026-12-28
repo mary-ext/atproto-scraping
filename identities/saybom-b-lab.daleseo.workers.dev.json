@@ -1,0 +1,9 @@
+{
+	"did": "did:web:saybom-b-lab.daleseo.workers.dev",
+	"status": "online",
+	"firstSeenAt": 1798465129619,
+	"errorAt": null,
+	"hash": "OhouuT6tjUIjD3Uhg85x1LSu0HkgyqOQwqqjpbZ1YAU",
+	"pds": "https://saybom-sync-lab.daleseo.workers.dev/",
+	"labeler": null
+}

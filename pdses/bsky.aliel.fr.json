@@ -1,7 +1,7 @@
 {
 	"url": "https://bsky.aliel.fr/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.138",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

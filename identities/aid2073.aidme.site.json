@@ -1,9 +1,9 @@
 {
 	"did": "did:web:aid2073.aidme.site",
-	"status": "online",
+	"status": "offline",
 	"hash": "SzNXQkJW_pyrvX9dT06gyoi_1THf13qFtZ-IdtWf1NE",
 	"pds": "https://app.aidme.site/",
 	"labeler": null,
 	"firstSeenAt": 1795508521805,
-	"errorAt": null
+	"errorAt": 1798465129619
 }

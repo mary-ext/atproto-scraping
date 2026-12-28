@@ -2,7 +2,7 @@
 	"url": "https://vesuvius.pyroclastic.cloud/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.16.0-rc.2+e32cc45b33",
+	"version": "0.16.0-rc.2+551fada322",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".atproto.camp",

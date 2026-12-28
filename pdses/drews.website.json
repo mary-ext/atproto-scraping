@@ -1,6 +1,6 @@
 {
 	"url": "https://drews.website/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".drews.website"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798370665814
+	"errorAt": null
 }

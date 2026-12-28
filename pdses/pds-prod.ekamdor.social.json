@@ -1,0 +1,12 @@
+{
+	"url": "https://pds-prod.ekamdor.social/",
+	"status": "online",
+	"firstSeenAt": 1798465129619,
+	"errorAt": null,
+	"version": null,
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		".id.ekamdor.social"
+	],
+	"relayStatus": "active"
+}

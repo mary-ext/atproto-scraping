@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.pollen.place/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.6.4",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1774916948798,
-	"errorAt": null,
 	"availableUserDomains": [
 		"pollen.place"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1774916948798,
+	"errorAt": 1798465129619
 }

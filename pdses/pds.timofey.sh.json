@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.timofey.sh/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".timofey.sh"
 	],
 	"firstSeenAt": 1795846599821,
-	"errorAt": null
+	"errorAt": 1798465129619
 }

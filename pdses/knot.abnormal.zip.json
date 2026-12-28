@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.abnormal.zip/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1793683195278,
 	"errorAt": null

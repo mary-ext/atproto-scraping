@@ -1,7 +1,12 @@
 {
 	"url": "https://igency.io/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798370665814,
-	"errorAt": 1798370665814,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "0.7.1",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".igency.io"
+	]
 }

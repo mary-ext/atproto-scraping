@@ -2,11 +2,11 @@
 	"url": "https://pds.mistyttm.dev/",
 	"status": "online",
 	"relayStatus": "active",
-	"firstSeenAt": 1797940848466,
-	"errorAt": null,
-	"version": "0.4.5069",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.mistyttm.dev"
-	]
+	],
+	"firstSeenAt": 1797940848466,
+	"errorAt": null
 }

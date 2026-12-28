@@ -2,8 +2,8 @@
 	"url": "https://ailove.at.peedee.es/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.7001",
-	"inviteCodeRequired": true,
+	"version": "Shiftwind v5.1.0",
+	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".ailove.at.peedee.es"
 	],

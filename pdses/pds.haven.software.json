@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.haven.software/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "matrix-appservice-atproto",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

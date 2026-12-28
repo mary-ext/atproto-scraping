@@ -1,7 +1,7 @@
 {
 	"url": "https://yvr.whims.io/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.219",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
@@ -9,5 +9,5 @@
 		".yvr.whims.io"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798370665814
+	"errorAt": null
 }

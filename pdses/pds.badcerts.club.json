@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.badcerts.club/",
 	"status": "online",
-	"version": "0.4.5059",
+	"relayStatus": "active",
+	"version": "0.4.7003",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794804242058,
-	"errorAt": null,
 	"availableUserDomains": [
 		".badcerts.club"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794804242058,
+	"errorAt": null
 }

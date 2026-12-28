@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.moutonlab.eu/",
 	"status": "online",
-	"version": "0.4.219",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1778805740891,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.moutonlab.eu"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1778805740891,
+	"errorAt": null
 }

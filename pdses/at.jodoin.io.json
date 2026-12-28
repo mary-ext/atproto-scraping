@@ -1,12 +1,12 @@
 {
 	"url": "https://at.jodoin.io/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".jodoin.io"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

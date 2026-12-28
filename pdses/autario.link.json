@@ -1,11 +1,11 @@
 {
 	"url": "https://autario.link/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".autario.link"
 	],
 	"firstSeenAt": 1797381723743,
-	"errorAt": 1798370665814
+	"errorAt": null
 }

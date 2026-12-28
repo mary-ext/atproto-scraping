@@ -1,7 +1,7 @@
 {
 	"url": "https://forge.notsobad.dev/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1796933224897,
 	"errorAt": null

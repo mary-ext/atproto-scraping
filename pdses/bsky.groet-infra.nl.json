@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.groet-infra.nl/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.107",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782521196354,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.groet-infra.nl"
-	]
+	],
+	"firstSeenAt": 1782521196354,
+	"errorAt": null
 }

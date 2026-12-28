@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.bossley.com/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794199131147,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.bossley.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1794199131147,
+	"errorAt": null
 }

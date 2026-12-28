@@ -1,12 +1,12 @@
 {
 	"url": "https://super.fish/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".super.fish"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798370665814
+	"errorAt": null
 }

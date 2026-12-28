@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.samclemente.me/",
-	"status": "offline",
-	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"status": "online",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.samclemente.me"
 	],
 	"firstSeenAt": 1797024083552,
-	"errorAt": 1797190172270
+	"errorAt": null
 }
