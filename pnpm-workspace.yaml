@@ -1,1 +1,3 @@
+minimumReleaseAgeExclude:
+  - '@atcute/*'
 minimumReleaseAgeExcludePrune: true
