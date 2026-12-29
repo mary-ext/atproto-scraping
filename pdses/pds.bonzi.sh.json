@@ -1,7 +1,12 @@
 {
 	"url": "https://pds.bonzi.sh/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798465129619,
-	"errorAt": 1798465129619,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.bonzi.sh"
+	]
 }

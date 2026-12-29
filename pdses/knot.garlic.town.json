@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.garlic.town/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1797762175883,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

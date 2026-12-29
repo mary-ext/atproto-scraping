@@ -1,12 +1,12 @@
 {
 	"url": "https://pds404.uk/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "cocoon v0.15-0-gec9eb18",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds404.uk"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

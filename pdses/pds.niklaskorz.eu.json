@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.niklaskorz.eu/",
 	"status": "online",
-	"firstSeenAt": 1798465129619,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.niklaskorz.eu"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1798465129619,
+	"errorAt": null
 }

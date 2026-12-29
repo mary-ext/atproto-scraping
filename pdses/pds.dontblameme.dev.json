@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.dontblameme.dev/",
-	"status": "offline",
-	"relayStatus": "offline",
-	"version": "0.4.7001",
+	"status": "online",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		".pds.dontblameme.dev"
+		".dontblameme.dev"
 	],
 	"firstSeenAt": 1798026458368,
-	"errorAt": 1798465129619
+	"errorAt": null
 }

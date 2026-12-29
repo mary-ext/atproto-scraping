@@ -1,7 +1,12 @@
 {
 	"url": "https://pds.bobvarioa.com/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798370665814,
-	"errorAt": 1798370665814,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.bobvarioa.com"
+	]
 }

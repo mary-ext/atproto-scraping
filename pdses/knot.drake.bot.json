@@ -1,7 +1,8 @@
 {
 	"url": "https://knot.drake.bot/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798465129619,
-	"errorAt": 1798465129619,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "knot 1.21.0"
 }

@@ -1,7 +1,12 @@
 {
 	"url": "https://bpds.dshagaa.com/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798465129619,
-	"errorAt": 1798465129619,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bpds.dshagaa.com"
+	]
 }

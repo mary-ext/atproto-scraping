@@ -1,6 +1,6 @@
 {
 	"url": "https://bs.pasqal.ovh/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "idle",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bs.pasqal.ovh"
 	],
 	"firstSeenAt": 1797762175883,
-	"errorAt": 1797940848466
+	"errorAt": null
 }

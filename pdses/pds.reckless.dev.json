@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.reckless.dev/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.7002",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

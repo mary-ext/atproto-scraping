@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.switzerny.org/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.switzerny.org"
 	],
 	"firstSeenAt": 1796840468983,
-	"errorAt": 1797590786286
+	"errorAt": null
 }

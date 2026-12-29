@@ -1,7 +1,8 @@
 {
 	"url": "https://knot.service.mzwing.eu.org/",
 	"status": "online",
+	"version": "knot 1.21.0",
 	"firstSeenAt": 1798283674067,
 	"errorAt": null,
-	"version": "knot 1.21.0"
+	"relayStatus": "active"
 }

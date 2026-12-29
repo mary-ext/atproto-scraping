@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.natelytle.ca/",
+	"status": "online",
+	"firstSeenAt": 1798549205976,
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.natelytle.ca"
+	],
+	"relayStatus": "active"
+}

@@ -1,7 +1,7 @@
 {
 	"url": "https://b3.hk/",
 	"status": "offline",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
@@ -10,5 +10,5 @@
 		".xsnow.live"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798370665814
+	"errorAt": 1798549205976
 }

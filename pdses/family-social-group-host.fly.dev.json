@@ -1,12 +1,12 @@
 {
 	"url": "https://family-social-group-host.fly.dev/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.10.0",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".family-social-group-host.fly.dev"
 	],
 	"firstSeenAt": 1796388954861,
-	"errorAt": null
+	"errorAt": 1798549205976
 }

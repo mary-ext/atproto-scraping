@@ -1,7 +1,7 @@
 {
 	"url": "https://babu.dev/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "v0.1.16-ded443d7",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

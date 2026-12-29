@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.pyrox.dev/",
-	"status": "offline",
-	"relayStatus": "active",
+	"status": "online",
+	"relayStatus": "offline",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1795412664974,
-	"errorAt": 1798465129619
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://zds.garlic.town/",
 	"status": "online",
-	"relayStatus": "active",
-	"firstSeenAt": 1797762175883,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "zds v0.29.4",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".zds.garlic.town"
-	]
+	],
+	"firstSeenAt": 1797762175883,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.futur.blue/",
 	"status": "online",
-	"version": "pegasus 95bb2c2",
+	"relayStatus": "active",
+	"version": "pegasus 9587b28",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.futur.blue"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.raizo.dev/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

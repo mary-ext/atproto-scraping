@@ -1,6 +1,6 @@
 {
 	"url": "https://phl.sh/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".phl.sh"
 	],
 	"firstSeenAt": 1797283844163,
-	"errorAt": null
+	"errorAt": 1798549205976
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.adadoai.com/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1788404077006,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky.adadoai.com"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1788404077006,
+	"errorAt": null
 }

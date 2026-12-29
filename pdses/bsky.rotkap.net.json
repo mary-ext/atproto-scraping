@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.rotkap.net/",
-	"status": "offline",
-	"relayStatus": "offline",
-	"version": "0.4.5051",
+	"status": "online",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.rotkap.net"
 	],
 	"firstSeenAt": 1777163773896,
-	"errorAt": 1798465129619
+	"errorAt": null
 }

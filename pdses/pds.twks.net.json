@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.twks.net/",
-	"status": "offline",
-	"relayStatus": "active",
+	"status": "online",
+	"relayStatus": "offline",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.twks.net"
 	],
 	"firstSeenAt": 1798026458368,
-	"errorAt": 1798465129619
+	"errorAt": null
 }

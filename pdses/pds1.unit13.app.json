@@ -1,7 +1,7 @@
 {
 	"url": "https://pds1.unit13.app/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

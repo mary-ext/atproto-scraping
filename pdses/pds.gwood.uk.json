@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.gwood.uk/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.gwood.uk"
 	],
 	"firstSeenAt": 1798199155625,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1798549205976
 }

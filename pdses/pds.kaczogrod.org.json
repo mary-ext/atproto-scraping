@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.kaczogrod.org/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.kaczogrod.org"
 	],
 	"firstSeenAt": 1798283674067,
-	"errorAt": null
+	"errorAt": 1798549205976
 }

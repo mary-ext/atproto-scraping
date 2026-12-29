@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.timofey.sh/",
-	"status": "offline",
+	"status": "online",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1798370665814,
-	"errorAt": 1798465129619
+	"errorAt": null
 }

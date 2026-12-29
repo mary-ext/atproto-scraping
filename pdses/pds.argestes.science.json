@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.argestes.science/",
+	"status": "online",
+	"firstSeenAt": 1798549205976,
+	"errorAt": null,
+	"version": "cocoon 0.17.1",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".argestes.science"
+	],
+	"relayStatus": "active"
+}

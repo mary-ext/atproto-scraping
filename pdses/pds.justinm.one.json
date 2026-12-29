@@ -1,8 +1,8 @@
 {
 	"url": "https://pds.justinm.one/",
-	"status": "offline",
+	"status": "online",
 	"version": "bluepds",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798465129619
+	"errorAt": null
 }

@@ -2,5 +2,6 @@
 	"url": "https://live-1.pdsswarm.space/",
 	"status": "unreachable",
 	"firstSeenAt": 1798465129619,
-	"errorAt": 1798465129619
+	"errorAt": 1798465129619,
+	"relayStatus": "offline"
 }

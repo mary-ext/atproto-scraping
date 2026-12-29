@@ -1,7 +1,14 @@
 {
 	"url": "https://bluesky.openscience.ph/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798465129619,
-	"errorAt": 1798465129619,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "cocoon 9d76555",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".obraa.org",
+		".openscience.ph",
+		".pinoyseoul.com"
+	]
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://dex-id.it/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793334064370,
-	"errorAt": null,
 	"availableUserDomains": [
 		".dex-id.it"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1793334064370,
+	"errorAt": null
 }

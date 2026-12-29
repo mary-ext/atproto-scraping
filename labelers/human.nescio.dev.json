@@ -1,8 +1,8 @@
 {
 	"url": "https://human.nescio.dev/",
 	"did": "did:plc:nqvpozdidayems4vien27k2k",
-	"status": "online",
+	"status": "offline",
+	"version": null,
 	"firstSeenAt": 1795846599821,
-	"errorAt": null,
-	"version": null
+	"errorAt": 1798549205976
 }

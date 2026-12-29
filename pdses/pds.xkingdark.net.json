@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.xkingdark.net/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.xkingdark.net"
 	],
 	"firstSeenAt": 1798283674067,
-	"errorAt": 1798370665814
+	"errorAt": null
 }

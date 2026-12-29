@@ -1,0 +1,9 @@
+{
+	"did": "did:web:test4.pds.parakeet.at",
+	"status": "online",
+	"firstSeenAt": 1798549205976,
+	"errorAt": null,
+	"hash": "471LgLTsUu218DmxGfe4ePec6v-b1V7v4zYN8oKzF9w",
+	"pds": "https://pds.parakeet.at/",
+	"labeler": null
+}

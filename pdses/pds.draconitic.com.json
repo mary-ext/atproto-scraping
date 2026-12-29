@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.draconitic.com/",
 	"status": "online",
-	"relayStatus": "active",
-	"firstSeenAt": 1798283674067,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.draconitic.com"
-	]
+	],
+	"firstSeenAt": 1798283674067,
+	"errorAt": null
 }

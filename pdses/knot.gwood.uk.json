@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.gwood.uk/",
-	"status": "online",
-	"firstSeenAt": 1798370665814,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "knot 1.21.0",
-	"relayStatus": "active"
+	"firstSeenAt": 1798370665814,
+	"errorAt": 1798549205976
 }
