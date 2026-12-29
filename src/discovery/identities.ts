@@ -1,5 +1,3 @@
-import { hash } from 'node:crypto';
-
 import { getLabelerEndpoint, getPdsEndpoint } from '@atcute/identity';
 import { AtprotoWebDidDocumentResolver } from '@atcute/identity-resolver';
 import { differenceInDays } from 'date-fns/differenceInDays';
@@ -13,6 +11,7 @@ import {
 } from '../constants.ts';
 import type { IdentityEntry } from '../state.ts';
 import { mapWithDomainLimit } from '../utils/concurrency.ts';
+import { hashDidDocument } from '../utils/did-document.ts';
 import { coerceServiceEndpoint, getRegistrableDomain } from '../utils/did.ts';
 import { onlineFetch, unreachableFetch } from '../utils/fetch.ts';
 import { isInDailyShard } from '../utils/shard.ts';
@@ -85,10 +84,9 @@ export const crawlIdentities = async (options: IdentityCrawlOptions): Promise<Id
 					throw new Error(`did mismatch (got ${doc.id})`);
 				}
 
-				const text = JSON.stringify(doc);
-				const sha256sum = hash('sha256', text, 'base64url');
+				const docHash = hashDidDocument(doc);
 
-				if (entry.hash !== sha256sum) {
+				if (entry.hash !== docHash) {
 					const pds = coerceServiceEndpoint(getPdsEndpoint(doc));
 					const labeler = coerceServiceEndpoint(getLabelerEndpoint(doc));
 
@@ -102,7 +100,7 @@ export const crawlIdentities = async (options: IdentityCrawlOptions): Promise<Id
 						labelers.set(labeler, did);
 					}
 
-					entry.hash = sha256sum;
+					entry.hash = docHash;
 					entry.pds = pds ?? null;
 					entry.labeler = labeler ?? null;
 				}
