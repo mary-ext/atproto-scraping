@@ -9,10 +9,8 @@ export const BSKY_RELAYS = [
 export const EXTRA_RELAYS = ['https://relay3.fr.hose.cam'] as const;
 
 export const JETSTREAM_URLS = [
-	'wss://jetstream1.us-west.bsky.network',
-	'wss://jetstream2.us-west.bsky.network',
-	'wss://jetstream1.us-east.bsky.network',
-	'wss://jetstream2.us-east.bsky.network',
+	'https://jetstream.us-west.bsky.network',
+	'https://jetstream.us-east.bsky.network',
 ];
 
 /** if `now` and `errorAt` has passed this amount of days, it should stop tracking. */
