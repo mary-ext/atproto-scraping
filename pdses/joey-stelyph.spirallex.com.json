@@ -1,11 +1,11 @@
 {
 	"url": "https://joey-stelyph.spirallex.com/",
-	"status": "online",
+	"status": "offline",
 	"version": null,
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		"joey-stelyph.spirallex.com"
 	],
 	"firstSeenAt": 1781916554623,
-	"errorAt": null
+	"errorAt": 1798557490257
 }

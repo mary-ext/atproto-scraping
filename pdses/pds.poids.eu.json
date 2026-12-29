@@ -1,7 +1,13 @@
 {
 	"url": "https://pds.poids.eu/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798549205976,
-	"errorAt": 1798549205976,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".b3.hk",
+		".xsnow.live"
+	]
 }

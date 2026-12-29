@@ -1,6 +1,12 @@
 {
 	"url": "https://pds.manczak.net/",
-	"status": "unreachable",
+	"status": "online",
 	"firstSeenAt": 1798549205976,
-	"errorAt": 1798549205976
+	"errorAt": null,
+	"version": "tranquil 0.10.0",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.manczak.net"
+	],
+	"relayStatus": "active"
 }

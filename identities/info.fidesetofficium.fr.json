@@ -1,9 +1,9 @@
 {
 	"did": "did:web:info.fidesetofficium.fr",
-	"status": "online",
+	"status": "offline",
 	"hash": "PPni6UY85IF0e2GdhQ_NsVMZJyvTZeOSlx1oQrRHYrs",
 	"pds": "https://info.fidesetofficium.fr/",
 	"labeler": null,
 	"firstSeenAt": 1798113279340,
-	"errorAt": null
+	"errorAt": 1798557490257
 }

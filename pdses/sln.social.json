@@ -1,7 +1,12 @@
 {
 	"url": "https://sln.social/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798549205976,
-	"errorAt": 1798549205976,
-	"relayStatus": "active"
+	"errorAt": null,
+	"version": "0.4.7001",
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		".sln.social"
+	]
 }

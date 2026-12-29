@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.jakob.garden/",
+	"status": "online",
+	"firstSeenAt": 1798557490257,
+	"errorAt": null,
+	"version": "zds 0.33.2",
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.jakob.garden"
+	],
+	"relayStatus": "active"
+}

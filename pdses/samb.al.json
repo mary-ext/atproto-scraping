@@ -1,6 +1,6 @@
 {
 	"url": "https://samb.al/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".samb.al"
 	],
 	"firstSeenAt": 1795067599992,
-	"errorAt": 1798465129619
+	"errorAt": null
 }

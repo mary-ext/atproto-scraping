@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.cncptpr.xyz/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".cncptpr.xyz"
 	],
 	"firstSeenAt": 1798026458368,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1798557490257
 }
