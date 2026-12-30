@@ -110,8 +110,6 @@ if (!skipDiscovery) {
 
 	// chain did:web crawling right after Jetstream completes so both overlap with PLC
 	const jetstreamAndIdentitiesPromise = crawlJetstream(firehoseCursor).then(async (jsResult) => {
-		const forceRefreshHosts = new Set<string>();
-
 		for (const did of jsResult.discoveredDids) {
 			const host = did.slice(8);
 			const existing = identities.get(host);
@@ -124,18 +122,13 @@ if (!skipDiscovery) {
 					firstSeenAt: now,
 					errorAt: null,
 				});
-				forceRefreshHosts.add(host);
 			} else if (existing.errorAt !== null) {
 				console.log(`  [track] found ${did} (errored, resetting)`);
 				existing.errorAt = null;
-				forceRefreshHosts.add(host);
 			}
 		}
 
-		for (const did of jsResult.updatedDids) {
-			forceRefreshHosts.add(did.slice(8));
-		}
-
+		const forceRefreshHosts = new Set(Array.from(jsResult.updatedDids, (did) => did.slice(8)));
 		const identityResult = await crawlIdentities({ identities, forceRefreshHosts, now });
 
 		return { jsResult, identityResult };

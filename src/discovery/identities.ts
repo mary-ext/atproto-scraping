@@ -12,7 +12,7 @@ import { isInDailyShard } from '../utils/shard.ts';
 export interface IdentityCrawlOptions {
 	/** current identity entries keyed by host (not mutated). */
 	identities: ReadonlyMap<string, IdentityEntry>;
-	/** hosts that must be resolved in this run (newly discovered or emitted an identity event). */
+	/** hosts that must be resolved in this run even if healthy (emitted an identity event). */
 	forceRefreshHosts: ReadonlySet<string>;
 	/** current unix timestamp in milliseconds. */
 	now: number;
