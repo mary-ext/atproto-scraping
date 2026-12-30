@@ -86,15 +86,23 @@ export const hostFromUrl = (url: string): string => {
 /**
  * read the persisted cursor state from `state.json`.
  *
- * @returns parsed cursor state, or `undefined` if missing or invalid
+ * @returns parsed cursor state, or `undefined` if the file does not exist
+ * @throws when `state.json` cannot be read or fails schema validation
  */
 export const readCursorState = async (): Promise<CursorState | undefined> => {
+	let source: string;
 	try {
-		const source = await readFile(STATE_FILE, 'utf-8');
-		return v.parse(cursorState, JSON.parse(source));
-	} catch {
-		return undefined;
+		source = await readFile(STATE_FILE, 'utf-8');
+	} catch (err) {
+		if (err instanceof Error && 'code' in err && err.code === 'ENOENT') {
+			return undefined;
+		}
+
+		throw err;
 	}
+
+	// an invalid file must not be mistaken for a missing one, as that would replay everything from the start
+	return v.parse(cursorState, JSON.parse(source));
 };
 
 /**
