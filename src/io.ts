@@ -12,7 +12,7 @@ const STATE_FILE = 'state.json';
  *
  * @param dir directory path containing per-entity JSON files
  * @param schema valibot schema to validate each parsed file
- * @returns sorted map of filename (without `.json`) to parsed entity
+ * @returns map of filename (without `.json`) to parsed entity
  * @throws when a file cannot be read or fails schema validation
  */
 export const readEntityDir = async <T>(
@@ -38,8 +38,6 @@ export const readEntityDir = async <T>(
 		},
 		{ concurrency: 64 },
 	);
-
-	entries.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
 
 	return new Map(entries);
 };

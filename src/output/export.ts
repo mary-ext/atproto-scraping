@@ -3,13 +3,9 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { dequal } from 'dequal';
 
 import type { IdentityEntry, LabelerEntry, PDSEntry } from '../state.ts';
+import { sortedEntries } from '../utils/sort.ts';
 
 const EXPORT_FILE = 'dist/instances.json';
-
-const sortedEntries = <T>(map: ReadonlyMap<string, T>): [string, T][] => {
-	// oxlint-disable-next-line unicorn/no-array-sort -- sorting newly created array
-	return Array.from(map.entries()).sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
-};
 
 /**
  * generate and write `dist/instances.json` if any entity fields changed (ignoring `generatedAt`).

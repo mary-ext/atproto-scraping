@@ -2,6 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 
 import { MAX_FAILURE_DAYS } from '../constants.ts';
 import type { LabelerEntry, PDSEntry } from '../state.ts';
+import { sortedEntries } from '../utils/sort.ts';
 
 const RESULT_FILE = 'README.md';
 
@@ -19,11 +20,6 @@ const sanitize = (str: string): string => {
 		.replace(/[^ a-zA-Z0-9-_=+.,:;!`'"<>()[\]/\\]/g, '')
 		.replace(/([<\\[!`]|(?<=\s)[_])/g, '\\$1')
 		.slice(0, 65);
-};
-
-const sortedEntries = <T>(map: ReadonlyMap<string, T>): [string, T][] => {
-	// oxlint-disable-next-line unicorn/no-array-sort -- sorting newly created array
-	return Array.from(map.entries()).sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
 };
 
 /**
