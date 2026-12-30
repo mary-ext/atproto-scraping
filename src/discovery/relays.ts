@@ -17,9 +17,8 @@ import {
 	PLC_URL,
 	REFRESH_SHARD_DAYS,
 } from '../constants.ts';
-import { hostFromUrl } from '../io.ts';
 import type { RelayHostStatus } from '../state.ts';
-import { coerceServiceEndpoint } from '../utils/did.ts';
+import { coerceServiceEndpoint, hostFromUrl } from '../utils/did.ts';
 import { onlineFetch } from '../utils/fetch.ts';
 import { isInDailyShard } from '../utils/shard.ts';
 

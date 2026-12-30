@@ -5,11 +5,12 @@ import { crawlIdentities } from '../src/discovery/identities.ts';
 import { crawlJetstream } from '../src/discovery/jetstream.ts';
 import { crawlPlcDirectory } from '../src/discovery/plc.ts';
 import { crawlRelays } from '../src/discovery/relays.ts';
-import { hostFromUrl, readCursorState, readEntityDir, writeCursorState, writeEntityDir } from '../src/io.ts';
+import { readCursorState, readEntityDir, writeCursorState, writeEntityDir } from '../src/io.ts';
 import { generateExport } from '../src/output/export.ts';
 import { generateMarkdown } from '../src/output/markdown.ts';
 import { probeLabelers, probePdses } from '../src/probe.ts';
 import { identitySchema, labelerSchema, pdsSchema, type RelayHostStatus } from '../src/state.ts';
+import { hostFromUrl } from '../src/utils/did.ts';
 
 const args = new Set(process.argv.slice(2));
 const skipDiscovery = args.has('--skip-discovery');

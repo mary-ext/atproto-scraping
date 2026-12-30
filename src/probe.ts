@@ -9,10 +9,9 @@ import {
 	PROBE_CONCURRENCY,
 	REFRESH_SHARD_DAYS,
 } from './constants.ts';
-import { hostFromUrl } from './io.ts';
 import { type LabelerEntry, markFailed, type PDSEntry } from './state.ts';
 import { mapWithDomainLimit } from './utils/concurrency.ts';
-import { getRegistrableDomain } from './utils/did.ts';
+import { getRegistrableDomain, hostFromUrl } from './utils/did.ts';
 import { InvalidContentTypeError, onlineFetch, unreachableFetch } from './utils/fetch.ts';
 import { isInDailyShard } from './utils/shard.ts';
 

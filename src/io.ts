@@ -77,17 +77,6 @@ export const writeEntityDir = async <T>(
 };
 
 /**
- * derive a filesystem-safe filename key from a URL's host.
- *
- * @param url normalized service endpoint URL
- * @returns URL host component
- * @throws when `url` is not a valid URL
- */
-export const hostFromUrl = (url: string): string => {
-	return new URL(url).host;
-};
-
-/**
  * read the persisted cursor state from `state.json`.
  *
  * @returns parsed cursor state, or `undefined` if the file does not exist
