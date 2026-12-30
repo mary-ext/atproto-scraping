@@ -1,32 +1,15 @@
 import process from 'node:process';
 
-import pmap from 'p-map';
-
 import { EXCLUSIONS_RE } from '../src/constants.ts';
 import { crawlIdentities } from '../src/discovery/identities.ts';
 import { crawlJetstream } from '../src/discovery/jetstream.ts';
 import { crawlPlcDirectory } from '../src/discovery/plc.ts';
 import { crawlRelays } from '../src/discovery/relays.ts';
-import {
-	hostFromUrl,
-	readCursorState,
-	readEntityDir,
-	removeEntity,
-	writeCursorState,
-	writeEntity,
-} from '../src/io.ts';
+import { hostFromUrl, readCursorState, readEntityDir, writeCursorState, writeEntityDir } from '../src/io.ts';
 import { generateExport } from '../src/output/export.ts';
 import { generateMarkdown } from '../src/output/markdown.ts';
 import { probeLabelers, probePdses } from '../src/probe.ts';
-import {
-	type IdentityEntry,
-	identitySchema,
-	type LabelerEntry,
-	labelerSchema,
-	type PDSEntry,
-	pdsSchema,
-	type RelayHostStatus,
-} from '../src/state.ts';
+import { identitySchema, labelerSchema, pdsSchema, type RelayHostStatus } from '../src/state.ts';
 
 const args = new Set(process.argv.slice(2));
 const skipDiscovery = args.has('--skip-discovery');
@@ -49,19 +32,9 @@ console.log(
 );
 
 // working copies (orig* maps remain untouched for diff-based writes)
-const pdses = new Map<string, PDSEntry>(
-	Array.from(origPdses.entries(), ([host, entry]) => [host, structuredClone(entry)]),
-);
-const labelers = new Map<string, LabelerEntry>(
-	Array.from(origLabelers.entries(), ([host, entry]) => [host, structuredClone(entry)]),
-);
-const identities = new Map<string, IdentityEntry>(
-	Array.from(origIdentities.entries(), ([host, entry]) => [host, structuredClone(entry)]),
-);
-
-const removedPdses = new Set<string>();
-const removedLabelers = new Set<string>();
-const removedIdentities = new Set<string>();
+let pdses = structuredClone(origPdses);
+let labelers = structuredClone(origLabelers);
+let identities = structuredClone(origIdentities);
 
 let plcCursor = initialCursors?.plc.cursor;
 let firehoseCursor = initialCursors?.firehose.cursor;
@@ -120,20 +93,6 @@ const trackLabeler = (url: string, did: string): void => {
 	}
 };
 
-const applyRelayStatuses = (
-	map: Map<string, PDSEntry>,
-	statuses: ReadonlyMap<string, RelayHostStatus>,
-): void => {
-	for (const [host, entry] of map) {
-		const nextStatus = statuses.get(host);
-		if (nextStatus !== undefined) {
-			entry.relayStatus = nextStatus;
-		} else {
-			delete entry.relayStatus;
-		}
-	}
-};
-
 // #endregion
 
 // #region phase 1: concurrent discovery
@@ -151,18 +110,15 @@ if (!skipDiscovery) {
 
 	// chain did:web crawling right after Jetstream completes so both overlap with PLC
 	const jetstreamAndIdentitiesPromise = crawlJetstream(firehoseCursor).then(async (jsResult) => {
-		const snapshot = new Map<string, IdentityEntry>(
-			Array.from(origIdentities.entries(), ([host, entry]) => [host, structuredClone(entry)]),
-		);
 		const forceRefreshHosts = new Set<string>();
 
 		for (const did of jsResult.discoveredDids) {
 			const host = did.slice(8);
-			const existing = snapshot.get(host);
+			const existing = identities.get(host);
 
 			if (existing === undefined) {
 				console.log(`  [track] found ${did}`);
-				snapshot.set(host, {
+				identities.set(host, {
 					did,
 					status: 'unreachable',
 					firstSeenAt: now,
@@ -180,11 +136,7 @@ if (!skipDiscovery) {
 			forceRefreshHosts.add(did.slice(8));
 		}
 
-		const identityResult = await crawlIdentities({
-			identities: snapshot,
-			forceRefreshHosts,
-			now,
-		});
+		const identityResult = await crawlIdentities({ identities, forceRefreshHosts, now });
 
 		return { jsResult, identityResult };
 	});
@@ -198,13 +150,7 @@ if (!skipDiscovery) {
 	plcCursor = plcResult.cursor;
 	firehoseCursor = jsResult.cursor;
 
-	for (const [host, entry] of identityResult.updated) {
-		identities.set(host, entry);
-	}
-	for (const host of identityResult.removed) {
-		identities.delete(host);
-		removedIdentities.add(host);
-	}
+	identities = identityResult.identities;
 
 	for (const url of plcResult.pdsUrls) {
 		trackPds(url);
@@ -231,37 +177,14 @@ if (!skipDiscovery) {
 // #region phase 2: online verification
 
 if (!skipProbe) {
-	const pdsProbeResult = await probePdses({
-		pdses,
-		relayCandidates: relayCandidatePdsUrls,
-		now,
-	});
-
-	for (const [host, entry] of pdsProbeResult.updated) {
-		pdses.set(host, entry);
-	}
-	for (const host of pdsProbeResult.removed) {
-		pdses.delete(host);
-		removedPdses.add(host);
-	}
-
-	const labelerProbeResult = await probeLabelers({
-		labelers,
-		relayCandidates: relayCandidateLabelers,
-		now,
-	});
-
-	for (const [host, entry] of labelerProbeResult.updated) {
-		labelers.set(host, entry);
-	}
-	for (const host of labelerProbeResult.removed) {
-		labelers.delete(host);
-		removedLabelers.add(host);
-	}
+	pdses = await probePdses(pdses, relayCandidatePdsUrls, now);
+	labelers = await probeLabelers(labelers, relayCandidateLabelers, now);
 }
 
 if (bskyRelaysOk) {
-	applyRelayStatuses(pdses, bskyRelayStatuses);
+	for (const [host, entry] of pdses) {
+		entry.relayStatus = bskyRelayStatuses.get(host);
+	}
 }
 
 // #endregion
@@ -271,48 +194,9 @@ if (bskyRelaysOk) {
 console.log(`[persist] writing changes`);
 
 await Promise.all([
-	pmap(
-		Array.from(pdses.entries()),
-		async ([host, entry]) => {
-			await writeEntity(`pdses/${host}.json`, entry, origPdses.get(host));
-		},
-		{ concurrency: 32 },
-	),
-	pmap(
-		removedPdses,
-		async (host) => {
-			await removeEntity(`pdses/${host}.json`);
-		},
-		{ concurrency: 32 },
-	),
-	pmap(
-		Array.from(labelers.entries()),
-		async ([host, entry]) => {
-			await writeEntity(`labelers/${host}.json`, entry, origLabelers.get(host));
-		},
-		{ concurrency: 32 },
-	),
-	pmap(
-		removedLabelers,
-		async (host) => {
-			await removeEntity(`labelers/${host}.json`);
-		},
-		{ concurrency: 32 },
-	),
-	pmap(
-		Array.from(identities.entries()),
-		async ([host, entry]) => {
-			await writeEntity(`identities/${host}.json`, entry, origIdentities.get(host));
-		},
-		{ concurrency: 32 },
-	),
-	pmap(
-		removedIdentities,
-		async (host) => {
-			await removeEntity(`identities/${host}.json`);
-		},
-		{ concurrency: 32 },
-	),
+	writeEntityDir('pdses', pdses, origPdses),
+	writeEntityDir('labelers', labelers, origLabelers),
+	writeEntityDir('identities', identities, origIdentities),
 ]);
 
 if (!skipDiscovery) {

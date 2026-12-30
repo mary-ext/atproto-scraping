@@ -1,6 +1,5 @@
 import { glob, readFile, rm, writeFile } from 'node:fs/promises';
 
-import { dequal } from 'dequal';
 import pmap from 'p-map';
 import * as v from 'valibot';
 
@@ -46,30 +45,37 @@ export const readEntityDir = async <T>(
 };
 
 /**
- * write an entity JSON file if its contents changed compared to `prev`.
+ * sync a directory of per-entity JSON files, writing changed entities and deleting missing ones.
  *
- * @param path destination file path
- * @param data entity payload to serialize
- * @param prev previous snapshot used to skip unchanged writes
- * @throws when writing the file fails
+ * @param dir directory path containing per-entity JSON files
+ * @param entities entities to persist, keyed by filename (without `.json`)
+ * @param prev entities currently on disk
+ * @throws when writing or deleting a file fails
  */
-export const writeEntity = async <T>(path: string, data: T, prev?: T): Promise<void> => {
-	if (prev !== undefined && dequal(prev, data)) {
-		return;
-	}
+export const writeEntityDir = async <T>(
+	dir: string,
+	entities: ReadonlyMap<string, T>,
+	prev: ReadonlyMap<string, T>,
+): Promise<void> => {
+	await pmap(
+		new Set([...prev.keys(), ...entities.keys()]),
+		async (key) => {
+			const path = `${dir}/${key}.json`;
+			const entity = entities.get(key);
 
-	const json = JSON.stringify(data, null, '\t');
-	await writeFile(path, `${json}\n`);
-};
+			if (entity === undefined) {
+				await rm(path, { force: true });
+				return;
+			}
 
-/**
- * remove an entity file, succeeding silently if it does not exist.
- *
- * @param path file path to delete
- * @throws when removal fails for reasons other than missing file
- */
-export const removeEntity = async (path: string): Promise<void> => {
-	await rm(path, { force: true });
+			// compare serialized forms, as undefined fields aren't written
+			const json = JSON.stringify(entity, null, '\t');
+			if (json !== JSON.stringify(prev.get(key), null, '\t')) {
+				await writeFile(path, `${json}\n`);
+			}
+		},
+		{ concurrency: 64 },
+	);
 };
 
 /**

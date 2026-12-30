@@ -1,6 +1,9 @@
 import { isAtprotoWebDid } from '@atcute/identity';
 import type { Did } from '@atcute/lexicons';
+import { differenceInDays } from 'date-fns/differenceInDays';
 import * as v from 'valibot';
+
+import { MAX_FAILURE_DAYS } from './constants.ts';
 
 const dateInt = v.pipe(
 	v.number(),
@@ -58,6 +61,24 @@ export const identitySchema = v.object({
 });
 
 export type IdentityEntry = v.InferOutput<typeof identitySchema>;
+
+/**
+ * record a failed check on an entry.
+ *
+ * @param entry entry that failed its check (not mutated)
+ * @param now current unix timestamp in milliseconds
+ * @returns entry to keep, or `undefined` if it has been failing for over `MAX_FAILURE_DAYS`
+ */
+export const markFailed = <T extends { status: EntityStatus; errorAt: number | null }>(
+	entry: T,
+	now: number,
+): T | undefined => {
+	if (entry.errorAt === null) {
+		return { ...entry, status: entry.status === 'online' ? 'offline' : entry.status, errorAt: now };
+	}
+
+	return differenceInDays(now, entry.errorAt) > MAX_FAILURE_DAYS ? undefined : entry;
+};
 
 // #endregion
 

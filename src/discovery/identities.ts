@@ -1,15 +1,8 @@
 import { getLabelerEndpoint, getPdsEndpoint } from '@atcute/identity';
 import { AtprotoWebDidDocumentResolver } from '@atcute/identity-resolver';
-import { differenceInDays } from 'date-fns/differenceInDays';
 
-import {
-	EXCLUSIONS_RE,
-	IDENTITY_CONCURRENCY,
-	MAX_FAILURE_DAYS,
-	PER_DOMAIN_CONCURRENCY,
-	REFRESH_SHARD_DAYS,
-} from '../constants.ts';
-import type { IdentityEntry } from '../state.ts';
+import { IDENTITY_CONCURRENCY, PER_DOMAIN_CONCURRENCY, REFRESH_SHARD_DAYS } from '../constants.ts';
+import { type IdentityEntry, markFailed } from '../state.ts';
 import { mapWithDomainLimit } from '../utils/concurrency.ts';
 import { hashDidDocument } from '../utils/did-document.ts';
 import { coerceServiceEndpoint, getRegistrableDomain } from '../utils/did.ts';
@@ -26,10 +19,8 @@ export interface IdentityCrawlOptions {
 }
 
 export interface IdentityCrawlResult {
-	/** updated identity entries for hosts that were checked and kept. */
-	updated: Map<string, IdentityEntry>;
-	/** hosts whose identities exceeded `MAX_FAILURE_DAYS` and should be removed. */
-	removed: Set<string>;
+	/** all identity entries keyed by host, without the ones that have been failing for too long. */
+	identities: Map<string, IdentityEntry>;
 	/** normalized PDS URLs discovered from changed DID documents. */
 	pdsUrls: Set<string>;
 	/** normalized labeler URL -> DID discovered from changed DID documents. */
@@ -41,7 +32,7 @@ export interface IdentityCrawlResult {
  * immediately while healthy entries are re-verified on a rolling weekly shard.
  *
  * @param options current identity map, force-refresh host set, and timestamp
- * @returns updated/removed identities and any newly observed PDS or labeler endpoints
+ * @returns identities to keep and any newly observed PDS or labeler endpoints
  */
 export const crawlIdentities = async (options: IdentityCrawlOptions): Promise<IdentityCrawlResult> => {
 	const { identities, forceRefreshHosts, now } = options;
@@ -65,15 +56,13 @@ export const crawlIdentities = async (options: IdentityCrawlOptions): Promise<Id
 	const onlineResolver = new AtprotoWebDidDocumentResolver({ fetch: onlineFetch });
 	const unreachableResolver = new AtprotoWebDidDocumentResolver({ fetch: unreachableFetch });
 
-	const updated = new Map<string, IdentityEntry>();
-	const removed = new Set<string>();
+	const result = new Map(identities);
 	const pdsUrls = new Set<string>();
 	const labelers = new Map<string, string>();
 
 	await mapWithDomainLimit(
 		toCheck,
-		async ([host, original]) => {
-			const entry = structuredClone(original);
+		async ([host, entry]) => {
 			const did = entry.did;
 			const resolver = entry.status === 'unreachable' ? unreachableResolver : onlineResolver;
 
@@ -84,6 +73,7 @@ export const crawlIdentities = async (options: IdentityCrawlOptions): Promise<Id
 					throw new Error(`did mismatch (got ${doc.id})`);
 				}
 
+				const next: IdentityEntry = { ...entry, status: 'online', errorAt: null };
 				const docHash = hashDidDocument(doc);
 
 				if (entry.hash !== docHash) {
@@ -92,39 +82,30 @@ export const crawlIdentities = async (options: IdentityCrawlOptions): Promise<Id
 
 					console.log(`  [identities] ${did}: pass (updated)`);
 
-					if (pds !== undefined && !EXCLUSIONS_RE.test(pds)) {
+					if (pds !== undefined) {
 						pdsUrls.add(pds);
 					}
 
-					if (labeler !== undefined && !EXCLUSIONS_RE.test(labeler)) {
+					if (labeler !== undefined) {
 						labelers.set(labeler, did);
 					}
 
-					entry.hash = docHash;
-					entry.pds = pds ?? null;
-					entry.labeler = labeler ?? null;
+					next.hash = docHash;
+					next.pds = pds ?? null;
+					next.labeler = labeler ?? null;
 				}
 
-				entry.errorAt = null;
-				if (entry.status !== 'online') {
-					entry.status = 'online';
-				}
-
-				updated.set(host, entry);
+				result.set(host, next);
 			} catch (err) {
-				if (entry.errorAt === null) {
-					entry.errorAt = now;
-					if (entry.status === 'online') {
-						entry.status = 'offline';
-					}
-				} else if (differenceInDays(now, entry.errorAt) > MAX_FAILURE_DAYS) {
-					removed.add(host);
-					console.log(`  [identities] ${did}: removed (${String(err)})`);
-					return;
-				}
+				const next = markFailed(entry, now);
 
-				updated.set(host, entry);
-				console.log(`  [identities] ${did}: fail (${String(err)})`);
+				if (next === undefined) {
+					result.delete(host);
+					console.log(`  [identities] ${did}: removed (${String(err)})`);
+				} else {
+					result.set(host, next);
+					console.log(`  [identities] ${did}: fail (${String(err)})`);
+				}
 			}
 		},
 		{
@@ -135,8 +116,8 @@ export const crawlIdentities = async (options: IdentityCrawlOptions): Promise<Id
 	);
 
 	console.log(
-		`[identities] finished (${updated.size} updated, ${removed.size} removed, ${pdsUrls.size} pdses, ${labelers.size} labelers)`,
+		`[identities] finished (${identities.size - result.size} removed, ${pdsUrls.size} pdses, ${labelers.size} labelers)`,
 	);
 
-	return { updated, removed, pdsUrls, labelers };
+	return { identities: result, pdsUrls, labelers };
 };

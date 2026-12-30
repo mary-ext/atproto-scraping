@@ -1,18 +1,16 @@
 import * as QueryLabels from '@atcute/atproto/types/label/queryLabels';
 import * as DescribeServer from '@atcute/atproto/types/server/describeServer';
 import { Client, ok, simpleFetchHandler } from '@atcute/client';
-import { differenceInDays } from 'date-fns/differenceInDays';
 import * as v from 'valibot';
 
 import {
 	DEFAULT_HEADERS,
-	MAX_FAILURE_DAYS,
 	PER_DOMAIN_CONCURRENCY,
 	PROBE_CONCURRENCY,
 	REFRESH_SHARD_DAYS,
 } from './constants.ts';
 import { hostFromUrl } from './io.ts';
-import type { LabelerEntry, PDSEntry } from './state.ts';
+import { type LabelerEntry, markFailed, type PDSEntry } from './state.ts';
 import { mapWithDomainLimit } from './utils/concurrency.ts';
 import { getRegistrableDomain } from './utils/did.ts';
 import { InvalidContentTypeError, onlineFetch, unreachableFetch } from './utils/fetch.ts';
@@ -32,19 +30,20 @@ const normalizeUserDomains = (domains: readonly string[] | undefined): string[] 
 };
 
 const probeVersion = async (
-	serviceUrl: string,
 	host: string,
-	prev: string | null | undefined,
+	entry: PDSEntry | LabelerEntry,
 	now: number,
 	fetchImpl: typeof globalThis.fetch,
 ): Promise<string | null | undefined> => {
+	const prev = entry.version;
+
 	// skip confirmed-unsupported servers except on their rolling weekly shard
 	if (prev === null && !isInDailyShard(host, now, REFRESH_SHARD_DAYS)) {
 		return null;
 	}
 
 	try {
-		const response = await fetchImpl(new URL('/xrpc/_health', serviceUrl), {
+		const response = await fetchImpl(new URL('/xrpc/_health', entry.url), {
 			headers: DEFAULT_HEADERS,
 		});
 
@@ -77,305 +76,163 @@ const probeVersion = async (
 	}
 };
 
-export interface PdsProbeOptions {
-	/** tracked PDS entries keyed by host (not mutated). */
-	pdses: ReadonlyMap<string, PDSEntry>;
-	/** normalized relay-only candidate PDS URLs not present in `pdses`. */
-	relayCandidates: ReadonlySet<string>;
+interface ProbeOptions<T> {
+	/** what's being probed, for logging. */
+	label: string;
+	/** tracked entries keyed by host (not mutated). */
+	tracked: ReadonlyMap<string, T>;
+	/** entries seen on relays. tracked ones are ignored, the rest are only kept if they're online. */
+	candidates: readonly T[];
 	/** current unix timestamp in milliseconds. */
 	now: number;
+	/** returns the fields to update on an online entry, and throws if it isn't online. */
+	check: (host: string, client: Client) => Promise<Partial<T>>;
 }
 
-export interface PdsProbeResult {
-	/** updated or newly verified PDS entries keyed by host. */
-	updated: Map<string, PDSEntry>;
-	/** tracked PDS hosts that exceeded `MAX_FAILURE_DAYS` and should be removed. */
-	removed: Set<string>;
-}
+const probe = async <T extends PDSEntry | LabelerEntry>(
+	options: ProbeOptions<T>,
+): Promise<Map<string, T>> => {
+	const { label, tracked, candidates, now, check } = options;
 
-/**
- * probe all tracked PDS instances and relay-discovered candidates for online status, `describeServer`
- * metadata, and `_health` version.
- *
- * @param options tracked PDS map, relay-only candidate URLs, and current timestamp
- * @returns updated/newly-verified PDS entries and expired hosts to remove
- */
-export const probePdses = async (options: PdsProbeOptions): Promise<PdsProbeResult> => {
-	const { pdses, relayCandidates, now } = options;
+	const untracked = new Map(
+		candidates
+			.map((entry): [string, T] => [hostFromUrl(entry.url), entry])
+			.filter(([host]) => !tracked.has(host)),
+	);
 
-	type PdsTask =
-		| { kind: 'tracked'; host: string; entry: PDSEntry }
-		| { kind: 'candidate'; host: string; url: string };
+	console.log(`[probe] checking ${tracked.size} tracked ${label} + ${untracked.size} relay candidates`);
 
-	const tasks: PdsTask[] = [];
-
-	for (const [host, entry] of pdses) {
-		tasks.push({ kind: 'tracked', host, entry });
-	}
-
-	for (const url of relayCandidates) {
-		const host = hostFromUrl(url);
-		if (!pdses.has(host)) {
-			tasks.push({ kind: 'candidate', host, url });
-		}
-	}
-
-	console.log(`[probe] checking ${pdses.size} tracked pdses + ${tasks.length - pdses.size} relay candidates`);
-
-	const updated = new Map<string, PDSEntry>();
-	const removed = new Set<string>();
+	const result = new Map(tracked);
 
 	let passCount = 0;
 	let failCount = 0;
-	let candidateAdded = 0;
+	let removedCount = 0;
+	let addedCount = 0;
 
 	await mapWithDomainLimit(
-		tasks,
-		async (task) => {
-			const url = task.kind === 'tracked' ? task.entry.url : task.url;
-			const useShortTimeout = task.kind === 'candidate' || task.entry.status === 'unreachable';
-			const fetchImpl = useShortTimeout ? unreachableFetch : onlineFetch;
-
+		[...tracked, ...untracked],
+		async ([host, entry]) => {
+			const fetchImpl = entry.status === 'unreachable' ? unreachableFetch : onlineFetch;
 			const client = new Client({
-				handler: simpleFetchHandler({ service: url, fetch: fetchImpl }),
+				handler: simpleFetchHandler({ service: entry.url, fetch: fetchImpl }),
 			});
 
-			const meta = await ok(
-				client.call(DescribeServer.mainSchema, {
-					headers: DEFAULT_HEADERS,
-				}),
-			)
-				.then((data) => {
-					if (data.did !== `did:web:${task.host}`) {
-						throw new Error(`did mismatch`);
-					}
-					return data;
-				})
-				.catch(() => null);
-
-			if (meta === null) {
-				if (task.kind === 'candidate') {
+			let fields: Partial<T>;
+			try {
+				fields = await check(host, client);
+			} catch {
+				if (untracked.has(host)) {
 					return;
 				}
 
 				failCount++;
-				const entry = structuredClone(task.entry);
 
-				if (entry.errorAt === null) {
-					entry.errorAt = now;
-					if (entry.status === 'online') {
-						entry.status = 'offline';
-					}
-				} else if (differenceInDays(now, entry.errorAt) > MAX_FAILURE_DAYS) {
-					removed.add(task.host);
-					console.log(`  [pds] ${task.host}: removed`);
-					return;
+				const next = markFailed(entry, now);
+				if (next === undefined) {
+					removedCount++;
+					result.delete(host);
+					console.log(`  [${label}] ${host}: removed`);
+				} else {
+					result.set(host, next);
 				}
 
-				updated.set(task.host, entry);
 				return;
 			}
 
-			const prevVersion = task.kind === 'tracked' ? task.entry.version : undefined;
-			const version = await probeVersion(url, task.host, prevVersion, now, fetchImpl);
-			const availableUserDomains = normalizeUserDomains(meta.availableUserDomains);
+			const version = await probeVersion(host, entry, now, fetchImpl);
+			result.set(host, { ...entry, ...fields, status: 'online', version, errorAt: null });
 
-			if (task.kind === 'candidate') {
-				candidateAdded++;
-				const entry: PDSEntry = {
-					url,
-					status: 'online',
-					...(version !== undefined ? { version } : {}),
-					...(meta.inviteCodeRequired !== undefined ? { inviteCodeRequired: meta.inviteCodeRequired } : {}),
-					...(availableUserDomains !== undefined ? { availableUserDomains } : {}),
-					firstSeenAt: now,
-					errorAt: null,
-				};
-
-				updated.set(task.host, entry);
-				console.log(`  [pds] ${task.host}: discovered online via relay`);
-				return;
-			}
-
-			passCount++;
-			const entry = structuredClone(task.entry);
-			entry.status = 'online';
-
-			if (version !== undefined) {
-				entry.version = version;
+			if (untracked.has(host)) {
+				addedCount++;
+				console.log(`  [${label}] ${host}: discovered online via relay`);
 			} else {
-				delete entry.version;
+				passCount++;
 			}
-
-			if (meta.inviteCodeRequired !== undefined) {
-				entry.inviteCodeRequired = meta.inviteCodeRequired;
-			} else {
-				delete entry.inviteCodeRequired;
-			}
-
-			if (availableUserDomains !== undefined) {
-				entry.availableUserDomains = availableUserDomains;
-			} else {
-				delete entry.availableUserDomains;
-			}
-
-			entry.errorAt = null;
-			updated.set(task.host, entry);
 		},
 		{
 			concurrency: PROBE_CONCURRENCY,
 			perDomainConcurrency: PER_DOMAIN_CONCURRENCY,
-			getDomain: (task) => getRegistrableDomain(task.host),
+			getDomain: ([host]) => getRegistrableDomain(host),
 		},
 	);
 
 	console.log(
-		`[probe] pdses finished (${passCount} pass, ${failCount} fail, ${removed.size} removed, ${candidateAdded} recovered/new via relays)`,
+		`[probe] ${label} finished (${passCount} pass, ${failCount} fail, ${removedCount} removed, ${addedCount} recovered/new via relays)`,
 	);
 
-	return { updated, removed };
+	return result;
 };
 
-export interface LabelerProbeOptions {
-	/** tracked labeler entries keyed by host (not mutated). */
-	labelers: ReadonlyMap<string, LabelerEntry>;
-	/** normalized relay-only candidate labeler URL -> DID not present in `labelers`. */
-	relayCandidates: ReadonlyMap<string, string>;
-	/** current unix timestamp in milliseconds. */
-	now: number;
-}
+/**
+ * probe PDS instances for online status, `describeServer` metadata, and `_health` version.
+ *
+ * @param pdses tracked PDS entries keyed by host (not mutated)
+ * @param relayCandidates normalized PDS URLs seen on relays, added if online
+ * @param now current unix timestamp in milliseconds
+ * @returns PDS entries to keep keyed by host
+ */
+export const probePdses = (
+	pdses: ReadonlyMap<string, PDSEntry>,
+	relayCandidates: ReadonlySet<string>,
+	now: number,
+): Promise<Map<string, PDSEntry>> => {
+	return probe<PDSEntry>({
+		label: 'pdses',
+		tracked: pdses,
+		candidates: Array.from(relayCandidates, (url) => ({
+			url,
+			status: 'unreachable',
+			firstSeenAt: now,
+			errorAt: null,
+		})),
+		now,
+		check: async (host, client) => {
+			const meta = await ok(client.call(DescribeServer.mainSchema, { headers: DEFAULT_HEADERS }));
+			if (meta.did !== `did:web:${host}`) {
+				throw new Error(`did mismatch`);
+			}
 
-export interface LabelerProbeResult {
-	/** updated or newly verified labeler entries keyed by host. */
-	updated: Map<string, LabelerEntry>;
-	/** tracked labeler hosts that exceeded `MAX_FAILURE_DAYS` and should be removed. */
-	removed: Set<string>;
-}
+			return {
+				inviteCodeRequired: meta.inviteCodeRequired,
+				availableUserDomains: normalizeUserDomains(meta.availableUserDomains),
+			};
+		},
+	});
+};
 
 /**
- * probe all tracked labeler instances and relay-discovered candidates for `queryLabels` reachability and
- * `_health` version.
+ * probe labeler instances for `queryLabels` reachability and `_health` version.
  *
- * @param options tracked labeler map, relay-only candidate map, and current timestamp
- * @returns updated/newly-verified labeler entries and expired hosts to remove
+ * @param labelers tracked labeler entries keyed by host (not mutated)
+ * @param relayCandidates normalized labeler URL -> DID seen on relays, added if online
+ * @param now current unix timestamp in milliseconds
+ * @returns labeler entries to keep keyed by host
  */
-export const probeLabelers = async (options: LabelerProbeOptions): Promise<LabelerProbeResult> => {
-	const { labelers, relayCandidates, now } = options;
-
-	type LabelerTask =
-		| { kind: 'tracked'; host: string; entry: LabelerEntry }
-		| { kind: 'candidate'; host: string; url: string; did: string };
-
-	const tasks: LabelerTask[] = [];
-
-	for (const [host, entry] of labelers) {
-		tasks.push({ kind: 'tracked', host, entry });
-	}
-
-	for (const [url, did] of relayCandidates) {
-		const host = hostFromUrl(url);
-		if (!labelers.has(host)) {
-			tasks.push({ kind: 'candidate', host, url, did });
-		}
-	}
-
-	console.log(
-		`[probe] checking ${labelers.size} tracked labelers + ${tasks.length - labelers.size} relay candidates`,
-	);
-
-	const updated = new Map<string, LabelerEntry>();
-	const removed = new Set<string>();
-
-	let passCount = 0;
-	let failCount = 0;
-	let candidateAdded = 0;
-
-	await mapWithDomainLimit(
-		tasks,
-		async (task) => {
-			const url = task.kind === 'tracked' ? task.entry.url : task.url;
-			const useShortTimeout = task.kind === 'candidate' || task.entry.status === 'unreachable';
-			const fetchImpl = useShortTimeout ? unreachableFetch : onlineFetch;
-
-			const client = new Client({
-				handler: simpleFetchHandler({ service: url, fetch: fetchImpl }),
-			});
-
-			const passed = await ok(
+export const probeLabelers = (
+	labelers: ReadonlyMap<string, LabelerEntry>,
+	relayCandidates: ReadonlyMap<string, string>,
+	now: number,
+): Promise<Map<string, LabelerEntry>> => {
+	return probe<LabelerEntry>({
+		label: 'labelers',
+		tracked: labelers,
+		candidates: Array.from(relayCandidates, ([url, did]) => ({
+			url,
+			did,
+			status: 'unreachable',
+			firstSeenAt: now,
+			errorAt: null,
+		})),
+		now,
+		check: async (_host, client) => {
+			await ok(
 				client.call(QueryLabels.mainSchema, {
 					headers: DEFAULT_HEADERS,
 					params: { uriPatterns: ['*'], limit: 1 },
 				}),
-			)
-				.then(() => true)
-				.catch(() => false);
+			);
 
-			if (!passed) {
-				if (task.kind === 'candidate') {
-					return;
-				}
-
-				failCount++;
-				const entry = structuredClone(task.entry);
-
-				if (entry.errorAt === null) {
-					entry.errorAt = now;
-					if (entry.status === 'online') {
-						entry.status = 'offline';
-					}
-				} else if (differenceInDays(now, entry.errorAt) > MAX_FAILURE_DAYS) {
-					removed.add(task.host);
-					console.log(`  [labeler] ${task.host}: removed`);
-					return;
-				}
-
-				updated.set(task.host, entry);
-				return;
-			}
-
-			const prevVersion = task.kind === 'tracked' ? task.entry.version : undefined;
-			const version = await probeVersion(url, task.host, prevVersion, now, fetchImpl);
-
-			if (task.kind === 'candidate') {
-				candidateAdded++;
-				const entry: LabelerEntry = {
-					url,
-					did: task.did,
-					status: 'online',
-					...(version !== undefined ? { version } : {}),
-					firstSeenAt: now,
-					errorAt: null,
-				};
-
-				updated.set(task.host, entry);
-				console.log(`  [labeler] ${task.host}: discovered online via relay`);
-				return;
-			}
-
-			passCount++;
-			const entry = structuredClone(task.entry);
-			entry.status = 'online';
-
-			if (version !== undefined) {
-				entry.version = version;
-			} else {
-				delete entry.version;
-			}
-
-			entry.errorAt = null;
-
-			updated.set(task.host, entry);
+			return {};
 		},
-		{
-			concurrency: PROBE_CONCURRENCY,
-			perDomainConcurrency: PER_DOMAIN_CONCURRENCY,
-			getDomain: (task) => getRegistrableDomain(task.host),
-		},
-	);
-
-	console.log(
-		`[probe] labelers finished (${passCount} pass, ${failCount} fail, ${removed.size} removed, ${candidateAdded} recovered/new via relays)`,
-	);
-
-	return { updated, removed };
+	});
 };
