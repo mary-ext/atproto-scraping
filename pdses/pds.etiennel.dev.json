@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.etiennel.dev/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
-	"firstSeenAt": 1798465129619,
-	"errorAt": null,
 	"version": "cocoon v0.17.1-0-g4427479",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.etiennel.dev"
-	]
+	],
+	"firstSeenAt": 1798465129619,
+	"errorAt": 1798632767539
 }

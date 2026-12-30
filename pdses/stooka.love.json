@@ -1,0 +1,12 @@
+{
+	"url": "https://stooka.love/",
+	"status": "online",
+	"firstSeenAt": 1798632767539,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".stooka.love"
+	],
+	"version": "0.4.7001",
+	"relayStatus": "active"
+}

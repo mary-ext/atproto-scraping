@@ -1,7 +1,7 @@
 {
 	"url": "https://seniordriver.au/",
 	"status": "online",
-	"version": "0.9.135",
+	"version": "0.9.140-rc.adaptive",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		"seniordriver.au"

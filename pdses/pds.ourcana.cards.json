@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.ourcana.cards/",
 	"status": "unreachable",
+	"relayStatus": "offline",
 	"firstSeenAt": 1798199155625,
-	"errorAt": 1798199155625,
-	"relayStatus": "active"
+	"errorAt": 1798199155625
 }

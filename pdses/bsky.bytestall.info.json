@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.bytestall.info/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.bytestall.info"
 	],
 	"firstSeenAt": 1797855410557,
-	"errorAt": null
+	"errorAt": 1798632767539
 }

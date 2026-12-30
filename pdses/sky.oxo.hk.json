@@ -1,11 +1,11 @@
 {
 	"url": "https://sky.oxo.hk/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".sky.oxo.hk"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1798632767539
 }

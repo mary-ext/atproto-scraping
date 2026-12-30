@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.largemike.tech/",
-	"status": "online",
-	"firstSeenAt": 1798599601074,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "active",
+	"version": "0.4.5009",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.largemike.tech"
 	],
-	"version": "0.4.5009",
-	"relayStatus": "active"
+	"firstSeenAt": 1798599601074,
+	"errorAt": 1798632767539
 }

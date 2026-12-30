@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.komorebi-atelier.date/",
+	"status": "online",
+	"firstSeenAt": 1798632767539,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".komorebi-atelier.date"
+	],
+	"version": "0.4.5051",
+	"relayStatus": "active"
+}

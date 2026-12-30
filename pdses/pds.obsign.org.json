@@ -2,7 +2,7 @@
 	"url": "https://pds.obsign.org/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "custos v0.22.0",
+	"version": "custos v0.22.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		"obsign.org"

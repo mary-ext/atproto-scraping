@@ -1,0 +1,12 @@
+{
+	"url": "https://redsky.beelzeboss.de/",
+	"status": "online",
+	"firstSeenAt": 1798632767539,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".redsky.beelzeboss.de"
+	],
+	"version": "0.7.3",
+	"relayStatus": "idle"
+}

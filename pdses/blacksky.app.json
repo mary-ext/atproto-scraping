@@ -2,7 +2,7 @@
 	"url": "https://blacksky.app/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "1.16.0",
+	"version": "1.18.0",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".acorn.place",

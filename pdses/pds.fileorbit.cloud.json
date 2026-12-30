@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.fileorbit.cloud/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".fileorbit.cloud"
 	],
 	"firstSeenAt": 1782089636367,
-	"errorAt": 1798549205976
+	"errorAt": null
 }

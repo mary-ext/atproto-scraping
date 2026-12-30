@@ -1,11 +1,11 @@
 {
 	"url": "https://bsky-pds.sharky.codes/",
-	"status": "online",
+	"status": "offline",
 	"version": "0.4.182",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1775435460452,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bsky-pds.sharky.codes"
-	]
+	],
+	"firstSeenAt": 1775435460452,
+	"errorAt": 1798632767539
 }

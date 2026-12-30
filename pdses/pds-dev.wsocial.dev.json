@@ -1,7 +1,7 @@
 {
 	"url": "https://pds-dev.wsocial.dev/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.6.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

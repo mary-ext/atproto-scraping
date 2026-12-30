@@ -1,6 +1,6 @@
 {
 	"url": "https://cielbleu.souverain.ovh/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".cielbleu.souverain.ovh"
 	],
 	"firstSeenAt": 1796018886917,
-	"errorAt": 1798599601074
+	"errorAt": null
 }

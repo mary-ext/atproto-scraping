@@ -2,7 +2,7 @@
 	"url": "https://bsky.mkkey.net/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": "2026.12.30+3562e0",
+	"version": "2026.12.30+4a5b38",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.mkkey.net"

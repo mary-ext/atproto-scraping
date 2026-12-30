@@ -1,6 +1,6 @@
 {
 	"url": "https://caelumcaeruleum.funcool.win/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".caelumcaeruleum.funcool.win"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798599601074
+	"errorAt": null
 }

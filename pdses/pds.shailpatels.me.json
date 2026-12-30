@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.shailpatels.me/",
 	"status": "online",
-	"version": "0.4.5051",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1795412664974,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.shailpatels.me"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1795412664974,
+	"errorAt": null
 }

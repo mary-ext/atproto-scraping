@@ -1,6 +1,6 @@
 {
 	"url": "https://fratik.pl/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".fratik.pl"
 	],
 	"firstSeenAt": 1774398402743,
-	"errorAt": 1798599601074
+	"errorAt": null
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.poketrirx.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.poketrirx.com"
 	],
 	"firstSeenAt": 1785637969082,
-	"errorAt": 1798599601074
+	"errorAt": null
 }

@@ -1,8 +1,8 @@
 {
 	"url": "https://labeler.babesky.cloud/",
 	"did": "did:plc:qhed3m2uw3mqcv5lgtvlyog5",
-	"status": "offline",
+	"status": "online",
 	"version": "0.6.2",
 	"firstSeenAt": 1795589893495,
-	"errorAt": 1798557490257
+	"errorAt": null
 }

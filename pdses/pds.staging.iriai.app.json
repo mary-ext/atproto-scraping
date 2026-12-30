@@ -1,11 +1,11 @@
 {
 	"url": "https://pds.staging.iriai.app/",
 	"status": "online",
-	"version": "0.5.32",
+	"version": "0.7.3",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1793683195278,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.staging.iriai.app"
-	]
+	],
+	"firstSeenAt": 1793683195278,
+	"errorAt": null
 }

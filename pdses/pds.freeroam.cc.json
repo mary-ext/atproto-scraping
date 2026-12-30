@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.freeroam.cc/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.freeroam.cc"
 	],
 	"firstSeenAt": 1797855410557,
-	"errorAt": 1798599601074
+	"errorAt": null
 }

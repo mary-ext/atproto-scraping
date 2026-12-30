@@ -1,0 +1,11 @@
+{
+	"url": "https://iam.free/",
+	"status": "online",
+	"firstSeenAt": 1798632767539,
+	"errorAt": null,
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		".iam.free"
+	],
+	"version": "0.7.3"
+}
