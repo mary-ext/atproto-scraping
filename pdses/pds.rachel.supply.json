@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.rachel.supply/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.rachel.supply"
 	],
 	"firstSeenAt": 1796536066507,
-	"errorAt": null
+	"errorAt": 1798599601074
 }

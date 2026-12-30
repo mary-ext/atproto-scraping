@@ -1,0 +1,12 @@
+{
+	"url": "https://slugcat.xyz/",
+	"status": "online",
+	"firstSeenAt": 1798599601074,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".slugcat.xyz"
+	],
+	"version": "0.4.7001",
+	"relayStatus": "idle"
+}

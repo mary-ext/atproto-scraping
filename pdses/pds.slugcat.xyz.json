@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.slugcat.xyz/",
 	"status": "offline",
-	"relayStatus": "offline",
+	"relayStatus": "idle",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.slugcat.xyz"
 	],
 	"firstSeenAt": 1798283674067,
-	"errorAt": 1798549205976
+	"errorAt": 1798599601074
 }

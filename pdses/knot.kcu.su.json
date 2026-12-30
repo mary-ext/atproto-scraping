@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.kcu.su/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
+	"version": "knot 1.21.0",
 	"firstSeenAt": 1798199155625,
-	"errorAt": null,
-	"version": "knot 1.21.0"
+	"errorAt": null
 }

@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.xela.zone/",
 	"status": "unreachable",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"firstSeenAt": 1797940848466,
 	"errorAt": 1797940848466
 }

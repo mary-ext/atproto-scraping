@@ -1,8 +1,8 @@
 {
 	"url": "https://labeler.xlz.ca/",
 	"did": "did:plc:hqyudxj3prlec2prd6vtpwjv",
-	"status": "offline",
+	"status": "online",
 	"version": null,
 	"firstSeenAt": 1793072474529,
-	"errorAt": 1798557490257
+	"errorAt": null
 }

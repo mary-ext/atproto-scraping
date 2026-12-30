@@ -1,8 +1,8 @@
 {
 	"url": "https://labeller.maddy.idunno.bot/",
 	"did": "did:plc:4wxg4vpcqwk7p3f7cq4h4gla",
-	"status": "online",
+	"status": "offline",
+	"version": null,
 	"firstSeenAt": 1797940848466,
-	"errorAt": null,
-	"version": null
+	"errorAt": 1798599601074
 }

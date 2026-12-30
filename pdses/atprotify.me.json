@@ -1,7 +1,7 @@
 {
 	"url": "https://atprotify.me/",
 	"status": "unreachable",
+	"relayStatus": "offline",
 	"firstSeenAt": 1798557490257,
-	"errorAt": 1798557490257,
-	"relayStatus": "offline"
+	"errorAt": 1798599601074
 }

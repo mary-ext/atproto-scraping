@@ -1,7 +1,7 @@
 {
 	"url": "https://at.celestial.moe/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

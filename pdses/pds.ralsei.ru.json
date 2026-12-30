@@ -1,7 +1,12 @@
 {
 	"url": "https://pds.ralsei.ru/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798370665814,
-	"errorAt": 1798370665814,
-	"relayStatus": "active"
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.ralsei.ru"
+	],
+	"version": "0.4.7001"
 }

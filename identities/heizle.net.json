@@ -1,9 +1,9 @@
 {
 	"did": "did:web:heizle.net",
 	"status": "online",
-	"firstSeenAt": 1796840468983,
-	"errorAt": null,
-	"hash": "X_q9hLOEnpaJ9OHKbDXfI5F59tsYj-L1dF3zW0GTzgw",
+	"hash": "c7EqpAtY9LlJP08I8Z06SBspl7E5scfFrhaA5tqrZpU",
 	"pds": "https://pds.heizle.net/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1796840468983,
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.bigporn.top/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "cocoon v0.15-0-gec9eb18",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.bigporn.top"
 	],
 	"firstSeenAt": 1777768829568,
-	"errorAt": 1798549205976
+	"errorAt": null
 }

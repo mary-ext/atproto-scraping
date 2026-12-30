@@ -1,12 +1,12 @@
 {
 	"url": "https://ezpds-staging.up.railway.app/",
 	"status": "online",
-	"version": "custos v0.21.1",
+	"relayStatus": "active",
+	"version": "custos v0.22.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782175656469,
-	"errorAt": null,
 	"availableUserDomains": [
 		"ezpds-staging.up.railway.app"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1782175656469,
+	"errorAt": null
 }

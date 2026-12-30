@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.courtx.ai/",
+	"status": "online",
+	"firstSeenAt": 1798599601074,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".courtx.ai"
+	],
+	"version": "0.7.1",
+	"relayStatus": "idle"
+}

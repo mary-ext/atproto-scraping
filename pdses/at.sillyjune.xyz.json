@@ -1,0 +1,12 @@
+{
+	"url": "https://at.sillyjune.xyz/",
+	"status": "online",
+	"firstSeenAt": 1798599601074,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".at.sillyjune.xyz"
+	],
+	"version": "0.4.7001",
+	"relayStatus": "active"
+}

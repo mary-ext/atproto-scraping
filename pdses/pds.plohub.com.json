@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.plohub.com/",
 	"status": "online",
-	"relayStatus": "offline",
-	"firstSeenAt": 1798370665814,
-	"errorAt": null,
+	"relayStatus": "idle",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".plohub.com"
-	]
+	],
+	"firstSeenAt": 1798370665814,
+	"errorAt": null
 }

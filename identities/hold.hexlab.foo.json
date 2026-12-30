@@ -1,7 +1,7 @@
 {
 	"did": "did:web:hold.hexlab.foo",
 	"status": "online",
-	"hash": "16Ljz07M36VPKVVQQe-eWl4XNJhzk0zU2fQ2ojIpuWY",
+	"hash": "JraYDGgMJK11KevDJqcqUn2c0LDaEcaMLqrngVA7f9Y",
 	"pds": "https://hold.hexlab.foo/",
 	"labeler": null,
 	"firstSeenAt": 1792033811407,

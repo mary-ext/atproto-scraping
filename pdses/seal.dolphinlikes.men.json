@@ -1,8 +1,8 @@
 {
 	"url": "https://seal.dolphinlikes.men/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
+	"version": "knot 1.21.0",
 	"firstSeenAt": 1798549205976,
-	"errorAt": null,
-	"version": "knot 1.21.0"
+	"errorAt": null
 }

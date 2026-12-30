@@ -2,7 +2,7 @@
 	"url": "https://pds.plyr.fm/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "zds 0.29.12",
+	"version": "zds 0.33.5",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.plyr.fm"

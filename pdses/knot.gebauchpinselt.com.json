@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.gebauchpinselt.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1795761714754,
-	"errorAt": 1798557490257
+	"errorAt": null
 }

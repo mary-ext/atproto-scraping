@@ -1,9 +1,9 @@
 {
 	"did": "did:web:zid.opsydyn.xyz",
 	"status": "online",
-	"firstSeenAt": 1797105738323,
-	"errorAt": null,
-	"hash": "mK7aOBNvNwP53QBSYtB16SQwNu8SQJLgEvR1KhAl5gw",
+	"hash": "sHCDiRZmtdptdslkjyHdjlNnUjJ6kMqlwMhJxu4FJYw",
 	"pds": "https://zid-pds.opsydyn.xyz/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1797105738323,
+	"errorAt": null
 }

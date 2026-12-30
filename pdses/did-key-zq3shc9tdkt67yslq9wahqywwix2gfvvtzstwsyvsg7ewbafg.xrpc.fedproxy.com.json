@@ -1,7 +1,7 @@
 {
 	"url": "https://did-key-zq3shc9tdkt67yslq9wahqywwix2gfvvtzstwsyvsg7ewbafg.xrpc.fedproxy.com/",
 	"status": "offline",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "socialweb-pds",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

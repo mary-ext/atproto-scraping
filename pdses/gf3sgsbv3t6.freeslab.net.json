@@ -1,9 +1,9 @@
 {
 	"url": "https://gf3sgsbv3t6.freeslab.net/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "freeslab",
 	"inviteCodeRequired": true,
 	"firstSeenAt": 1794462240177,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1798599601074
 }

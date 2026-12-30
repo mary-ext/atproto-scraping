@@ -1,7 +1,12 @@
 {
 	"url": "https://bsky-pds.ogamen.cc/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798549205976,
-	"errorAt": 1798549205976,
-	"relayStatus": "active"
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bsky-pds.ogamen.cc"
+	],
+	"version": "0.4.7001"
 }

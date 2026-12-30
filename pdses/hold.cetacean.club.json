@@ -1,6 +1,6 @@
 {
 	"url": "https://hold.cetacean.club/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.999",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".hold.cetacean.club"
 	],
 	"firstSeenAt": 1778287240363,
-	"errorAt": 1798549205976
+	"errorAt": null
 }

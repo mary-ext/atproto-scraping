@@ -1,12 +1,12 @@
 {
 	"url": "https://planetary.defense.system.functional.technology/",
 	"status": "online",
-	"version": "0.4.5049",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".planetary.defense.system.functional.technology"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

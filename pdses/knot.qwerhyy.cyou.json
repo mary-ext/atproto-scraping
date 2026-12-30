@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.qwerhyy.cyou/",
-	"status": "online",
-	"relayStatus": "active",
+	"status": "offline",
+	"relayStatus": "offline",
+	"version": "knot 1.21.0",
 	"firstSeenAt": 1798549205976,
-	"errorAt": null,
-	"version": "knot 1.21.0"
+	"errorAt": 1798599601074
 }

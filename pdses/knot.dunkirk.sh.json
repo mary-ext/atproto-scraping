@@ -2,7 +2,7 @@
 	"url": "https://knot.dunkirk.sh/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "knot 1.20.2",
+	"version": "knot 1.21.0",
 	"firstSeenAt": 1791869242107,
 	"errorAt": null
 }

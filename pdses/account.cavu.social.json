@@ -2,7 +2,7 @@
 	"url": "https://account.cavu.social/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "1.5.1+591c4cc",
+	"version": "1.5.1+f574f01",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		".cavu.social"

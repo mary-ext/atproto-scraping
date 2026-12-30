@@ -1,12 +1,12 @@
 {
 	"url": "https://juergen.vejmelka.de/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.107",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1782003253067,
-	"errorAt": null,
 	"availableUserDomains": [
 		".juergen.vejmelka.de"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1782003253067,
+	"errorAt": 1798599601074
 }

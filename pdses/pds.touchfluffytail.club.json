@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.touchfluffytail.club/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1794372084053,
-	"errorAt": null,
 	"availableUserDomains": [
 		"pds.touchfluffytail.club"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1794372084053,
+	"errorAt": 1798599601074
 }

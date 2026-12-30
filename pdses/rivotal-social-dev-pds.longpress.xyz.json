@@ -1,0 +1,11 @@
+{
+	"url": "https://rivotal-social-dev-pds.longpress.xyz/",
+	"status": "online",
+	"firstSeenAt": 1798599601074,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".rivotal-social-dev.longpress.xyz"
+	],
+	"version": "0.4.7001"
+}

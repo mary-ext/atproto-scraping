@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.chicago.com/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.178",
-	"inviteCodeRequired": false,
-	"firstSeenAt": 1778027826382,
-	"errorAt": null,
+	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".social.chicago.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1778027826382,
+	"errorAt": null
 }

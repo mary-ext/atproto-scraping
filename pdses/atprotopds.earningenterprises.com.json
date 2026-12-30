@@ -1,0 +1,13 @@
+{
+	"url": "https://atprotopds.earningenterprises.com/",
+	"status": "online",
+	"firstSeenAt": 1798599601074,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".atprotopds.earningenterprises.com",
+		".earningenterprises.com"
+	],
+	"version": "0.4.5027",
+	"relayStatus": "active"
+}

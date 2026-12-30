@@ -1,11 +1,11 @@
 {
 	"url": "https://pds.timnsky.com/",
 	"status": "online",
-	"version": "0.4.6000",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".pds.timnsky.com"
-	]
+	],
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

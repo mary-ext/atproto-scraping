@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.liampas.ca/",
 	"status": "unreachable",
+	"relayStatus": "offline",
 	"firstSeenAt": 1798465129619,
-	"errorAt": 1798465129619,
-	"relayStatus": "active"
+	"errorAt": 1798465129619
 }

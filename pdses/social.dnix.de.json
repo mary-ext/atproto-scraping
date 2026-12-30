@@ -1,12 +1,12 @@
 {
 	"url": "https://social.dnix.de/",
-	"status": "online",
-	"relayStatus": "offline",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".social.dnix.de"
 	],
 	"firstSeenAt": 1795846599821,
-	"errorAt": null
+	"errorAt": 1798599601074
 }
