@@ -43,5 +43,10 @@ jobs:
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
 
           git add pdses/ labelers/ identities/ state.json dist/ README.md
-          git commit -m "update: $(date --iso-8601=seconds)" || exit 0
+          if git diff --cached --quiet; then
+            echo 'nothing to commit'
+            exit 0
+          fi
+
+          git commit -m "update: $(date --iso-8601=seconds)"
           git push
