@@ -65,7 +65,7 @@ export type IdentityEntry = v.InferOutput<typeof identitySchema>;
 
 export const cursorState = v.object({
 	plc: v.object({
-		cursor: v.optional(v.string()),
+		cursor: v.optional(v.number()),
 	}),
 	firehose: v.object({
 		cursor: v.optional(v.number()),

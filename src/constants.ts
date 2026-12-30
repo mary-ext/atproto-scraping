@@ -1,4 +1,5 @@
 export const PLC_URL = 'https://plc.directory';
+export const PLC_STREAM_URL = 'wss://plc.directory/export/stream';
 export const PLC_MIRROR_URL = 'https://plc.microcosm.network';
 
 export const BSKY_RELAYS = [
