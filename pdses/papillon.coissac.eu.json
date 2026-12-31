@@ -1,13 +1,13 @@
 {
 	"url": "https://papillon.coissac.eu/",
 	"status": "online",
-	"version": "0.4.208",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".coissac.eu",
 		".metabarcoding.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": null
 }

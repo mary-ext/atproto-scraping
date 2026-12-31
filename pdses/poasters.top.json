@@ -1,12 +1,12 @@
 {
 	"url": "https://poasters.top/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".poasters.top"
 	],
 	"firstSeenAt": 1796341452920,
-	"errorAt": 1798370665814
+	"errorAt": null
 }

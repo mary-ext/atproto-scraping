@@ -2,10 +2,10 @@
 	"url": "https://tranquil.viapix.net/",
 	"status": "online",
 	"relayStatus": "idle",
-	"version": "tranquil 0.7.1",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		"tranquil.viapix.net"
+		".tranquil.viapix.net"
 	],
 	"firstSeenAt": 1796134463114,
 	"errorAt": null

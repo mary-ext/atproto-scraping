@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.suyogtandel.in/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1798549205976,
-	"errorAt": 1798632767539
+	"errorAt": null
 }

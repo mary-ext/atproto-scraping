@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.akebono-kotoba.bid/",
-	"status": "online",
-	"firstSeenAt": 1796933224897,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".akebono-kotoba.bid"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796933224897,
+	"errorAt": 1798720833342
 }

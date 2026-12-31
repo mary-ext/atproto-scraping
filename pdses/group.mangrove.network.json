@@ -2,11 +2,11 @@
 	"url": "https://group.mangrove.network/",
 	"status": "online",
 	"relayStatus": "active",
-	"firstSeenAt": 1797940848466,
-	"errorAt": null,
-	"version": "0.15.0",
+	"version": "0.16.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".group.mangrove.network"
-	]
+	],
+	"firstSeenAt": 1797940848466,
+	"errorAt": null
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.mulambda.de/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5009",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.mulambda.de"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798199155625
+	"errorAt": null
 }

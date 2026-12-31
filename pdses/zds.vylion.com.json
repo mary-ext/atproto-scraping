@@ -1,7 +1,7 @@
 {
 	"url": "https://zds.vylion.com/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "zds 0.31.10",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

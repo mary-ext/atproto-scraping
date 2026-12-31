@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.dsx.sh/",
 	"status": "online",
-	"version": "tranquil 0.9.1",
+	"relayStatus": "active",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1777682344800,
-	"errorAt": null,
 	"availableUserDomains": [
-		"dsx.sh"
+		".dsx.sh"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1777682344800,
+	"errorAt": null
 }

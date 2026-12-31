@@ -1,0 +1,11 @@
+{
+	"url": "https://pds.staging.oak.md/",
+	"status": "online",
+	"firstSeenAt": 1798720833342,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.staging.oak.md"
+	],
+	"version": "1.16.0"
+}

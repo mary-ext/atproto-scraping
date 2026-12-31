@@ -1,12 +1,12 @@
 {
 	"url": "https://sefirah.dev/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "tranquil 0.7.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		"sefirah.dev"
 	],
 	"firstSeenAt": 1777768829568,
-	"errorAt": 1798599601074
+	"errorAt": null
 }

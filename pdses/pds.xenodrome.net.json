@@ -1,11 +1,12 @@
 {
 	"url": "https://pds.xenodrome.net/",
 	"status": "online",
-	"firstSeenAt": 1798549205976,
-	"errorAt": null,
 	"version": "0.4.5037",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.xenodrome.net"
-	]
+	],
+	"firstSeenAt": 1798549205976,
+	"errorAt": null,
+	"relayStatus": "active"
 }

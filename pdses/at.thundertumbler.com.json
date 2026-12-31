@@ -1,7 +1,7 @@
 {
 	"url": "https://at.thundertumbler.com/",
 	"status": "unreachable",
+	"relayStatus": "idle",
 	"firstSeenAt": 1798026458368,
-	"errorAt": 1798026458368,
-	"relayStatus": "active"
+	"errorAt": 1798026458368
 }

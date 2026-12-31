@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.aegiszero.is/",
+	"status": "online",
+	"firstSeenAt": 1798720833342,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.aegiszero.is"
+	],
+	"version": "0.4.7001",
+	"relayStatus": "active"
+}

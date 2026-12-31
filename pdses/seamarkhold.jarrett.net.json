@@ -1,0 +1,12 @@
+{
+	"url": "https://seamarkhold.jarrett.net/",
+	"status": "online",
+	"firstSeenAt": 1798720833342,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".seamarkhold.jarrett.net"
+	],
+	"version": "0.4.999",
+	"relayStatus": "active"
+}

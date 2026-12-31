@@ -1,12 +1,13 @@
 {
 	"url": "https://streamplace.com/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "1.5.1+530b3c8",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1792379636938,
-	"errorAt": null,
 	"availableUserDomains": [
+		".cheeky.town",
 		".stream.place"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1792379636938,
+	"errorAt": null
 }

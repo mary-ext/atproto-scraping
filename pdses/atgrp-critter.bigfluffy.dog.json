@@ -1,11 +1,11 @@
 {
 	"url": "https://atgrp-critter.bigfluffy.dog/",
 	"status": "online",
-	"version": "0.10.0",
+	"version": "0.16.0",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796341452920,
-	"errorAt": null,
 	"availableUserDomains": [
 		".bigfluffy.dog"
-	]
+	],
+	"firstSeenAt": 1796341452920,
+	"errorAt": null
 }

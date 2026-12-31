@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.dial.ga/",
 	"status": "online",
-	"firstSeenAt": 1798113279340,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "0.4.5069",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".dial.ga"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1798113279340,
+	"errorAt": null
 }

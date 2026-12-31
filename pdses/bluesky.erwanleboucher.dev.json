@@ -1,7 +1,7 @@
 {
 	"url": "https://bluesky.erwanleboucher.dev/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "cocoon v0.17.1-0-g4427479",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

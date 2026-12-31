@@ -1,12 +1,13 @@
 {
 	"url": "https://bsky.calnoir.eu/",
 	"status": "online",
-	"firstSeenAt": 1798557490257,
-	"errorAt": null,
+	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
-		".calnoir.eu"
+		".calnoir.eu",
+		".landofooo.eu"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1798557490257,
+	"errorAt": null
 }

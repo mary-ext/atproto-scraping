@@ -1,0 +1,12 @@
+{
+	"url": "https://test-pds.bernd.network/",
+	"status": "online",
+	"firstSeenAt": 1798720833342,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".test-pds.bernd.network"
+	],
+	"version": "0.0.1",
+	"relayStatus": "active"
+}

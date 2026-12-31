@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.dataslut.pet/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
-	"version": "0.4.5065",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.dataslut.pet"
 	],
 	"firstSeenAt": 1779324444498,
-	"errorAt": 1798632767539
+	"errorAt": null
 }

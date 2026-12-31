@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.bumsco.de/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1793506936953,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": null
 }

@@ -3,7 +3,7 @@
 	"status": "online",
 	"relayStatus": "active",
 	"version": "0.15.0-rc.4+ts1786736829",
-	"inviteCodeRequired": false,
+	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".ref.pds.blackstar.quest"
 	],

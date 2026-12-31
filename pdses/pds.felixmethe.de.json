@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.felixmethe.de/",
 	"status": "online",
-	"relayStatus": "active",
-	"firstSeenAt": 1797940848466,
-	"errorAt": null,
+	"relayStatus": "idle",
 	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.felixmethe.de"
-	]
+	],
+	"firstSeenAt": 1797940848466,
+	"errorAt": null
 }

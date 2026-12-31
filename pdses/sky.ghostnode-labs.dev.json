@@ -1,11 +1,12 @@
 {
 	"url": "https://sky.ghostnode-labs.dev/",
 	"status": "online",
-	"firstSeenAt": 1798599601074,
-	"errorAt": null,
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".sky.ghostnode-labs.dev"
 	],
-	"version": "0.4.7001"
+	"firstSeenAt": 1798599601074,
+	"errorAt": null,
+	"relayStatus": "active"
 }

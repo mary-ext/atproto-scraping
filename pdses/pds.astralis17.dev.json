@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.astralis17.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.astralis17.dev"
 	],
 	"firstSeenAt": 1798599601074,
-	"errorAt": 1798632767539
+	"errorAt": null
 }

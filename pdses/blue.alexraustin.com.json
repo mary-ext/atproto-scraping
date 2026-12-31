@@ -1,12 +1,12 @@
 {
 	"url": "https://blue.alexraustin.com/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1788317438219,
-	"errorAt": null,
 	"availableUserDomains": [
 		".blue.alexraustin.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1788317438219,
+	"errorAt": null
 }

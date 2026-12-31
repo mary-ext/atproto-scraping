@@ -1,12 +1,12 @@
 {
 	"url": "https://p.0rs.org/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1775867322879,
-	"errorAt": null,
 	"availableUserDomains": [
 		".p.0rs.org"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1775867322879,
+	"errorAt": null
 }

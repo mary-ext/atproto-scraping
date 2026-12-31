@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.bwdev.dev/",
-	"status": "offline",
+	"status": "online",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1798370665814,
-	"errorAt": 1798632767539
+	"errorAt": null
 }

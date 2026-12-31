@@ -1,0 +1,12 @@
+{
+	"url": "https://dev.pds.blackstar.quest/",
+	"status": "online",
+	"firstSeenAt": 1798720833342,
+	"errorAt": null,
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		".dev.pds.blackstar.quest"
+	],
+	"version": "1.18.2",
+	"relayStatus": "offline"
+}

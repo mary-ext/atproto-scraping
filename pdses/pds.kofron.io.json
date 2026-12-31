@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.kofron.io/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "tranquil 0.6.6",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		"kofron.io"
 	],
 	"firstSeenAt": 1785637969082,
-	"errorAt": 1797855410557
+	"errorAt": null
 }

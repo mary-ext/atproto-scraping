@@ -1,11 +1,11 @@
 {
 	"url": "https://pds.uselovelace.com/",
-	"status": "offline",
+	"status": "online",
 	"version": "0.7.2",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".uselovelace.com"
 	],
 	"firstSeenAt": 1797190172270,
-	"errorAt": 1798632767539
+	"errorAt": null
 }

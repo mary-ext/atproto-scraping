@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.intirama.com/",
+	"status": "online",
+	"firstSeenAt": 1798720833342,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.intirama.com"
+	],
+	"version": "0.7.3",
+	"relayStatus": "active"
+}

@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.onurguzel.com/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.onurguzel.com"
 	],
 	"firstSeenAt": 1790047047211,
-	"errorAt": null
+	"errorAt": 1798720833342
 }

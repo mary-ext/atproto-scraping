@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.titolab.com/",
-	"status": "offline",
+	"status": "online",
 	"version": "knot 1.20.0",
 	"firstSeenAt": 1798113279340,
-	"errorAt": 1798632767539
+	"errorAt": null
 }

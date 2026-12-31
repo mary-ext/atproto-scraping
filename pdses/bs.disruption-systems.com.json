@@ -1,6 +1,6 @@
 {
 	"url": "https://bs.disruption-systems.com/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bs.disruption-systems.com"
 	],
 	"firstSeenAt": 1777855213099,
-	"errorAt": null
+	"errorAt": 1798720833342
 }

@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.lumiwake.date/",
+	"status": "online",
+	"firstSeenAt": 1798720833342,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".lumiwake.date"
+	],
+	"version": "0.4.5051",
+	"relayStatus": "active"
+}

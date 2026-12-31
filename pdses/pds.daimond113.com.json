@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.daimond113.com/",
 	"status": "online",
-	"firstSeenAt": 1798599601074,
-	"errorAt": null,
+	"relayStatus": "offline",
+	"version": "tranquil 0.10.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.daimond113.com"
 	],
-	"version": "tranquil 0.10.0",
-	"relayStatus": "active"
+	"firstSeenAt": 1798599601074,
+	"errorAt": null
 }

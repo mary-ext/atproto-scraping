@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.aesthetic.computer/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1796241748173,
-	"errorAt": 1798599601074
+	"errorAt": null
 }

@@ -1,7 +1,7 @@
 {
 	"url": "https://tidepool.felina.fish/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1798199155625,
 	"errorAt": null

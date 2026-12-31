@@ -1,9 +1,9 @@
 {
 	"url": "https://saybom-sync-lab.daleseo.workers.dev/",
 	"status": "online",
-	"firstSeenAt": 1798465129619,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": null,
 	"inviteCodeRequired": true,
-	"relayStatus": "active"
+	"firstSeenAt": 1798465129619,
+	"errorAt": null
 }

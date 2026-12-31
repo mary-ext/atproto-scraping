@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.briantajuddin.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.briantajuddin.com"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798549205976
+	"errorAt": null
 }

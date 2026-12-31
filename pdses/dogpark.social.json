@@ -1,6 +1,6 @@
 {
 	"url": "https://dogpark.social/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".dogpark.social"
 	],
 	"firstSeenAt": 1774311823079,
-	"errorAt": 1798632767539
+	"errorAt": null
 }

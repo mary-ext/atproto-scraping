@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.sapphire-turtle.org/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.5065",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

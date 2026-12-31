@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.meisterlala.dev/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.meisterlala.dev"
 	],
 	"firstSeenAt": 1778632998106,
-	"errorAt": null
+	"errorAt": 1798720833342
 }

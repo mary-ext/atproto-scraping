@@ -1,0 +1,9 @@
+{
+	"did": "did:web:test123.bernd.network",
+	"status": "online",
+	"firstSeenAt": 1798720833342,
+	"errorAt": null,
+	"hash": "Y9KG8ydT-off6zOGPDln27SWSlX875yvCykIqjP2lM0",
+	"pds": "https://test-pds.bernd.network/",
+	"labeler": null
+}

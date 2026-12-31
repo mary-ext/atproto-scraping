@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.caurea.org/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1794546065039,
 	"errorAt": null

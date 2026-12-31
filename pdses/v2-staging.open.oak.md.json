@@ -1,11 +1,11 @@
 {
 	"url": "https://v2-staging.open.oak.md/",
-	"status": "online",
-	"firstSeenAt": 1798557490257,
-	"errorAt": null,
+	"status": "offline",
 	"version": "1.16.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".v2-staging.open.oak.md"
-	]
+	],
+	"firstSeenAt": 1798557490257,
+	"errorAt": 1798720833342
 }
