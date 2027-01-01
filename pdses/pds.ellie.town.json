@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.ellie.town/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.ellie.town"
 	],
 	"firstSeenAt": 1788663288554,
-	"errorAt": 1798720833342
+	"errorAt": null
 }

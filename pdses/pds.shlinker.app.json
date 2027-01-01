@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.shlinker.app/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.shlinker.app"
 	],
 	"firstSeenAt": 1795412664974,
-	"errorAt": null
+	"errorAt": 1798808933272
 }

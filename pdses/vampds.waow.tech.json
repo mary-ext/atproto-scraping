@@ -2,7 +2,7 @@
 	"url": "https://vampds.waow.tech/",
 	"status": "online",
 	"relayStatus": "offline",
-	"version": "0.2.0",
+	"version": "0.2.1-idle.db71ff9",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".vampds.waow.tech"

@@ -1,7 +1,7 @@
 {
 	"url": "https://knot.mvanderloo.com/",
-	"status": "online",
+	"status": "offline",
+	"version": "knot 1.21.0",
 	"firstSeenAt": 1798632767539,
-	"errorAt": null,
-	"version": "knot 1.21.0"
+	"errorAt": 1798808933272
 }

@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.3rr.dev/",
+	"status": "online",
+	"firstSeenAt": 1798808933272,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.3rr.dev"
+	],
+	"version": "0.4.7001",
+	"relayStatus": "active"
+}

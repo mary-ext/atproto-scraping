@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.deepzz.dev/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1798026458368,
-	"errorAt": null
+	"errorAt": 1798808933272
 }

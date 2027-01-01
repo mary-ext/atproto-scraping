@@ -1,6 +1,6 @@
 {
 	"url": "https://bluesky.mer-cantile.com/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bluesky.mer-cantile.com"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798026458368
+	"errorAt": null
 }

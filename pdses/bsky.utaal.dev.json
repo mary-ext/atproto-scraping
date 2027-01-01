@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.utaal.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".bsky.utaal.dev"
 	],
 	"firstSeenAt": 1796241748173,
-	"errorAt": 1798599601074
+	"errorAt": null
 }

@@ -1,13 +1,13 @@
 {
 	"url": "https://at.antilogik.de/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.1.3",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1773912872947,
-	"errorAt": null,
 	"availableUserDomains": [
 		".antilogik.de",
 		".at.antilogik.de"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1773912872947,
+	"errorAt": 1798808933272
 }

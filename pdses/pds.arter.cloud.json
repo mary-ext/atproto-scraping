@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.arter.cloud/",
+	"status": "online",
+	"firstSeenAt": 1798808933272,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".arter.cloud"
+	],
+	"version": "tranquil 0.10.0",
+	"relayStatus": "active"
+}

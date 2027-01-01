@@ -1,7 +1,7 @@
 {
 	"url": "https://bsky.hyena.network/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

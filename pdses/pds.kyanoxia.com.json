@@ -2,7 +2,7 @@
 	"url": "https://pds.kyanoxia.com/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "kakuna v0.3.3",
+	"version": "kakuna v0.3.4",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.kyanoxia.com"

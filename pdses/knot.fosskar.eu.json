@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.fosskar.eu/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1795761714754,
-	"errorAt": null
+	"errorAt": 1798808933272
 }

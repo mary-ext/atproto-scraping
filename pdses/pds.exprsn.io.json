@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.exprsn.io/",
+	"status": "online",
+	"firstSeenAt": 1798808933272,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".exprsn.io"
+	],
+	"version": "0.4.7001",
+	"relayStatus": "idle"
+}

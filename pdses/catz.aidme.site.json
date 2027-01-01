@@ -1,0 +1,12 @@
+{
+	"url": "https://catz.aidme.site/",
+	"status": "online",
+	"firstSeenAt": 1798808933272,
+	"errorAt": null,
+	"inviteCodeRequired": false,
+	"availableUserDomains": [
+		"aidme.site"
+	],
+	"version": "tranquil 0.6.0",
+	"relayStatus": "active"
+}

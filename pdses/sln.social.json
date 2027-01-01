@@ -2,11 +2,11 @@
 	"url": "https://sln.social/",
 	"status": "online",
 	"relayStatus": "active",
-	"firstSeenAt": 1798549205976,
-	"errorAt": null,
 	"version": "0.4.7001",
-	"inviteCodeRequired": false,
+	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".sln.social"
-	]
+	],
+	"firstSeenAt": 1798549205976,
+	"errorAt": null
 }

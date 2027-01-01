@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.therewasrain.com/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.therewasrain.com"
 	],
 	"firstSeenAt": 1787187852054,
-	"errorAt": null
+	"errorAt": 1798808933272
 }

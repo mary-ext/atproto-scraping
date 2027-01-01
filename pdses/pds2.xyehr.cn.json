@@ -1,0 +1,12 @@
+{
+	"url": "https://pds2.xyehr.cn/",
+	"status": "online",
+	"firstSeenAt": 1798808933272,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".xyehr.cn"
+	],
+	"version": "cirrus 0.20.2",
+	"relayStatus": "active"
+}

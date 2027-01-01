@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.nelind.dk/",
+	"status": "online",
+	"firstSeenAt": 1798808933272,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.nelind.dk"
+	],
+	"version": "0.4.6000",
+	"relayStatus": "offline"
+}

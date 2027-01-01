@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.infra.pink/",
+	"status": "online",
+	"firstSeenAt": 1798808933272,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".infra.pink"
+	],
+	"version": "tranquil 0.10.0",
+	"relayStatus": "active"
+}

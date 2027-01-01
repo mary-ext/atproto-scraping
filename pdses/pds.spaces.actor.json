@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.spaces.actor/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "0.0.0-spaces-alpha-20261117141222",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1789701025089,
-	"errorAt": null,
 	"availableUserDomains": [
 		".spaces.actor"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1789701025089,
+	"errorAt": 1798808933272
 }

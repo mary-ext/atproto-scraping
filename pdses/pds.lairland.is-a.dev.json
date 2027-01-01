@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.lairland.is-a.dev/",
+	"status": "online",
+	"firstSeenAt": 1798808933272,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.lairland.is-a.dev"
+	],
+	"version": "0.4.7002",
+	"relayStatus": "active"
+}

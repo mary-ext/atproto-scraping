@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.josephclenet.fr/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "offline",
 	"version": "cocoon 505ae7e",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.josephclenet.fr"
 	],
 	"firstSeenAt": 1796840468983,
-	"errorAt": null,
-	"relayStatus": "active"
+	"errorAt": 1798808933272
 }

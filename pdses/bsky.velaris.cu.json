@@ -2,5 +2,6 @@
 	"url": "https://bsky.velaris.cu/",
 	"status": "unreachable",
 	"firstSeenAt": 1798720833342,
-	"errorAt": 1798720833342
+	"errorAt": 1798808933272,
+	"relayStatus": "active"
 }

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:aida839.aidme.site",
-	"status": "online",
-	"firstSeenAt": 1798113279340,
-	"errorAt": null,
+	"status": "offline",
 	"hash": "htR4__jnsX_DxSVByF0Y5J3EuuCJz3ZNGwK2cUUSt2g",
 	"pds": "https://cat.aidme.site/",
-	"labeler": null
+	"labeler": null,
+	"firstSeenAt": 1798113279340,
+	"errorAt": 1798808933272
 }

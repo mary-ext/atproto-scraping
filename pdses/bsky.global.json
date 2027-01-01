@@ -1,7 +1,12 @@
 {
 	"url": "https://bsky.global/",
-	"status": "unreachable",
+	"status": "online",
+	"relayStatus": "active",
 	"firstSeenAt": 1798370665814,
-	"errorAt": 1798370665814,
-	"relayStatus": "offline"
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bsky.global"
+	],
+	"version": "0.7.3"
 }

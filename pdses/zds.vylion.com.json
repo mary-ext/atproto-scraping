@@ -1,6 +1,6 @@
 {
 	"url": "https://zds.vylion.com/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "offline",
 	"version": "zds 0.31.10",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".zds.vylion.com"
 	],
 	"firstSeenAt": 1794026282322,
-	"errorAt": null
+	"errorAt": 1798808933272
 }

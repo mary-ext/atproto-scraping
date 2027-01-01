@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.mori-to-kemuri.date/",
+	"status": "online",
+	"firstSeenAt": 1798808933272,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".mori-to-kemuri.date"
+	],
+	"version": "0.4.5051",
+	"relayStatus": "active"
+}

@@ -1,9 +1,9 @@
 {
 	"did": "did:web:demo-05.pds.opendatingprotocol.com",
-	"status": "online",
+	"status": "offline",
 	"hash": "nlaGrn2QMxYBgkBkEPW5tY2OS22arJj7EFQVn9x8qnE",
 	"pds": "https://pds.opendatingprotocol.com/",
 	"labeler": null,
 	"firstSeenAt": 1794897029979,
-	"errorAt": null
+	"errorAt": 1798808933272
 }

@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.loeffler.wien/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".loeffler.wien"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798720833342
+	"errorAt": null
 }

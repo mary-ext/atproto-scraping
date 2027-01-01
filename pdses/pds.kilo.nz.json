@@ -1,0 +1,13 @@
+{
+	"url": "https://pds.kilo.nz/",
+	"status": "online",
+	"firstSeenAt": 1798808933272,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".duckytech.org",
+		".kilo.nz"
+	],
+	"version": "tranquil 0.10.0",
+	"relayStatus": "active"
+}

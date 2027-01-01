@@ -1,0 +1,11 @@
+{
+	"url": "https://trial-pds-hatch-trial.up.railway.app/",
+	"status": "online",
+	"firstSeenAt": 1798808933272,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".trial-pds-hatch-trial.up.railway.app"
+	],
+	"version": "0.4.7001"
+}

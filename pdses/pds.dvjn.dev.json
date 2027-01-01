@@ -1,0 +1,11 @@
+{
+	"url": "https://pds.dvjn.dev/",
+	"status": "online",
+	"firstSeenAt": 1798808933272,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.dvjn.dev"
+	],
+	"version": "0.4.5027"
+}

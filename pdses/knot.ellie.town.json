@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.ellie.town/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "knot 1.20.1",
 	"firstSeenAt": 1797940848466,
-	"errorAt": 1798720833342
+	"errorAt": null
 }

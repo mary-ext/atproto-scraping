@@ -1,0 +1,11 @@
+{
+	"url": "https://exprsn.io/",
+	"status": "online",
+	"firstSeenAt": 1798808933272,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".exprsn.io"
+	],
+	"version": null
+}
