@@ -1,6 +1,6 @@
 {
 	"url": "https://oleander.one/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5034",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".oleander.one"
 	],
 	"firstSeenAt": 1778200803872,
-	"errorAt": 1798599601074
+	"errorAt": null
 }

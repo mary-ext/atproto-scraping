@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.dragonslibrary.xyz/",
 	"status": "online",
-	"firstSeenAt": 1798113279340,
-	"errorAt": null,
-	"version": "0.4.5069",
+	"relayStatus": "offline",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".dragonslibrary.xyz"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1798113279340,
+	"errorAt": null
 }

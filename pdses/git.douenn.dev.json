@@ -1,8 +1,8 @@
 {
 	"url": "https://git.douenn.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1798370665814,
-	"errorAt": 1798808933272
+	"errorAt": null
 }

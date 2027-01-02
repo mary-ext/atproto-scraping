@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.ursalabs.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
@@ -10,5 +10,5 @@
 		".ursalabs.dev"
 	],
 	"firstSeenAt": 1787447347760,
-	"errorAt": 1798808933272
+	"errorAt": null
 }

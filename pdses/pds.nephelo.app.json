@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.nephelo.app/",
+	"status": "online",
+	"firstSeenAt": 1798890222953,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".nephelo.app",
+		".pds.nephelo.app"
+	],
+	"version": "tranquil 0.10.0"
+}

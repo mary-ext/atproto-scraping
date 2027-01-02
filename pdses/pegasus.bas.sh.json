@@ -1,6 +1,6 @@
 {
 	"url": "https://pegasus.bas.sh/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "pegasus a949482",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pegasus.bas.sh"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798808933272
+	"errorAt": null
 }

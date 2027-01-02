@@ -2,7 +2,7 @@
 	"url": "https://pds.feldbach.haus/",
 	"status": "online",
 	"relayStatus": "idle",
-	"version": "tranquil 0.6.0",
+	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		"feldbach.haus"

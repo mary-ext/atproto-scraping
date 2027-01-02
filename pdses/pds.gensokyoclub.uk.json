@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.gensokyoclub.uk/",
+	"status": "online",
+	"firstSeenAt": 1798890222953,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.gensokyoclub.uk"
+	],
+	"version": "0.4.7001",
+	"relayStatus": "active"
+}

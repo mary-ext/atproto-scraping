@@ -1,6 +1,6 @@
 {
 	"url": "https://maincra.monster/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".maincra.monster"
 	],
 	"firstSeenAt": 1798283674067,
-	"errorAt": 1798808933272
+	"errorAt": null
 }

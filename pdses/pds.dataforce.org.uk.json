@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.dataforce.org.uk/",
+	"status": "online",
+	"firstSeenAt": 1798890222953,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.dataforce.org.uk"
+	],
+	"version": "0.4.7001",
+	"relayStatus": "active"
+}

@@ -1,8 +1,8 @@
 {
 	"url": "https://knot.newell.codes/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "knot 1.21.0",
 	"firstSeenAt": 1797675395862,
-	"errorAt": 1798808933272
+	"errorAt": null
 }

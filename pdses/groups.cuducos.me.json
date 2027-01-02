@@ -1,0 +1,11 @@
+{
+	"url": "https://groups.cuducos.me/",
+	"status": "online",
+	"firstSeenAt": 1798890222953,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".groups.cuducos.me"
+	],
+	"version": "0.16.0"
+}

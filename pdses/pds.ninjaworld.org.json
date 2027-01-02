@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.ninjaworld.org/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".ninjaworld.org"
 	],
 	"firstSeenAt": 1798026458368,
-	"errorAt": 1798808933272
+	"errorAt": null
 }

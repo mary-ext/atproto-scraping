@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.vrtx.sh/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5044",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.vrtx.sh"
 	],
 	"firstSeenAt": 1798599601074,
-	"errorAt": 1798808933272
+	"errorAt": null
 }

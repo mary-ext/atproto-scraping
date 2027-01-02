@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.pluie.me/",
-	"status": "online",
-	"relayStatus": "offline",
+	"status": "offline",
+	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.pluie.me"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": null
+	"errorAt": 1798890222953
 }

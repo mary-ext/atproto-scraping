@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.rphilipsen.nl/",
+	"status": "online",
+	"firstSeenAt": 1798890222953,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".rphilipsen.nl"
+	],
+	"version": "tranquil 0.10.0",
+	"relayStatus": "active"
+}

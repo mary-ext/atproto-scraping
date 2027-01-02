@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.spincats.net/",
 	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.5049",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791869242107,
-	"errorAt": null,
 	"availableUserDomains": [
 		".spincats.net"
 	],
-	"relayStatus": "offline"
+	"firstSeenAt": 1791869242107,
+	"errorAt": null
 }

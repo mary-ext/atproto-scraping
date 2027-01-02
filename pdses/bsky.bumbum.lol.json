@@ -1,0 +1,12 @@
+{
+	"url": "https://bsky.bumbum.lol/",
+	"status": "online",
+	"firstSeenAt": 1798890222953,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bsky.bumbum.lol"
+	],
+	"version": "0.4.5006",
+	"relayStatus": "active"
+}

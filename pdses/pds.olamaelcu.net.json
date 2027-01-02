@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.olamaelcu.net/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "1.16.0+git.1797423950.84ceffb45e18",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.edwardh.dev/",
-	"status": "online",
+	"status": "offline",
+	"relayStatus": "idle",
 	"version": "tranquil 0.9.1",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1791778716341,
-	"errorAt": null,
 	"availableUserDomains": [
 		"edwardh.dev"
 	],
-	"relayStatus": "idle"
+	"firstSeenAt": 1791778716341,
+	"errorAt": 1798890222953
 }

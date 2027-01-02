@@ -1,7 +1,7 @@
 {
 	"url": "https://groups.delve.town/",
 	"status": "online",
-	"relayStatus": "idle",
+	"relayStatus": "active",
 	"version": "0.15.0",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [

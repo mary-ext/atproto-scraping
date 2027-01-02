@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.smallsocial.app/",
 	"status": "online",
-	"firstSeenAt": 1797190172270,
-	"errorAt": null,
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".smallsocial.app"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1797190172270,
+	"errorAt": null
 }

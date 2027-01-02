@@ -1,12 +1,12 @@
 {
 	"url": "https://pds.mipoh.gay/",
-	"status": "offline",
-	"relayStatus": "active",
+	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.mipoh.gay"
 	],
 	"firstSeenAt": 1798720833342,
-	"errorAt": 1798808933272
+	"errorAt": null
 }

@@ -1,12 +1,12 @@
 {
 	"url": "https://test-pds.bernd.network/",
-	"status": "online",
-	"firstSeenAt": 1798720833342,
-	"errorAt": null,
+	"status": "offline",
+	"relayStatus": "offline",
+	"version": "0.0.1",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".test-pds.bernd.network"
 	],
-	"version": "0.0.1",
-	"relayStatus": "active"
+	"firstSeenAt": 1798720833342,
+	"errorAt": 1798890222953
 }

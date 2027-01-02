@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.xyehr.cn/",
 	"status": "unreachable",
+	"relayStatus": "offline",
 	"firstSeenAt": 1798808933272,
-	"errorAt": 1798808933272,
-	"relayStatus": "active"
+	"errorAt": 1798808933272
 }

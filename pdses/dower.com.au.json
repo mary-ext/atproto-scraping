@@ -1,6 +1,6 @@
 {
 	"url": "https://dower.com.au/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".dower.com.au"
 	],
 	"firstSeenAt": 1782694207642,
-	"errorAt": 1798632767539
+	"errorAt": null
 }

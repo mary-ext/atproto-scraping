@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.hypergolic.org/",
 	"status": "online",
-	"relayStatus": "offline",
+	"relayStatus": "active",
 	"version": "0.4.208",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

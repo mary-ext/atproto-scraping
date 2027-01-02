@@ -1,6 +1,6 @@
 {
 	"url": "https://bsky.mawsandclaws.xyz/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -10,5 +10,5 @@
 		".xyz"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798808933272
+	"errorAt": null
 }

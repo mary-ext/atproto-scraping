@@ -1,0 +1,11 @@
+{
+	"url": "https://did-key-zq3shnfh14p6huxuhr4cssyfncjnttqvffgpnfklyeb3lrjob.xrpc.fedproxy.com/",
+	"status": "online",
+	"firstSeenAt": 1798890222953,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		"did-key-zq3shnfh14p6huxuhr4cssyfncjnttqvffgpnfklyeb3lrjob.xrpc.fedproxy.com"
+	],
+	"version": "socialweb-pds"
+}

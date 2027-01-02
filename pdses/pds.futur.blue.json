@@ -2,7 +2,7 @@
 	"url": "https://pds.futur.blue/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "pegasus a949482",
+	"version": "pegasus 0ef1dc2",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".pds.futur.blue"

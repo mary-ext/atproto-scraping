@@ -1,12 +1,12 @@
 {
 	"url": "https://proteinspill.com/",
 	"status": "online",
-	"version": "0.4.5069",
+	"relayStatus": "active",
+	"version": "0.4.7001",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1776472263391,
-	"errorAt": null,
 	"availableUserDomains": [
 		".proteinspill.com"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1776472263391,
+	"errorAt": null
 }

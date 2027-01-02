@@ -1,12 +1,12 @@
 {
 	"url": "https://derpzilla.net/",
 	"status": "online",
+	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
-	"firstSeenAt": 1796134463114,
-	"errorAt": null,
 	"availableUserDomains": [
 		".derpzilla.net"
 	],
-	"relayStatus": "active"
+	"firstSeenAt": 1796134463114,
+	"errorAt": null
 }

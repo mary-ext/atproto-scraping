@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.w1999.me/",
+	"status": "online",
+	"firstSeenAt": 1798890222953,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.w1999.me"
+	],
+	"version": "0.4.7001",
+	"relayStatus": "active"
+}

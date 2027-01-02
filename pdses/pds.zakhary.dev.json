@@ -1,0 +1,13 @@
+{
+	"url": "https://pds.zakhary.dev/",
+	"status": "online",
+	"firstSeenAt": 1798890222953,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".kaplan.ca",
+		".zakhary.dev"
+	],
+	"version": "cocoon v0.17.1",
+	"relayStatus": "active"
+}

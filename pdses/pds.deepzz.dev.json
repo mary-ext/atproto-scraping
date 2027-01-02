@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.deepzz.dev/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.5051",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.deepzz.dev"
 	],
 	"firstSeenAt": 1798026458368,
-	"errorAt": 1798808933272
+	"errorAt": null
 }

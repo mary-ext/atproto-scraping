@@ -2,7 +2,7 @@
 	"url": "https://ezpds-staging.up.railway.app/",
 	"status": "online",
 	"relayStatus": "active",
-	"version": "custos v0.22.1",
+	"version": "custos v0.23.0",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		"ezpds-staging.up.railway.app"

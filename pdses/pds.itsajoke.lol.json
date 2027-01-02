@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.itsajoke.lol/",
 	"status": "online",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.193",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

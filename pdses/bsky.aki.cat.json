@@ -1,0 +1,12 @@
+{
+	"url": "https://bsky.aki.cat/",
+	"status": "online",
+	"firstSeenAt": 1798890222953,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bsky.aki.cat"
+	],
+	"version": "0.4.7001",
+	"relayStatus": "active"
+}

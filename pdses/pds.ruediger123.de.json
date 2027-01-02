@@ -1,6 +1,6 @@
 {
 	"url": "https://pds.ruediger123.de/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "offline",
 	"version": "0.4.6000",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds.ruediger123.de"
 	],
 	"firstSeenAt": 1796840468983,
-	"errorAt": 1798808933272
+	"errorAt": null
 }

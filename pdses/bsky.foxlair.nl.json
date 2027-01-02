@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.foxlair.nl/",
 	"status": "online",
-	"firstSeenAt": 1798720833342,
-	"errorAt": null,
+	"relayStatus": "offline",
+	"version": "0.4.6000",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.foxlair.nl"
 	],
-	"version": "0.4.6000",
-	"relayStatus": "active"
+	"firstSeenAt": 1798720833342,
+	"errorAt": null
 }

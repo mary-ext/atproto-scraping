@@ -1,6 +1,6 @@
 {
 	"url": "https://smrs.be/",
-	"status": "online",
+	"status": "offline",
 	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".smrs.be"
 	],
 	"firstSeenAt": 1798370665814,
-	"errorAt": null
+	"errorAt": 1798890222953
 }

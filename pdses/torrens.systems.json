@@ -1,7 +1,7 @@
 {
 	"url": "https://torrens.systems/",
 	"status": "online",
-	"version": null,
+	"version": "0.9.140-rc.adaptive",
 	"inviteCodeRequired": false,
 	"availableUserDomains": [
 		"torrens.systems"

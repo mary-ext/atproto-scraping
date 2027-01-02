@@ -1,0 +1,12 @@
+{
+	"url": "https://pds.dotbeeps.dev/",
+	"status": "online",
+	"firstSeenAt": 1798890222953,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".dotbeeps.dev",
+		".pds.dotbeeps.dev"
+	],
+	"version": "tranquil 0.10.0"
+}

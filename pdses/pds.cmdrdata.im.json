@@ -1,0 +1,11 @@
+{
+	"url": "https://pds.cmdrdata.im/",
+	"status": "online",
+	"firstSeenAt": 1798890222953,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".pds.cmdrdata.im"
+	],
+	"version": "0.4.7001"
+}

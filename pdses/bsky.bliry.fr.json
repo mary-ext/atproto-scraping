@@ -1,0 +1,12 @@
+{
+	"url": "https://bsky.bliry.fr/",
+	"status": "online",
+	"firstSeenAt": 1798890222953,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".bsky.bliry.fr"
+	],
+	"version": "0.4.7001",
+	"relayStatus": "active"
+}

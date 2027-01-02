@@ -1,6 +1,6 @@
 {
 	"url": "https://pds-atproto.matias49.eu/",
-	"status": "offline",
+	"status": "online",
 	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
@@ -8,5 +8,5 @@
 		".pds-atproto.matias49.eu"
 	],
 	"firstSeenAt": 1773912872947,
-	"errorAt": 1798808933272
+	"errorAt": null
 }

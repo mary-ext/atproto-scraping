@@ -1,12 +1,12 @@
 {
 	"url": "https://bsky.purposely.win/",
-	"status": "offline",
-	"relayStatus": "offline",
+	"status": "online",
+	"relayStatus": "active",
 	"version": "0.4.7001",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [
 		".bsky.purposely.win"
 	],
 	"firstSeenAt": 1797190172270,
-	"errorAt": 1798808933272
+	"errorAt": null
 }

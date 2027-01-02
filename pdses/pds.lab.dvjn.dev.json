@@ -1,7 +1,7 @@
 {
 	"url": "https://pds.lab.dvjn.dev/",
 	"status": "offline",
-	"relayStatus": "active",
+	"relayStatus": "offline",
 	"version": "0.4.5027",
 	"inviteCodeRequired": true,
 	"availableUserDomains": [

@@ -1,0 +1,12 @@
+{
+	"url": "https://groups.catbird.blue/",
+	"status": "online",
+	"firstSeenAt": 1798890222953,
+	"errorAt": null,
+	"inviteCodeRequired": true,
+	"availableUserDomains": [
+		".groups.catbird.blue"
+	],
+	"version": "0.16.0",
+	"relayStatus": "active"
+}
